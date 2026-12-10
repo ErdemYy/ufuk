@@ -96,12 +96,18 @@ test('PWA manifest ve ikonlar erişilebilir', async ({ page, request }) => {
   expect(res.ok()).toBeTruthy()
   const manifest = await res.json()
   expect(manifest).toMatchObject({ id: '/', name: expect.stringContaining('Ufuk'), short_name: 'Ufuk', display: 'standalone', theme_color: '#FBF5F0', background_color: '#FBF5F0' })
-  for (const icon of manifest.icons as { src: string }[]) {
+  for (const icon of manifest.icons as { src: string; type?: string }[]) {
+    expect(icon.type).toBe('image/png')
     expect((await request.get(icon.src)).ok(), icon.src).toBeTruthy()
   }
   expect(manifest.icons.some((i: { purpose?: string }) => i.purpose === 'maskable')).toBeTruthy()
   const apple = await page.locator('link[rel="apple-touch-icon"]').getAttribute('href')
-  expect((await request.get(apple!)).ok()).toBeTruthy()
+  expect(apple).toMatch(/^data:image\/png;base64,[A-Za-z0-9+/=]+$/)
+  const pngBytes = Buffer.from(apple!.slice('data:image/png;base64,'.length), 'base64')
+  expect(pngBytes.subarray(0, 8)).toEqual(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))
+  expect(pngBytes.readUInt32BE(16)).toBe(180)
+  expect(pngBytes.readUInt32BE(20)).toBe(180)
+  expect(pngBytes[25]).toBe(2) // 24-bit RGB (alfa kanalı yok)
 })
 
 test('Türkçe karakterler serif ve sans fontlarla doğru görüntülenir', async ({ page }) => {

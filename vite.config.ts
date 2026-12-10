@@ -2,10 +2,21 @@
 import { readFileSync } from 'node:fs'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
-import { defineConfig } from 'vite'
+import { defineConfig, type Plugin } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')) as { version: string }
+
+function inlineAppleTouchIcon(): Plugin {
+  const iconPath = new URL('./public/apple-touch-icon-180.png', import.meta.url)
+  return {
+    name: 'ufuk-inline-apple-touch-icon',
+    transformIndexHtml(html) {
+      const dataUri = `data:image/png;base64,${readFileSync(iconPath).toString('base64')}`
+      return html.replace('%TOUCH_ICON_DATA_URI%', dataUri)
+    },
+  }
+}
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -14,6 +25,7 @@ export default defineConfig({
     __BUILD_DATE__: JSON.stringify(new Date().toISOString().slice(0, 10)),
   },
   plugins: [
+    inlineAppleTouchIcon(),
     react(),
     tailwindcss(),
     VitePWA({
@@ -23,7 +35,7 @@ export default defineConfig({
       injectRegister: false,
       manifest: false, // public/manifest.webmanifest kullanılır
       workbox: {
-        cacheId: 'ufuk',
+        cacheId: 'ufuk-v2',
         // Uygulama kabuğu, yazı tipleri, ikonlar, makale dizini, makale metinleri
         // (ayrı JS parçaları) ve quiz motoru kurulumda önbelleğe alınır.
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,webmanifest}'],
@@ -39,7 +51,7 @@ export default defineConfig({
             urlPattern: ({ request, sameOrigin }) => sameOrigin && request.destination === 'image',
             handler: 'CacheFirst',
             options: {
-              cacheName: 'ufuk-images-v1',
+              cacheName: 'ufuk-images-v2',
               expiration: { maxEntries: 400, purgeOnQuotaError: true },
               cacheableResponse: { statuses: [200] },
             },
