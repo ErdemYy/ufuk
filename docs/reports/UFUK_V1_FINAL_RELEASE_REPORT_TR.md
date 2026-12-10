@@ -132,6 +132,7 @@ Adlandırılmış düğmeler, ≥44 px dokunma hedefleri ve yakınlaştırma ser
 - Etiket `v1.0.0` ve GitHub Release “Ufuk v1.0.0 — Öğren, Keşfet, Derinleş”.
 - GitHub Actions CI: içerik doğrulama, tip denetimi, lint, birim testleri, derleme, e2e.
 - Commit kimliği: kullanıcının GitHub noreply adresi.
+- `v1.0.0` etiketinin işaret ettiği commit’te (27baa58) ilk CI çalışması lint adımında başarısız oldu: lint, bir Playwright fixture parametresini (`use`) React hook’u sandı. Düzeltme a280610 commit’inde yalnızca test dosyasına uygulandı ve `main` üzerinde CI tüm adımlarda geçti. Uygulama kodu iki commit arasında aynıdır; yayınlanmış etiket taşınmadı.
 
 ## 30. Yapılmayanlar
 - Fiziksel iPhone, iPad ve Android testi **yapılmadı** → `docs/DEVICE_CHECKLIST.md` (PENDING USER VALIDATION).
