@@ -9,24 +9,24 @@ import { test as base, expect } from '@playwright/test'
 export const test = base.extend<{ consoleErrors: string[]; onboarded: boolean }>({
   onboarded: [true, { option: true }],
   consoleErrors: [
-    async ({ page }, use) => {
+    async ({ page }, provide) => {
       const errors: string[] = []
       page.on('console', (msg) => {
         if (msg.type() === 'error') errors.push(msg.text())
       })
       page.on('pageerror', (err) => errors.push(String(err)))
-      await use(errors)
+      await provide(errors)
       expect(errors, `Konsol/sayfa hataları:\n${errors.join('\n')}`).toEqual([])
     },
     { auto: true },
   ],
-  page: async ({ page, onboarded }, use) => {
+  page: async ({ page, onboarded }, provide) => {
     if (onboarded) {
       await page.goto('/hosgeldin')
       await page.getByRole('button', { name: 'Atla' }).click()
       await expect(page.getByRole('heading', { level: 1, name: 'Bugün ne keşfetmek istersin?' })).toBeVisible()
     }
-    await use(page)
+    await provide(page)
   },
 })
 
