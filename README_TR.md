@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="public/brand/ufuk-logo.svg" width="150" alt="Ufuk" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/showcase/logo-dark.svg" />
+  <img src="public/brand/ufuk-logo.svg" width="150" alt="Ufuk" />
+</picture>
 
 ### Öğren, keşfet, derinleş.
 
