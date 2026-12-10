@@ -16,6 +16,7 @@ coverage/
 
 # Yüksek çözünürlüklü kaynak görseller (lisans bilgisi assets-src/commons-metadata.json içinde)
 assets-src/originals/
+assets-src/showcase-raw/
 
 # Graphify çıktısı (yerel mutlak yollar içerir; yerelde yeniden üretilir)
 graphify-out/

@@ -1,22 +1,20 @@
 import { test, expect, type Page } from '@playwright/test'
 import sharp from 'sharp'
-import { mkdir, copyFile, writeFile, access } from 'node:fs/promises'
+import { mkdir, writeFile, access } from 'node:fs/promises'
 import path from 'node:path'
 
 /**
  * v1.0.0 son sürüm kanıtları → docs/reports/evidence/final-release/ (yerel, depoya girmez)
- * Seçilen ürün görselleri → docs/showcase/ (README için, depoya girer; kişisel veri içermez)
+ * README ürün görselleri ayrıca üretilir: scripts/showcase/ (capture.mjs + compose.mjs)
  * Çalıştırma: npx playwright test --project=evidence tests/evidence/final-release.spec.ts
  */
 const OUT = path.resolve('docs/reports/evidence/final-release')
-const SHOW = path.resolve('docs/showcase')
 const P01 = path.resolve('docs/reports/evidence/phase-01/01-discovery-home.png')
 const shot = (name: string) => path.join(OUT, name)
 const log: string[] = []
 
 test.beforeAll(async () => {
   await mkdir(OUT, { recursive: true })
-  await mkdir(SHOW, { recursive: true })
 })
 
 async function settle(page: Page) {
@@ -126,14 +124,6 @@ test.describe('telefon 390×844', () => {
     await open(page, '/hakkinda')
     await snap(page, '24-about-transparency.png')
 
-    // README vitrin görselleri (kişisel veri yok: varsayılan profil, örnek not yok)
-    await open(page, '/')
-    await page.screenshot({ path: path.join(SHOW, 'home.png') })
-    await open(page, '/makale/dunya-neden-yasanabilir')
-    await page.screenshot({ path: path.join(SHOW, 'article.png') })
-    await open(page, '/kategoriler')
-    await page.screenshot({ path: path.join(SHOW, 'categories.png') })
-    await copyFile(shot('18-quiz-feedback.png'), path.join(SHOW, 'quiz.png'))
   })
 
   test('320×640 en küçük ekran', async ({ page }) => {
