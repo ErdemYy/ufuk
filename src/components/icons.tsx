@@ -1,5 +1,4 @@
-import type { SVGProps } from 'react'
-import type { CategoryIconName } from '../types/content'
+import type { ReactElement, SVGProps } from 'react'
 
 /**
  * Ufuk ikon seti — referanstaki ince, yuvarlak uçlu çizgi karakterine göre
@@ -212,17 +211,204 @@ export const ChevronRightIcon = (p: IconProps) => (
 )
 
 
-export function CategoryIcon({ name, ...p }: IconProps & { name: CategoryIconName }) {
-  switch (name) {
-    case 'atom':
-      return <AtomIcon {...p} />
-    case 'chip':
-      return <ChipIcon {...p} />
-    case 'brain':
-      return <BrainIcon {...p} />
-    case 'columns':
-      return <ColumnsIcon {...p} />
-    case 'circuit':
-      return <CircuitIcon {...p} />
-  }
+export const PlanetIcon = (p: IconProps) => (
+  <Base {...p}>
+    <circle cx="12" cy="12" r="5.6" />
+    <path d="M6.9 14.6C3.6 16.9 2.4 19 3.3 19.8c1.4 1.3 6.7-1.1 11.8-5.4 5.1-4.3 8.2-9 6.8-10.3-.8-.8-3 0-5.9 1.9" />
+  </Base>
+)
+
+export const DnaIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M7 3c0 5 10 6 10 9s-10 4-10 9" />
+    <path d="M17 3c0 5-10 6-10 9s10 4 10 9" />
+    <path d="M8.6 6h6.8M9.6 9h4.8M9.6 15h4.8M8.6 18h6.8" />
+  </Base>
+)
+
+export const ScrollIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M7 4.5h10.5a2 2 0 0 1 2 2V8H17" />
+    <path d="M17 6.5V18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-1.5h9.5V18a2 2 0 0 0 2 2" />
+    <path d="M7 4.5a2 2 0 0 0-2 2v10M9 9h5M9 12h5" />
+  </Base>
+)
+
+export const GlobeIcon = (p: IconProps) => (
+  <Base {...p}>
+    <circle cx="12" cy="12" r="8.5" />
+    <path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.2 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.2-3.6-8.5S9.6 5.9 12 3.5Z" />
+  </Base>
+)
+
+export const PaletteIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M12 3.6c-4.9 0-8.6 3.6-8.6 8.2 0 4.4 3.6 8.4 8 8.4 1.5 0 2.2-.9 2.2-1.9 0-1.4-1.3-1.8-1.3-3 0-.9.7-1.6 1.7-1.6h2.4c2.6 0 4.3-1.6 4.3-4C20.7 6.4 16.9 3.6 12 3.6Z" />
+    <circle cx="8" cy="10.6" r="1" />
+    <circle cx="11.2" cy="7.4" r="1" />
+    <circle cx="15.4" cy="8" r="1" />
+  </Base>
+)
+
+export const SigmaIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M17.5 6.5V4.5h-11l6 7.5-6 7.5h11v-2" />
+  </Base>
+)
+
+export const LeafIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M5 19c0-8 5-13.5 14.5-14.5C19.5 14 14 19 6.5 19" />
+    <path d="M5 19c2.5-4.2 5.6-7.3 9.5-9.5" />
+  </Base>
+)
+
+export const MoreIcon = (p: IconProps) => (
+  <Base {...p}>
+    <circle cx="6" cy="12" r="1.1" fill="currentColor" />
+    <circle cx="12" cy="12" r="1.1" fill="currentColor" />
+    <circle cx="18" cy="12" r="1.1" fill="currentColor" />
+  </Base>
+)
+
+export const NoteIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M6 3.8h8.6l3.6 3.6v12.8H6z" />
+    <path d="M14.4 3.8v3.8h3.8M9 12h6M9 15.5h4.2" />
+  </Base>
+)
+
+export const ListIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M9 7h10.5M9 12h10.5M9 17h10.5" />
+    <circle cx="5" cy="7" r=".9" fill="currentColor" />
+    <circle cx="5" cy="12" r=".9" fill="currentColor" />
+    <circle cx="5" cy="17" r=".9" fill="currentColor" />
+  </Base>
+)
+
+export const FolderIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M3.8 7.2a1.7 1.7 0 0 1 1.7-1.7h3.9l1.9 2h7.2a1.7 1.7 0 0 1 1.7 1.7v8.4a1.7 1.7 0 0 1-1.7 1.7H5.5a1.7 1.7 0 0 1-1.7-1.7Z" />
+  </Base>
+)
+
+export const TextSizeIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M3.5 18 8 6.5 12.5 18M5.2 14h5.6M14 18l3-7.5 3 7.5M15 15.6h4" />
+  </Base>
+)
+
+export const LinkIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.2 1.2" />
+    <path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.2-1.2" />
+  </Base>
+)
+
+export const ImageIcon = (p: IconProps) => (
+  <Base {...p}>
+    <rect x="3.8" y="4.8" width="16.4" height="14.4" rx="2" />
+    <circle cx="9" cy="9.8" r="1.6" />
+    <path d="m4.5 17.5 5-4.6 3.4 3 2.6-2.2 4 3.6" />
+  </Base>
+)
+
+export const TrashIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M4.5 7h15M9.5 7V4.8h5V7M6.5 7l.8 12.2h9.4L17.5 7M10.2 10.5v5.4M13.8 10.5v5.4" />
+  </Base>
+)
+
+export const EditIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M14.8 5.2 18.8 9.2 9 19H5v-4z" />
+    <path d="m13 7 4 4" />
+  </Base>
+)
+
+export const DownloadIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M12 4v11M7.5 10.6 12 15l4.5-4.4M5 19.5h14" />
+  </Base>
+)
+
+export const UploadIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M12 15.5v-11M7.5 9 12 4.5 16.5 9M5 19.5h14" />
+  </Base>
+)
+
+export const LockIcon = (p: IconProps) => (
+  <Base {...p}>
+    <rect x="5.2" y="10.4" width="13.6" height="9.6" rx="2" />
+    <path d="M8.4 10.4V7.8a3.6 3.6 0 0 1 7.2 0v2.6" />
+  </Base>
+)
+
+export const InfoIcon = (p: IconProps) => (
+  <Base {...p}>
+    <circle cx="12" cy="12" r="8.5" />
+    <path d="M12 11v5.2M12 7.9v.1" />
+  </Base>
+)
+
+export const HeartIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M12 19.5s-7.5-4.4-7.5-9.7A4.2 4.2 0 0 1 12 7.4a4.2 4.2 0 0 1 7.5 2.4c0 5.3-7.5 9.7-7.5 9.7Z" />
+  </Base>
+)
+
+export const CameraIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M4 8.6A1.6 1.6 0 0 1 5.6 7h2.2l1.5-2.2h5.4L16.2 7h2.2A1.6 1.6 0 0 1 20 8.6v9A1.6 1.6 0 0 1 18.4 19.2H5.6A1.6 1.6 0 0 1 4 17.6Z" />
+    <circle cx="12" cy="12.6" r="3.4" />
+  </Base>
+)
+
+export const XCircleIcon = (p: IconProps) => (
+  <Base {...p}>
+    <circle cx="12" cy="12" r="8.5" />
+    <path d="m9.2 9.2 5.6 5.6M14.8 9.2l-5.6 5.6" />
+  </Base>
+)
+
+export const CheckCircleIcon = (p: IconProps) => (
+  <Base {...p}>
+    <circle cx="12" cy="12" r="8.5" />
+    <path d="m8.4 12.2 2.4 2.4 4.8-5" />
+  </Base>
+)
+
+export const RefreshIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3L19.5 9" />
+    <path d="M19.5 4.5V9H15" />
+  </Base>
+)
+
+export const WifiOffIcon = (p: IconProps) => (
+  <Base {...p}>
+    <path d="M3.5 3.5l17 17M8.6 13.2a5 5 0 0 1 5.4-1M5.4 10.2a9.5 9.5 0 0 1 4-2.4M13.8 7.6a9.6 9.6 0 0 1 4.8 2.6M12 17.6v.1" />
+  </Base>
+)
+
+const CATEGORY_ICONS: Record<string, (p: IconProps) => ReactElement> = {
+  atom: AtomIcon,
+  chip: ChipIcon,
+  brain: BrainIcon,
+  columns: ColumnsIcon,
+  circuit: CircuitIcon,
+  planet: PlanetIcon,
+  dna: DnaIcon,
+  scroll: ScrollIcon,
+  globe: GlobeIcon,
+  palette: PaletteIcon,
+  sigma: SigmaIcon,
+  leaf: LeafIcon,
+}
+
+export function CategoryIcon({ name, ...p }: IconProps & { name: string }) {
+  const Icon = CATEGORY_ICONS[name] ?? AtomIcon
+  return <Icon {...p} />
 }

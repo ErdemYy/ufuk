@@ -1,0 +1,132 @@
+{
+  "id": "a-internet-nasil-calisir",
+  "slug": "internet-nasil-calisir",
+  "title": "İnternet Nasıl Çalışır?",
+  "subtitle": "Paketler, adresler ve ortak kurallar üzerine kısa bir yolculuk",
+  "summary": "Bir web sayfasını açtığında veriler küçük paketlere bölünür, farklı yollardan geçer ve yeniden birleşir. İnternetin temel mantığını adım adım keşfedelim.",
+  "categoryId": "teknoloji",
+  "tags": [
+    "internet",
+    "tcp ip",
+    "paket anahtarlama",
+    "web"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-circuit",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "İnternet tek bir makine ya da tek bir şirket değildir. Dünyanın dört bir yanındaki milyonlarca ağın, ortak kurallar sayesinde birbiriyle konuşabilmesinden oluşan bir “ağlar ağı”dır. Bu ortak kurallara protokol denir."
+      ]
+    },
+    {
+      "heading": "Veriler paketlere bölünür",
+      "paragraphs": [
+        "Bir fotoğraf gönderdiğinde dosya tek parça hâlinde yolculuk etmez. Küçük paketlere bölünür; her pakete nereden gelip nereye gittiğini gösteren bir başlık eklenir. Paketler yol üzerindeki yönlendiricilerden geçerken her yönlendirici, paketi hedefe yaklaştıracak bir sonraki durağı seçer.",
+        "Bu yönteme paket anahtarlama denir. Aynı dosyanın paketleri farklı yollardan gidebilir; bir hat koptuğunda trafik başka hatlara yönlendirilebilir. İnternetin dayanıklılığının önemli bir kısmı bu esneklikten gelir."
+      ]
+    },
+    {
+      "heading": "TCP/IP: ortak dil",
+      "paragraphs": [
+        "1974’te Vint Cerf ve Bob Kahn, farklı paket ağlarının birbirine nasıl bağlanabileceğini anlatan bir protokol önerdiler. Bu çalışma bugün TCP/IP olarak bildiğimiz protokol ailesinin temelini attı.",
+        "IP, her cihaza bir adres verir ve paketlerin bu adreslere taşınmasından sorumludur. TCP ise paketlerin eksiksiz ve doğru sırada ulaşmasını sağlar: Kaybolan paketleri fark eder, yeniden gönderilmesini ister ve alıcı tarafta parçaları birleştirir."
+      ]
+    },
+    {
+      "heading": "İnternet ve web aynı şey değil",
+      "paragraphs": [
+        "Günlük dilde sık karıştırılsa da web, internetin üzerinde çalışan hizmetlerden yalnızca biridir. Tim Berners-Lee, 1989’da CERN’de çalışırken bilgiyi bağlantılarla birbirine bağlayan bir sistem önerdi; web sayfaları, adresler (URL) ve HTTP protokolü bu fikirden doğdu.",
+        "E-posta, görüntülü görüşme ve çevrim içi oyunlar da internet altyapısını kullanır ama web’in parçası değildir. Bir adres yazdığında önce alan adı sistemi (DNS) bu adı sayısal bir IP adresine çevirir; ardından tarayıcın o sunucuya bağlanır."
+      ]
+    }
+  ],
+  "highlights": [
+    "İnternet, ortak protokoller sayesinde birbirine bağlanan milyonlarca ağdan oluşur.",
+    "Veriler küçük paketlere bölünür; paketler farklı yollardan gidip hedefte yeniden birleşebilir.",
+    "TCP/IP’nin temelleri 1974’te Vint Cerf ve Bob Kahn’ın çalışmasıyla atıldı.",
+    "Web, internetin üzerinde çalışan hizmetlerden yalnızca biridir; 1989’da CERN’de önerildi."
+  ],
+  "glossary": [
+    {
+      "term": "Protokol",
+      "definition": "Cihazların veri alışverişinde uyduğu ortak kurallar bütünü."
+    },
+    {
+      "term": "Yönlendirici",
+      "definition": "Paketleri ağlar arasında hedeflerine doğru ileten cihaz."
+    },
+    {
+      "term": "DNS",
+      "definition": "Alan adlarını sayısal IP adreslerine çeviren dağıtık sistem."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-cerf-kahn-1974",
+      "supports": "TCP/IP’nin temel tasarımı"
+    },
+    {
+      "sourceId": "src-cern-web",
+      "supports": "Web önerisinin 1989 tarihli özgün metni"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-transistor",
+    "a-acik-anahtarli-sifreleme"
+  ],
+  "questions": [
+    {
+      "id": "internet-nasil-calisir-q1",
+      "question": "İnternette veriler nasıl taşınır?",
+      "options": [
+        "Küçük paketlere bölünerek.",
+        "Tek parça hâlinde ve tek bir yoldan.",
+        "Yalnızca uydu üzerinden.",
+        "Kâğıt kopyalarla."
+      ],
+      "explanation": "Paket anahtarlamada veri küçük paketlere bölünür ve her paket hedefe ayrı ayrı yönlendirilir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "internet-nasil-calisir-q2",
+      "question": "TCP’nin temel görevi nedir?",
+      "options": [
+        "Paketlerin eksiksiz ve doğru sırada ulaşmasını sağlamak.",
+        "Web sayfalarını tasarlamak.",
+        "Cihazlara elektrik vermek.",
+        "Alan adlarını satın almak."
+      ],
+      "explanation": "TCP kayıp paketleri fark eder, yeniden gönderilmelerini sağlar ve verileri doğru sırayla birleştirir.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "internet-nasil-calisir-q3",
+      "question": "Web ile internet arasındaki ilişki nedir?",
+      "options": [
+        "Web, internet üzerinde çalışan hizmetlerden biridir.",
+        "İkisi tamamen aynı şeydir.",
+        "İnternet, web’in bir parçasıdır.",
+        "Web, internetten önce icat edildi."
+      ],
+      "explanation": "İnternet altyapıdır; web ise bu altyapıyı kullanan, 1989’da önerilmiş bir bilgi paylaşım sistemidir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "internet-nasil-calisir-q4",
+      "question": "DNS ne yapar?",
+      "options": [
+        "Alan adını IP adresine çevirir.",
+        "Paketleri şifreler.",
+        "Ekran parlaklığını ayarlar.",
+        "Dosyaları sıkıştırır."
+      ],
+      "explanation": "Alan adı sistemi, akılda kalan adları bilgisayarların kullandığı sayısal adreslere dönüştürür.",
+      "difficulty": "orta"
+    }
+  ]
+}

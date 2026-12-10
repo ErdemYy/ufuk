@@ -1,0 +1,105 @@
+{
+  "id": "a-bilissel-onyargi",
+  "slug": "bilissel-onyargilar",
+  "title": "Bilişsel Önyargılar: Zihnimizin Kısayolları",
+  "subtitle": "Hızlı karar vermemizi sağlayan kısayollar bazen bizi yanıltır",
+  "summary": "Zihnimiz her gün sayısız karar verir ve bunun için kısayollar kullanır. Bu kısayolların nasıl çalıştığını ve en yaygın önyargıları tanımayı öğreniyoruz.",
+  "categoryId": "psikoloji",
+  "tags": [
+    "karar verme",
+    "önyargı",
+    "kahneman",
+    "düşünme"
+  ],
+  "difficulty": "orta",
+  "cover": "img-thinker",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Her kararı tüm ayrıntılarıyla düşünseydik hiçbir işi bitiremezdik. Bu yüzden zihnimiz sezgisel kısayollar kullanır. Psikologlar Amos Tversky ve Daniel Kahneman, 1974’te yayımladıkları etkili makalede bu kısayolların çoğu zaman işe yaradığını, ama belirli durumlarda sistematik hatalara yol açtığını gösterdi."
+      ]
+    },
+    {
+      "heading": "Birkaç tanıdık örnek",
+      "paragraphs": [
+        "Erişilebilirlik kısayolunda bir olayın ne kadar sık olduğunu, örneklerinin aklımıza ne kadar kolay geldiğine göre değerlendiririz. Haberlerde çok yer alan uçak kazaları bu yüzden olduğundan daha yaygın görünebilir.",
+        "Çıpalama etkisinde ilk duyduğumuz bir sayı, sonraki tahminlerimizi o sayıya doğru çeker. Tversky ve Kahneman’ın deneyinde, rastgele çevrilen bir çarktan çıkan sayı bile katılımcıların tahminlerini etkiledi.",
+        "Doğrulama yanlılığı ise zaten inandığımız şeyi destekleyen bilgileri arama ve hatırlama eğilimimizdir."
+      ]
+    },
+    {
+      "heading": "Önyargıları azaltmak",
+      "paragraphs": [
+        "Bu eğilimler zekâ eksikliği değil, insan zihninin ortak özellikleridir. Önemli kararlarda yavaşlamak, karşıt kanıtları bilinçli olarak aramak ve sayısal verilere bakmak bu etkileri azaltabilir. Yine de önyargıların farkında olmak, onlardan tamamen kurtulmak anlamına gelmez."
+      ]
+    }
+  ],
+  "highlights": [
+    "Zihnimiz hızlı karar vermek için sezgisel kısayollar kullanır.",
+    "Tversky ve Kahneman 1974’te bu kısayolların sistematik hatalara yol açabileceğini gösterdi.",
+    "Erişilebilirlik, çıpalama ve doğrulama yanlılığı en bilinen önyargılar arasındadır.",
+    "Önemli kararlarda yavaşlamak ve karşıt kanıtları aramak önyargıların etkisini azaltabilir."
+  ],
+  "glossary": [
+    {
+      "term": "Çıpalama",
+      "definition": "İlk karşılaşılan bilginin sonraki yargıları orantısız biçimde etkilemesi."
+    },
+    {
+      "term": "Doğrulama yanlılığı",
+      "definition": "İnançlarımızı destekleyen bilgileri arama ve onlara öncelik verme eğilimi."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-tversky-kahneman-1974",
+      "supports": "Sezgisel kısayollar ve önyargılar"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-bilimsel-yontem",
+    "a-plasebo"
+  ],
+  "questions": [
+    {
+      "id": "bilissel-onyargi-q1",
+      "question": "Çıpalama etkisi nedir?",
+      "options": [
+        "İlk duyulan sayının sonraki tahminleri etkilemesi.",
+        "Eski anıları unutmak.",
+        "Yalnızca olumlu haberleri hatırlamak.",
+        "Başkalarını taklit etmek."
+      ],
+      "explanation": "İlk bilgi bir çıpa gibi sonraki yargıları kendine doğru çeker.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "bilissel-onyargi-q2",
+      "question": "Uçak kazalarının olduğundan sık görünmesi hangi kısayolla ilişkilidir?",
+      "options": [
+        "Erişilebilirlik.",
+        "Çıpalama.",
+        "Plasebo.",
+        "Hedonik uyum."
+      ],
+      "explanation": "Akla kolay gelen örnekler bir olayın sıklığını abartmamıza neden olabilir.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "bilissel-onyargi-q3",
+      "question": "Doğrulama yanlılığı nedir?",
+      "options": [
+        "İnandığımız şeyi destekleyen bilgileri arama eğilimi.",
+        "Her bilgiyi eşit ölçüde sorgulamak.",
+        "Sayıları yanlış okumak.",
+        "Karşıt görüşleri tercih etmek."
+      ],
+      "explanation": "İnançlarımızı doğrulayan bilgilere öncelik verme eğilimidir.",
+      "difficulty": "baslangic"
+    }
+  ]
+}

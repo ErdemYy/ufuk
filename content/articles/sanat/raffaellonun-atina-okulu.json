@@ -1,0 +1,105 @@
+{
+  "id": "a-atina-okulu",
+  "slug": "raffaellonun-atina-okulu",
+  "title": "Raffaello’nun Atina Okulu",
+  "subtitle": "Rönesans’ın antik filozoflara düzenlediği büyük buluşma",
+  "summary": "Vatikan’daki bir odanın duvarında antik dünyanın düşünürleri bir araya gelir. Atina Okulu’nu ve onu bir Rönesans manifestosu yapan ayrıntıları inceliyoruz.",
+  "categoryId": "sanat",
+  "tags": [
+    "raffaello",
+    "rönesans",
+    "fresk",
+    "perspektif"
+  ],
+  "difficulty": "orta",
+  "cover": "img-athens-school",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Raffaello, 1509–1511 yılları arasında Papa II. Julius için Vatikan Sarayı’ndaki Stanza della Segnatura’nın duvarlarını boyadı. Bu odadaki fresklerden biri, bugün Atina Okulu adıyla tanınan büyük sahnedir. Resimde, görkemli bir mimarinin altında antik çağın filozofları ve bilginleri tartışır."
+      ]
+    },
+    {
+      "heading": "Merkezdeki iki figür",
+      "paragraphs": [
+        "Sahnenin tam ortasında iki figür yürür. Soldaki, parmağıyla yukarıyı gösterir ve genellikle Platon olarak tanımlanır; elindeki kitap Timaios’tur. Sağdaki, elini yere paralel tutar ve Aristoteles olarak tanımlanır; elinde Etik’i taşır.",
+        "Bu jestler sıklıkla iki filozofun yaklaşımları arasındaki farkın simgesi olarak yorumlanır: Platon’un değişmeyen ideler dünyasına yönelmesi ve Aristoteles’in gözlemlenebilir dünyaya odaklanması."
+      ]
+    },
+    {
+      "heading": "Perspektif ve kimlikler",
+      "paragraphs": [
+        "Raffaello, doğrusal perspektifi ustaca kullanır: Mimarinin çizgileri izleyicinin bakışını iki merkezi figüre doğru çeker. Bu düzenleme, Rönesans sanatçılarının matematik ve geometriye duyduğu ilginin bir göstergesidir.",
+        "Resimdeki birçok figürün kimliği kesin değildir ve sanat tarihçileri arasında tartışılır. Platon figürünün yüzünün Leonardo da Vinci’ye benzetildiği, ön plandaki düşünceli figürün ise Michelangelo’ya gönderme olabileceği sıkça öne sürülür; Raffaello’nun kendi portresini de sahneye eklediği düşünülür."
+      ]
+    }
+  ],
+  "highlights": [
+    "Atina Okulu, Raffaello’nun 1509–1511 yılları arasında Vatikan’da yaptığı bir freskin parçasıdır.",
+    "Merkezdeki iki figür genellikle Platon ve Aristoteles olarak tanımlanır.",
+    "Mimari çizgiler, doğrusal perspektif sayesinde bakışı resmin merkezine taşır.",
+    "Pek çok figürün kimliği kesin değildir ve hâlâ tartışılır."
+  ],
+  "glossary": [
+    {
+      "term": "Fresk",
+      "definition": "Yaş sıva üzerine yapılan, boyanın sıvayla birlikte kuruduğu duvar resmi tekniği."
+    },
+    {
+      "term": "Doğrusal perspektif",
+      "definition": "Paralel çizgilerin tek bir kaçış noktasında birleşmesiyle derinlik yanılsaması yaratma yöntemi."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-vatican-school-athens",
+      "supports": "Stanza della Segnatura ve freskleri"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-platon-magara",
+    "a-sokrates"
+  ],
+  "questions": [
+    {
+      "id": "atina-okulu-q1",
+      "question": "Atina Okulu hangi teknikle yapıldı?",
+      "options": [
+        "Fresk.",
+        "Tuval üzerine yağlı boya.",
+        "Mozaik.",
+        "Vitray."
+      ],
+      "explanation": "Resim, Vatikan Sarayı’ndaki bir odanın duvarına fresk tekniğiyle yapıldı.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "atina-okulu-q2",
+      "question": "Yukarıyı işaret eden merkezdeki figür genellikle kim olarak tanımlanır?",
+      "options": [
+        "Platon",
+        "Aristoteles",
+        "Sokrates",
+        "Pisagor"
+      ],
+      "explanation": "Yukarıyı gösteren figür, elinde Timaios ile Platon olarak tanımlanır.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "atina-okulu-q3",
+      "question": "Resimdeki figürlerin kimlikleriyle ilgili hangisi doğrudur?",
+      "options": [
+        "Birçoğu kesin değildir ve tartışılır.",
+        "Hepsi Raffaello tarafından yazıyla belirtilmiştir.",
+        "Hepsi Rönesans dönemi papalarıdır.",
+        "Hiçbiri gerçek bir kişiyi temsil etmez."
+      ],
+      "explanation": "Sanat tarihçileri pek çok figürün kimliği konusunda farklı görüşler ileri sürer.",
+      "difficulty": "orta"
+    }
+  ]
+}

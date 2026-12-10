@@ -1,0 +1,175 @@
+{
+  "id": "a-earth-habitability",
+  "slug": "dunya-neden-yasanabilir",
+  "title": "Dünya Neden Yaşanabilir Bir Gezegen?",
+  "subtitle": "Konum, atmosfer, su ve zamanın birlikte kurduğu nadir denge",
+  "summary": "Dünya’yı yaşama elverişli kılan birçok koşulun, nadir bir denge içinde bir araya gelmesiyle oluştuğunu keşfedelim.",
+  "categoryId": "bilim",
+  "tags": [
+    "yaşanabilirlik",
+    "atmosfer",
+    "sera etkisi",
+    "manyetik alan"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-earth",
+  "publishedAt": "2026-12-03",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 2,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Güneş Sistemi’nde sekiz gezegen var; ancak bugüne kadar yaşam izine rastladığımız tek yer Dünya. Bunun nedeni tek bir “şanslı” özellik değil. Gezegenimizi yaşanabilir kılan şey, birbirini destekleyen pek çok koşulun aynı anda ve uzun süre boyunca sürdürülebilmesi."
+      ]
+    },
+    {
+      "heading": "Doğru uzaklık: yaşanabilir kuşak",
+      "paragraphs": [
+        "Dünya, Güneş’ten ortalama yaklaşık 150 milyon kilometre uzakta yörüngede dolanır. Bu mesafe, gökbilimcilerin “yaşanabilir kuşak” adını verdiği bölgenin içinde kalır: Bir gezegenin yüzeyinde suyun sıvı hâlde bulunabileceği uzaklık aralığı. Daha yakında su buharlaşıp uzaya kaçabilir; daha uzakta ise kalıcı olarak donabilir.",
+        "Yine de uzaklık tek başına yetmez. Venüs, yaşanabilir kuşağın iç sınırına yakın olmasına rağmen yoğun karbondioksit atmosferi nedeniyle yüzeyinde yaklaşık 460 °C sıcaklık taşır. Bu, atmosferin en az konum kadar belirleyici olduğunu gösterir."
+      ]
+    },
+    {
+      "heading": "Isıyı dengeleyen bir atmosfer",
+      "paragraphs": [
+        "Atmosferdeki su buharı, karbondioksit ve metan gibi gazlar, yüzeyden yayılan ısının bir kısmını tutar. Sera etkisi denen bu süreç olmasaydı, Dünya’nın ortalama yüzey sıcaklığı yaklaşık −18 °C olurdu. Gerçekte bu değer yaklaşık 15 °C civarındadır. Yani doğal sera etkisi yaşam için gereklidir; sorun, bu dengenin hızla değişmesidir.",
+        "Stratosferdeki ozon tabakası ise Güneş’ten gelen zararlı morötesi ışınların büyük bölümünü soğurur. Karadaki yaşamın yaygınlaşması, bu koruyucu tabakanın oluşmasıyla yakından ilişkilidir."
+      ]
+    },
+    {
+      "heading": "Sıvı su ve uzun vadeli iklim döngüleri",
+      "paragraphs": [
+        "Okyanuslar yüzeyin yaklaşık yüzde 71’ini kaplar. Su, kimyasal tepkimeler için mükemmel bir çözücüdür ve büyük ısı sığası sayesinde sıcaklık değişimlerini yumuşatır.",
+        "Levha tektoniği de bu tabloda önemli bir rol oynar. Karbonat–silikat döngüsü olarak bilinen süreçte karbondioksit; yağmurla kayalara bağlanır, okyanus tabanında birikir ve volkanizmayla yeniden atmosfere döner. Milyonlarca yıllık bu döngünün, iklimi uzun vadede belirli sınırlar içinde tutmaya yardımcı olduğu düşünülüyor."
+      ]
+    },
+    {
+      "heading": "Görünmez kalkan ve sessiz bir dengeleyici",
+      "paragraphs": [
+        "Dünya’nın sıvı dış çekirdeğindeki hareketler bir manyetik alan oluşturur. Bu alan, Güneş rüzgârındaki yüklü parçacıkların büyük bölümünü saptırır. Manyetik alanın atmosferin korunmasına ne ölçüde katkı sağladığı ise bilim insanları arasında hâlâ tartışılan bir konudur.",
+        "Ay da görünenden daha önemli olabilir. Birçok araştırmacıya göre büyük uydumuz, Dünya’nın eksen eğikliğini yaklaşık 23,4 derece civarında görece kararlı tutarak mevsimlerin aşırı dalgalanmasını sınırlar."
+      ]
+    },
+    {
+      "heading": "Yaşamın tarifi: su, enerji ve kimya",
+      "paragraphs": [
+        "Biyologlar, bildiğimiz yaşam için genellikle üç temel gereksinimden söz eder: sıvı bir çözücü, bir enerji kaynağı ve karbon, hidrojen, azot, oksijen, fosfor ve kükürt gibi temel elementler. Dünya bu üçünü aynı anda sunar. Güneş ışığı fotosentezi besler; okyanus tabanındaki hidrotermal bacalar ise ışığın hiç ulaşmadığı yerlerde kimyasal enerjiyle yaşayan toplulukları destekler.",
+        "Bu ikinci örnek, yaşamın yalnızca güneşli yüzeylerde değil, beklenmedik ortamlarda da var olabileceğini gösterdi. Bu nedenle gökbilimciler, buzla kaplı yüzeylerinin altında sıvı okyanus bulunduğu düşünülen Jüpiter’in uydusu Europa ve Satürn’ün uydusu Enceladus’u da dikkatle inceliyor."
+      ]
+    },
+    {
+      "heading": "Uzun bir zaman çizelgesi",
+      "paragraphs": [
+        "Dünya yaklaşık 4,5 milyar yıl önce oluştu. Bilinen en eski yaşam izlerinin yaşı konusunda tartışmalar sürse de, mikrobiyal yaşamın en az 3,5 milyar yıldır var olduğu genel kabul görür. Atmosferde kalıcı oksijen birikimi ise yaklaşık 2,4 milyar yıl önce, fotosentez yapan mikroorganizmaların etkisiyle başladı. Bugün soluduğumuz havanın kimyası, gezegenle yaşamın milyarlarca yıllık ortak öyküsünün bir sonucudur.",
+        "Bu uzun süre boyunca gezegen buzul dönemleri, büyük volkanik olaylar ve kitlesel yok oluşlar yaşadı. Yaşanabilirlik hiçbir zaman sabit bir durum olmadı; Dünya’nın asıl özelliği, bu dalgalanmalara rağmen sıvı suyu ve yaşamı korumayı başarmasıdır."
+      ]
+    },
+    {
+      "heading": "Bir denge, bir sorumluluk",
+      "paragraphs": [
+        "Bugün binlerce ötegezegen biliniyor ve bazıları yıldızlarının yaşanabilir kuşağında yer alıyor. Ancak bir gezegenin gerçekten yaşanabilir olup olmadığını anlamak için atmosferini, suyunu ve jeolojik etkinliğini de bilmemiz gerekir. Bu bilgiler çoğu zaman henüz elimizde değil.",
+        "Dünya’yı özel kılan, bu koşulların milyarlarca yıl boyunca birlikte işleyebilmiş olması. Bu dengenin kırılgan olduğunu bilmek, onu anlamanın ve korumanın ilk adımı."
+      ]
+    }
+  ],
+  "highlights": [
+    "Dünya’daki yaşam, gezegenimizin konumu, atmosferi ve suyun varlığı gibi birçok etkenin uyumuyla mümkün oluyor.",
+    "Doğal sera etkisi olmasaydı Dünya’nın ortalama yüzey sıcaklığı yaklaşık −18 °C olurdu.",
+    "Sıvı dış çekirdekteki hareketlerin oluşturduğu manyetik alan, Güneş rüzgârına karşı koruma sağlar.",
+    "Atmosferde kalıcı oksijen birikimi yaklaşık 2,4 milyar yıl önce, fotosentez yapan mikroorganizmalarla başladı."
+  ],
+  "glossary": [
+    {
+      "term": "Yaşanabilir kuşak",
+      "definition": "Bir yıldız çevresinde, gezegen yüzeyinde suyun sıvı hâlde bulunabileceği uzaklık aralığı."
+    },
+    {
+      "term": "Sera etkisi",
+      "definition": "Atmosferdeki bazı gazların yüzeyden yayılan ısının bir kısmını tutması."
+    },
+    {
+      "term": "Jeodinamo",
+      "definition": "Sıvı dış çekirdekteki akışların gezegenin manyetik alanını üretmesi süreci."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-kasting-1993",
+      "supports": "Yaşanabilir kuşak kavramı"
+    },
+    {
+      "sourceId": "src-laskar-1993",
+      "supports": "Ay’ın eksen eğikliğini dengeleyici etkisi"
+    },
+    {
+      "sourceId": "src-nasa-earth",
+      "supports": "Dünya’nın atmosferi, okyanusları ve manyetik alanı hakkında genel bilgi"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-cosmic-expansion"
+  ],
+  "questions": [
+    {
+      "id": "earth-habitability-q1",
+      "question": "“Yaşanabilir kuşak” neyi tanımlar?",
+      "options": [
+        "Yüzeyde suyun sıvı kalabileceği uzaklık aralığını.",
+        "Bir gezegenin en sıcak bölgesini.",
+        "Atmosferi en kalın gezegenleri.",
+        "Ay’ın yörüngesindeki güvenli bölgeyi."
+      ],
+      "explanation": "Yaşanabilir kuşak, bir yıldız çevresinde gezegen yüzeyinde sıvı suyun bulunabileceği uzaklık aralığıdır.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "earth-habitability-q2",
+      "question": "Doğal sera etkisi olmasaydı Dünya’nın ortalama yüzey sıcaklığı yaklaşık kaç olurdu?",
+      "options": [
+        "Yaklaşık −18 °C",
+        "Yaklaşık 15 °C",
+        "Yaklaşık 30 °C",
+        "Yaklaşık −80 °C"
+      ],
+      "explanation": "Sera gazları olmadan ortalama sıcaklık yaklaşık −18 °C olurdu; bugünkü ortalama yaklaşık 15 °C’dir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "earth-habitability-q3",
+      "question": "Ozon tabakasının yaşam için temel katkısı nedir?",
+      "options": [
+        "Zararlı morötesi ışınların çoğunu soğurur.",
+        "Gezegenin manyetik alanını üretir.",
+        "Okyanusların tuzluluğunu dengeler.",
+        "Ay’ın çekim etkisini azaltır."
+      ],
+      "explanation": "Stratosferdeki ozon, Güneş’ten gelen zararlı morötesi ışınların büyük bölümünü soğurur.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "earth-habitability-q4",
+      "question": "Dünya’nın manyetik alanı nereden kaynaklanır?",
+      "options": [
+        "Sıvı dış çekirdekteki hareketlerden.",
+        "Atmosferdeki şimşeklerden.",
+        "Ay’ın çekim kuvvetinden.",
+        "Okyanus akıntılarından."
+      ],
+      "explanation": "Sıvı demir–nikel dış çekirdekteki akışlar, “jeodinamo” adı verilen süreçle manyetik alanı oluşturur.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "earth-habitability-q5",
+      "question": "Karbonat–silikat döngüsü iklimi hangi zaman ölçeğinde etkiler?",
+      "options": [
+        "Milyonlarca yıllık süreçlerde.",
+        "Günler içinde.",
+        "Yalnızca mevsimler boyunca.",
+        "Yalnızca buzul çağlarında."
+      ],
+      "explanation": "Bu döngü kayaların aşınması, çökelme ve volkanizma yoluyla işler; etkisi milyonlarca yıllık ölçeklerde ortaya çıkar.",
+      "difficulty": "orta"
+    }
+  ]
+}

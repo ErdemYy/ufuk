@@ -1,0 +1,108 @@
+{
+  "id": "a-alphafold",
+  "slug": "alphafold-protein-katlanmasi",
+  "title": "AlphaFold ve Protein Katlanması Problemi",
+  "subtitle": "Yapay zekâ biyolojinin elli yıllık bir sorusuna nasıl yanıt buldu?",
+  "summary": "Proteinlerin üç boyutlu biçimini tahmin etmek onlarca yıl boyunca çok zordu. AlphaFold’un bu alanda yarattığı değişimi ve sınırlarını anlatıyoruz.",
+  "categoryId": "yapay-zeka",
+  "tags": [
+    "alphafold",
+    "protein",
+    "derin öğrenme",
+    "biyoloji"
+  ],
+  "difficulty": "ileri",
+  "cover": "img-dna",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Proteinler, amino asitlerin zincir hâlinde dizilmesiyle oluşur. Ancak bir proteinin işlevini belirleyen şey yalnızca bu dizi değil, zincirin katlanarak aldığı üç boyutlu biçimdir. Diziden biçimi tahmin etmek, biyolojinin onlarca yıllık en zor problemlerinden biri olarak görülüyordu."
+      ]
+    },
+    {
+      "heading": "Büyük sıçrama",
+      "paragraphs": [
+        "Deneysel yöntemlerle tek bir protein yapısını belirlemek aylar, hatta yıllar sürebiliyordu. 2020’deki CASP14 yarışmasında DeepMind’ın geliştirdiği AlphaFold, pek çok proteinin yapısını deneysel sonuçlara çok yakın doğrulukla tahmin etti. Yöntem 2021’de Nature dergisinde yayımlandı.",
+        "Ardından yüz milyonlarca proteinin tahmini yapısı herkese açık bir veritabanında paylaşıldı. 2024 Nobel Kimya Ödülü’nün yarısı, protein yapısı tahmini için Demis Hassabis ve John Jumper’a; diğer yarısı hesaplamalı protein tasarımı için David Baker’a verildi."
+      ]
+    },
+    {
+      "heading": "Sınırlar",
+      "paragraphs": [
+        "AlphaFold’un tahminleri her zaman eşit derecede güvenilir değildir; model her tahmin için bir güven puanı verir. Esnek ya da düzensiz bölgeler, proteinlerin başka moleküllerle etkileşirken nasıl hareket ettiği gibi konular hâlâ zorludur. Bu yüzden tahminler deneysel çalışmaların yerini almak yerine onlara yol gösteren güçlü bir araç olarak görülür."
+      ]
+    }
+  ],
+  "highlights": [
+    "Bir proteinin işlevi büyük ölçüde katlanarak aldığı üç boyutlu biçime bağlıdır.",
+    "AlphaFold 2020’deki CASP14 yarışmasında deneysel sonuçlara çok yakın tahminler üretti.",
+    "2024 Nobel Kimya Ödülü’nün bir yarısı protein yapısı tahmini için Hassabis ve Jumper’a verildi.",
+    "Tahminler güven puanıyla gelir ve deneysel çalışmaların yerini tamamen almaz."
+  ],
+  "glossary": [
+    {
+      "term": "Amino asit",
+      "definition": "Proteinlerin yapı taşı olan küçük organik moleküller."
+    },
+    {
+      "term": "Protein katlanması",
+      "definition": "Amino asit zincirinin işlevsel üç boyutlu biçimini alması süreci."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-jumper-2021",
+      "supports": "AlphaFold yöntemi ve doğruluğu"
+    },
+    {
+      "sourceId": "src-nobel-chemistry-2024",
+      "supports": "2024 Nobel Kimya Ödülü"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-dna",
+    "a-how-ai-learns"
+  ],
+  "questions": [
+    {
+      "id": "alphafold-q1",
+      "question": "Bir proteinin işlevini büyük ölçüde ne belirler?",
+      "options": [
+        "Üç boyutlu biçimi.",
+        "Rengi.",
+        "Ağırlığı.",
+        "Keşfedildiği yıl."
+      ],
+      "explanation": "Protein zincirinin katlanarak aldığı biçim işlevini belirler.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "alphafold-q2",
+      "question": "AlphaFold’un başarısı hangi yarışmada dikkat çekti?",
+      "options": [
+        "CASP14",
+        "Olimpiyat Oyunları",
+        "Turing Ödülü töreni",
+        "Bilim fuarı"
+      ],
+      "explanation": "2020’deki CASP14’te AlphaFold deneysel sonuçlara çok yakın tahminler yaptı.",
+      "difficulty": "ileri"
+    },
+    {
+      "id": "alphafold-q3",
+      "question": "AlphaFold tahminleri hakkında hangisi doğrudur?",
+      "options": [
+        "Her tahmin bir güven puanıyla gelir ve deneylerin yerini tamamen almaz.",
+        "Her zaman yüzde yüz doğrudur.",
+        "Yalnızca bitki proteinlerinde çalışır.",
+        "Hiç yayımlanmamıştır."
+      ],
+      "explanation": "Model güven puanı verir; düzensiz bölgeler gibi konular hâlâ zordur.",
+      "difficulty": "orta"
+    }
+  ]
+}

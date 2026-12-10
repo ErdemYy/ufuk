@@ -24,7 +24,7 @@ export const IconButton = forwardRef<HTMLButtonElement, Props>(function IconButt
       type={type}
       aria-label={label}
       title={label}
-      className={`ufuk-pressable inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full ${toneClass} ${className}`}
+      className={`ufuk-pressable relative inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full ${toneClass} ${className}`}
       {...rest}
     >
       {children}

@@ -1,0 +1,104 @@
+{
+  "id": "a-newton-renk",
+  "slug": "newton-prizma-ve-renklerin-dogasi",
+  "title": "Newton, Prizma ve Renklerin Doğası",
+  "subtitle": "Beyaz ışık gerçekten beyaz mı?",
+  "summary": "Bir cam prizma, ışık ve renk hakkındaki düşüncemizi değiştirdi. Newton’un deneylerini ve renk çemberinin sanata etkisini anlatıyoruz.",
+  "categoryId": "sanat",
+  "tags": [
+    "renk",
+    "ışık",
+    "newton",
+    "prizma"
+  ],
+  "difficulty": "orta",
+  "cover": "img-prism",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "17. yüzyılda pek çok kişi, prizmadan geçen ışıkta görülen renklerin camın ışığı “boyamasıyla” oluştuğunu düşünüyordu. Isaac Newton bu fikri deneylerle sınadı ve 1672’de yayımladığı mektubunda çarpıcı bir sonuç ortaya koydu: Beyaz ışık, farklı renklerdeki ışınların bir karışımıdır."
+      ]
+    },
+    {
+      "heading": "Kritik deney",
+      "paragraphs": [
+        "Newton karanlık bir odada, panjurdaki küçük bir delikten giren güneş ışığını prizmadan geçirdi ve duvarda uzun bir renk şeridi elde etti. Ardından bu şeritten tek bir rengi seçip ikinci bir prizmadan geçirdi. Işık yine kırıldı, ama rengi değişmedi.",
+        "Buradan şu sonuca vardı: Prizma renk üretmiyor, beyaz ışıktaki renkleri farklı açılarla kırarak birbirinden ayırıyordu. Her renk kendine özgü bir kırılma derecesine sahipti."
+      ]
+    },
+    {
+      "heading": "Renk çemberi",
+      "paragraphs": [
+        "Newton renkleri bir çember üzerinde düzenledi ve tayfın iki ucundaki kırmızıyla mor arasındaki geçişi birleştirdi. Bu düzenleme, renkleri karıştırma ve tamamlayıcı renkler üzerine sonraki çalışmalara ilham verdi.",
+        "Sanatçılar için renk çemberi, uyumlu ve zıt renkleri düşünmenin pratik bir aracına dönüştü. Ancak ışığın karışımıyla boyaların karışımı aynı kurallara uymaz: Renkli ışıkları üst üste bindirmek parlaklığı artırırken, boyaları karıştırmak genellikle rengi koyulaştırır."
+      ]
+    }
+  ],
+  "highlights": [
+    "Newton, beyaz ışığın farklı renklerdeki ışınların karışımı olduğunu gösterdi.",
+    "İkinci prizma deneyi, tek bir rengin yeniden kırıldığında değişmediğini ortaya koydu.",
+    "Prizma renk üretmez; renkleri farklı açılarla kırarak birbirinden ayırır.",
+    "Işığın karışımı ile boyaların karışımı aynı biçimde işlemez."
+  ],
+  "glossary": [
+    {
+      "term": "Kırılma",
+      "definition": "Işığın bir ortamdan diğerine geçerken yön değiştirmesi."
+    },
+    {
+      "term": "Tayf",
+      "definition": "Beyaz ışığın ayrıştığı renklerin sıralı dizisi."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-newton-1672",
+      "supports": "Işık ve renk üzerine deneyler"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-vermeer-sutcu-kiz"
+  ],
+  "questions": [
+    {
+      "id": "newton-renk-q1",
+      "question": "Newton’a göre beyaz ışık nedir?",
+      "options": [
+        "Farklı renklerdeki ışınların karışımı.",
+        "Tek ve saf bir renk.",
+        "Prizmanın ürettiği bir yanılsama.",
+        "Yalnızca Güneş’e özgü bir boya."
+      ],
+      "explanation": "Newton, beyaz ışığın renklerin karışımı olduğunu deneylerle gösterdi.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "newton-renk-q2",
+      "question": "İkinci prizma deneyinde ne gözlendi?",
+      "options": [
+        "Tek bir renk yeniden kırıldı ama rengi değişmedi.",
+        "Renk tekrar beyaza döndü.",
+        "Işık tamamen kayboldu.",
+        "Yeni renkler ortaya çıktı."
+      ],
+      "explanation": "Bu sonuç, renklerin prizma tarafından üretilmediğini gösterdi.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "newton-renk-q3",
+      "question": "Boyaları karıştırmak genellikle nasıl bir sonuç verir?",
+      "options": [
+        "Rengi koyulaştırır.",
+        "Her zaman beyaz verir.",
+        "Parlaklığı artırır.",
+        "Işık yayar."
+      ],
+      "explanation": "Boya karışımı ışığın bir kısmını soğurduğu için rengi koyulaştırma eğilimindedir.",
+      "difficulty": "ileri"
+    }
+  ]
+}

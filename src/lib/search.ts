@@ -1,49 +1,41 @@
-import type { Article } from '../types/content'
-import { getCategory } from '../data/categories'
+import type { CatalogEntry } from '../content/types'
+import { normalizeTr } from '../content/core'
 
-/** Türkçe büyük/küçük harf ve aksan farklarını yok sayan normalleştirme. */
-export function normalizeTr(value: string): string {
-  return value
-    .toLocaleLowerCase('tr-TR')
-    .replace(/ı/g, 'i')
-    .replace(/ğ/g, 'g')
-    .replace(/ü/g, 'u')
-    .replace(/ş/g, 's')
-    .replace(/ö/g, 'o')
-    .replace(/ç/g, 'c')
-    .replace(/[âà]/g, 'a')
-    .replace(/[îì]/g, 'i')
-    .replace(/[ûù]/g, 'u')
-    .replace(/[’'`]/g, '')
-    .replace(/\s+/g, ' ')
-    .trim()
-}
+export { normalizeTr }
 
 /**
- * Demo arama: başlık > kategori > özet > gövde sırasıyla puanlar.
- * Gerçek arama altyapısı sonraki fazlarda ele alınacaktır.
+ * Yerel bilgi kütüphanesi araması. Katalogdaki normalleştirilmiş alanlar
+ * derleme sırasında hazırlanır; arama ana iş parçacığında milisaniyeler sürer.
+ *
+ * Puanlama: başlık (tam kelime 8, parça 6) > başlangıç eşleşmesi > etiket,
+ * kategori, sözlük ve özet (2). Her terim en az bir alanda geçmelidir.
  */
-export function searchArticles(list: Article[], query: string): Article[] {
+export function searchCatalog(list: CatalogEntry[], query: string, limit = 60): CatalogEntry[] {
   const q = normalizeTr(query)
   if (q.length < 2) return []
-  const terms = q.split(' ')
-  const scored = list
-    .map((a) => {
-      const title = normalizeTr(a.title)
-      const cat = normalizeTr(getCategory(a.category).name)
-      const summary = normalizeTr(a.summary)
-      const body = normalizeTr(a.content.map((b) => b.text).join(' '))
-      let score = 0
-      for (const t of terms) {
-        if (title.includes(t)) score += 6
-        if (cat.includes(t)) score += 4
-        if (summary.includes(t)) score += 2
-        if (body.includes(t)) score += 1
+  const terms = q.split(' ').filter((t) => t.length > 0)
+  const scored: { a: CatalogEntry; score: number }[] = []
+  for (const a of list) {
+    const { title, text } = a.search
+    let score = 0
+    let all = true
+    for (const t of terms) {
+      const inTitle = title.includes(t)
+      const inText = text.includes(t)
+      if (!inTitle && !inText) {
+        all = false
+        break
       }
-      const allMatch = terms.every((t) => title.includes(t) || cat.includes(t) || summary.includes(t) || body.includes(t))
-      return { a, score: allMatch ? score : 0 }
-    })
-    .filter((x) => x.score > 0)
-    .sort((x, y) => y.score - x.score)
-  return scored.map((x) => x.a)
+      if (inTitle) score += new RegExp(`(^| )${escapeRe(t)}( |$)`).test(title) ? 8 : 6
+      if (title.startsWith(t)) score += 2
+      if (inText) score += 2
+    }
+    if (all) scored.push({ a, score })
+  }
+  scored.sort((x, y) => y.score - x.score || x.a.title.localeCompare(y.a.title, 'tr'))
+  return scored.slice(0, limit).map((x) => x.a)
+}
+
+function escapeRe(s: string) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 }

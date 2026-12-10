@@ -1,0 +1,103 @@
+{
+  "id": "a-gobekli-tepe",
+  "slug": "gobekli-tepe",
+  "title": "Göbekli Tepe: Tarımdan Önce Anıtlar",
+  "subtitle": "Avcı-toplayıcılar dev taş yapıları nasıl ve neden inşa etti?",
+  "summary": "Şanlıurfa yakınlarındaki Göbekli Tepe, insanlık tarihinin bilinen en eski anıtsal yapılarından bazılarını barındırıyor. Bulguların neden bu kadar heyecan yarattığını anlatıyoruz.",
+  "categoryId": "tarih",
+  "tags": [
+    "göbekli tepe",
+    "neolitik",
+    "arkeoloji",
+    "anadolu"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-gobekli-tepe",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Göbekli Tepe, Şanlıurfa’nın kuzeydoğusunda bir tepenin üzerinde yer alır. Burada ortaya çıkarılan büyük taş yapılar, yaklaşık 11.500 yıl öncesinden başlayarak, yani Çanak Çömleksiz Neolitik dönemde inşa edildi. Alan 2018’de UNESCO Dünya Mirası Listesi’ne alındı."
+      ]
+    },
+    {
+      "heading": "T biçimli dikilitaşlar",
+      "paragraphs": [
+        "Yapıların en dikkat çekici öğeleri, daire ya da oval planlı duvarların içine yerleştirilmiş T biçimli dikilitaşlardır. Bazıları birkaç metre yüksekliğindedir. Dikilitaşların üzerinde tilki, yaban domuzu, yılan ve akbaba gibi hayvanların kabartmaları görülür; bazılarında kollar ve eller işlenmiştir, bu da onların insan benzeri figürleri temsil ettiğini düşündürür."
+      ]
+    },
+    {
+      "heading": "Neden önemli?",
+      "paragraphs": [
+        "Uzun süre, anıtsal yapıların ancak insanlar tarıma geçip yerleşik hayata başladıktan sonra inşa edilebildiği düşünülüyordu. Göbekli Tepe, bu tür yapıların tarım henüz yaygınlaşmamışken, avcı-toplayıcı topluluklar tarafından yapıldığını gösterdi.",
+        "Alanın işlevi hâlâ tartışılıyor. İlk kazı başkanı Klaus Schmidt burayı bir tören merkezi olarak yorumlamıştı; sonraki çalışmalar ise alanda konut yapıları, su toplama sistemleri ve günlük yaşam izleri ortaya koyarak daha karmaşık bir tablo çizdi. Yakın çevredeki Karahantepe gibi alanlar da bölgenin ne kadar zengin olduğunu gösteriyor."
+      ]
+    }
+  ],
+  "highlights": [
+    "Göbekli Tepe’nin yapıları yaklaşık 11.500 yıl öncesine kadar uzanır.",
+    "T biçimli dikilitaşlar hayvan kabartmaları taşır ve bazıları insan benzeri figürleri temsil eder.",
+    "Alan, anıtsal yapıların tarım yaygınlaşmadan önce inşa edilebildiğini gösterdi.",
+    "Göbekli Tepe 2018’de UNESCO Dünya Mirası Listesi’ne alındı."
+  ],
+  "glossary": [
+    {
+      "term": "Neolitik",
+      "definition": "Tarım ve hayvancılığın başladığı Cilalı Taş Çağı."
+    },
+    {
+      "term": "Avcı-toplayıcı",
+      "definition": "Geçimini avcılık ve yabani bitki toplayıcılığıyla sağlayan topluluk."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-unesco-gobeklitepe",
+      "supports": "Alanın tarihlendirmesi, mimarisi ve Dünya Mirası statüsü"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-ancient-greece"
+  ],
+  "questions": [
+    {
+      "id": "gobekli-tepe-q1",
+      "question": "Göbekli Tepe hangi ilimizdedir?",
+      "options": [
+        "Şanlıurfa",
+        "Nevşehir",
+        "Konya",
+        "Çorum"
+      ],
+      "explanation": "Göbekli Tepe, Şanlıurfa’nın kuzeydoğusunda yer alır.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "gobekli-tepe-q2",
+      "question": "Göbekli Tepe’nin en dikkat çekici yapı öğeleri nelerdir?",
+      "options": [
+        "T biçimli dikilitaşlar.",
+        "Piramitler.",
+        "Mozaik zeminler.",
+        "Kubbeli tapınaklar."
+      ],
+      "explanation": "Hayvan kabartmalı T biçimli dikilitaşlar alanın simgesidir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "gobekli-tepe-q3",
+      "question": "Göbekli Tepe hangi yaygın görüşü sorgulattı?",
+      "options": [
+        "Anıtsal yapıların ancak tarımdan sonra yapılabildiği görüşünü.",
+        "Dünyanın düz olduğu görüşünü.",
+        "Roma’nın Anadolu’yu fethettiği görüşünü.",
+        "Yazının Mısır’da icat edildiği görüşünü."
+      ],
+      "explanation": "Yapılar, tarım yaygınlaşmadan önce avcı-toplayıcılar tarafından inşa edildi.",
+      "difficulty": "orta"
+    }
+  ]
+}

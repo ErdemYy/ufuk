@@ -1,0 +1,105 @@
+{
+  "id": "a-yildiz-dogumu",
+  "slug": "yildizlar-nasil-dogar",
+  "title": "Yıldızlar Nasıl Doğar?",
+  "subtitle": "Gaz ve toz bulutlarından ışıldayan güneşlere",
+  "summary": "Kartal Bulutsusu’ndaki Yaratılış Sütunları, yıldızların doğduğu yerlerin en ünlü görüntülerinden biri. Bir yıldızın nasıl oluştuğunu adım adım anlatıyoruz.",
+  "categoryId": "uzay",
+  "tags": [
+    "yıldız",
+    "bulutsu",
+    "hubble",
+    "astrofizik"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-pillars",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Yıldızlar arasındaki boşluk tamamen boş değildir. Gaz, çoğunlukla hidrojen, ve tozdan oluşan soğuk ve yoğun bulutlar bulunur. Bu bulutların bazı bölgeleri kendi kütleçekimleri altında çökmeye başladığında yeni yıldızların hikâyesi başlar."
+      ]
+    },
+    {
+      "heading": "Çöküşten tutuşmaya",
+      "paragraphs": [
+        "Çöken bulut parçası küçülürken ısınır ve dönmeye başlar. Merkezde yoğun ve sıcak bir önyıldız oluşur; çevresindeki malzeme ise düzleşerek bir disk hâline gelir. Bu diskler, ileride gezegenlerin oluşabileceği ortamlardır.",
+        "Merkezdeki sıcaklık ve basınç yeterince yükseldiğinde hidrojen çekirdekleri birleşerek helyuma dönüşmeye başlar. Bu nükleer kaynaşma, yıldızın milyarlarca yıl boyunca parlamasını sağlayan enerji kaynağıdır."
+      ]
+    },
+    {
+      "heading": "Yaratılış Sütunları",
+      "paragraphs": [
+        "Kartal Bulutsusu’ndaki ünlü sütunlar, Hubble Uzay Teleskobu’nun 1995’te çektiği görüntüyle tanındı. Sütunlar, yakındaki sıcak ve genç yıldızların yaydığı güçlü ışınımla yavaş yavaş aşınan yoğun gaz ve toz kütleleridir. Uçlarındaki yoğun bölgelerde yeni yıldızlar oluşmaktadır.",
+        "Yani aynı ışınım hem yeni yıldızların çevresini şekillendirir hem de onları doğuran bulutu zamanla dağıtır. Yıldız oluşumu, yaratma ve yok etmenin iç içe geçtiği bir süreçtir."
+      ]
+    }
+  ],
+  "highlights": [
+    "Yıldızlar, soğuk ve yoğun gaz ve toz bulutlarının çökmesiyle oluşur.",
+    "Çöken bulutun merkezinde bir önyıldız, çevresinde ise gezegenlerin oluşabileceği bir disk oluşur.",
+    "Yıldızların enerji kaynağı, hidrojenin helyuma dönüştüğü nükleer kaynaşmadır.",
+    "Yaratılış Sütunları, genç yıldızların ışınımıyla aşınan yıldız doğum bölgeleridir."
+  ],
+  "glossary": [
+    {
+      "term": "Önyıldız",
+      "definition": "Henüz çekirdeğinde kararlı nükleer kaynaşma başlamamış, oluşum aşamasındaki yıldız."
+    },
+    {
+      "term": "Nükleer kaynaşma",
+      "definition": "Hafif atom çekirdeklerinin birleşerek daha ağır çekirdekler oluşturması ve enerji açığa çıkarması."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-esahubble-pillars",
+      "supports": "Yaratılış Sütunları’nın yeniden görüntülenmesi"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-cosmic-expansion",
+    "a-black-holes"
+  ],
+  "questions": [
+    {
+      "id": "yildiz-dogumu-q1",
+      "question": "Yıldızlar neyin çökmesiyle oluşur?",
+      "options": [
+        "Gaz ve toz bulutlarının.",
+        "Eski gezegenlerin.",
+        "Kara deliklerin.",
+        "Kuyruklu yıldızların."
+      ],
+      "explanation": "Soğuk ve yoğun yıldızlararası bulutların bölgeleri kütleçekimiyle çöker.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "yildiz-dogumu-q2",
+      "question": "Bir yıldızın temel enerji kaynağı nedir?",
+      "options": [
+        "Nükleer kaynaşma.",
+        "Kimyasal yanma.",
+        "Elektrik akımı.",
+        "Rüzgâr."
+      ],
+      "explanation": "Yıldızların çekirdeğinde hidrojen helyuma kaynaşarak enerji üretir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "yildiz-dogumu-q3",
+      "question": "Yaratılış Sütunları neden yavaş yavaş aşınır?",
+      "options": [
+        "Yakındaki sıcak genç yıldızların ışınımı yüzünden.",
+        "Bir gezegenle çarpıştıkları için.",
+        "Hubble’ın ışığı nedeniyle.",
+        "İçlerindeki su donduğu için."
+      ],
+      "explanation": "Güçlü ışınım sütunlardaki gazı yavaş yavaş buharlaştırır.",
+      "difficulty": "orta"
+    }
+  ]
+}

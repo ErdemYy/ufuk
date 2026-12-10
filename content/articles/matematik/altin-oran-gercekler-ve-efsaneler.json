@@ -1,0 +1,124 @@
+{
+  "id": "a-altin-oran",
+  "slug": "altin-oran-gercekler-ve-efsaneler",
+  "title": "Altın Oran: Gerçekler ve Efsaneler",
+  "subtitle": "Nautilus kabuğu gerçekten altın oranla mı büyür?",
+  "summary": "Altın oran matematiğin en sevilen sayılarından biri; ama hakkında anlatılanların bir kısmı efsaneden ibaret. Neyin doğru, neyin abartı olduğunu birlikte ayıklıyoruz.",
+  "categoryId": "matematik",
+  "tags": [
+    "altın oran",
+    "fibonacci",
+    "sayılar",
+    "doğada matematik"
+  ],
+  "difficulty": "orta",
+  "cover": "img-nautilus",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Bir doğru parçasını öyle iki parçaya böl ki, bütünün büyük parçaya oranı, büyük parçanın küçük parçaya oranına eşit olsun. Bu oran yaklaşık 1,618’dir ve “altın oran” olarak bilinir; genellikle Yunan harfi φ (fi) ile gösterilir. Öklid, Elemanlar’da bu bölmeyi “aşırı ve orta oranda bölme” olarak tanımlamıştı."
+      ]
+    },
+    {
+      "heading": "Fibonacci ile bağlantısı",
+      "paragraphs": [
+        "13. yüzyılda Pisalı Leonardo, yani Fibonacci, Liber Abaci adlı kitabında tavşan çiftlerinin çoğalmasıyla ilgili bir problem sordu. Ortaya çıkan dizide her sayı kendinden önceki iki sayının toplamıdır: 1, 1, 2, 3, 5, 8, 13, 21… Ardışık iki terimin oranı ilerledikçe altın orana giderek yaklaşır.",
+        "Ayçiçeği tablasındaki tohum sıraları ve çam kozalaklarındaki sarmallar gibi bazı bitki yapılarında Fibonacci sayılarına sıkça rastlanır. Bunun, büyüme sırasında yeni parçaların yerleşme biçimiyle ilişkili olduğu düşünülür."
+      ]
+    },
+    {
+      "heading": "Efsaneler",
+      "paragraphs": [
+        "Nautilus kabuğunun altın oranla büyüdüğü sık sık söylenir. Kabuk gerçekten logaritmik bir sarmal oluşturur; ancak ölçümler, büyüme oranının genellikle altın orandan belirgin biçimde farklı olduğunu gösterir.",
+        "Parthenon’un, Mona Lisa’nın ya da “en güzel” insan yüzünün altın orana göre tasarlandığı iddiaları da çoğu zaman seçici ölçümlere dayanır. Yeterince çok uzunluk ölçerseniz bazılarının oranı 1,6’ya yakın çıkacaktır. Matematikçi Clement Falbo, 2005’te yayımladığı makalesinde bu tür iddiaların birçoğunun kanıtlarla desteklenmediğini ayrıntılı biçimde tartıştı."
+      ]
+    }
+  ],
+  "highlights": [
+    "Altın oran yaklaşık 1,618’dir ve Öklid’in Elemanlar’ında tanımlanan bir bölmeyle ortaya çıkar.",
+    "Fibonacci dizisindeki ardışık terimlerin oranı altın orana yaklaşır.",
+    "Nautilus kabuğu logaritmik bir sarmaldır, ama büyüme oranı genellikle altın orandan farklıdır.",
+    "Sanat eserleri ve yapılar hakkındaki altın oran iddialarının çoğu seçici ölçümlere dayanır."
+  ],
+  "glossary": [
+    {
+      "term": "Altın oran (φ)",
+      "definition": "Yaklaşık 1,618 olan, bütünün büyük parçaya oranının büyük parçanın küçük parçaya oranına eşit olduğu sayı."
+    },
+    {
+      "term": "Fibonacci dizisi",
+      "definition": "Her terimin kendinden önceki iki terimin toplamı olduğu sayı dizisi."
+    },
+    {
+      "term": "Logaritmik sarmal",
+      "definition": "Büyüdükçe biçimini koruyan, merkezden uzaklaştıkça açılan sarmal."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-mactutor-fibonacci",
+      "supports": "Fibonacci’nin hayatı ve Liber Abaci"
+    },
+    {
+      "sourceId": "src-falbo-2005",
+      "supports": "Altın oran iddialarına eleştirel bakış ve nautilus ölçümleri"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-sifirin-hikayesi"
+  ],
+  "questions": [
+    {
+      "id": "altin-oran-q1",
+      "question": "Altın oran yaklaşık kaçtır?",
+      "options": [
+        "1,618",
+        "3,14",
+        "2,718",
+        "1,414"
+      ],
+      "explanation": "Altın oran φ, yaklaşık 1,618’e eşittir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "altin-oran-q2",
+      "question": "Fibonacci dizisinde 8’den sonraki sayı nedir?",
+      "options": [
+        "13",
+        "12",
+        "16",
+        "11"
+      ],
+      "explanation": "Her terim önceki iki terimin toplamıdır: 5 + 8 = 13.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "altin-oran-q3",
+      "question": "Nautilus kabuğu hakkında hangisi doğrudur?",
+      "options": [
+        "Logaritmik bir sarmaldır, ama oranı genellikle altın orandan farklıdır.",
+        "Tam olarak altın oranla büyür.",
+        "Hiç sarmal değildir.",
+        "Fibonacci tarafından keşfedilmiştir."
+      ],
+      "explanation": "Ölçümler, nautilusun büyüme oranının çoğunlukla altın oranla örtüşmediğini gösterir.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "altin-oran-q4",
+      "question": "Sanat eserlerindeki altın oran iddialarına neden temkinle yaklaşılmalı?",
+      "options": [
+        "Çoğu seçici ölçümlere dayanır.",
+        "Altın oran hiç hesaplanamaz.",
+        "Sanatçılar hiç ölçü kullanmaz.",
+        "Bütün eserler tam olarak altın orandadır."
+      ],
+      "explanation": "Yeterince çok uzunluk ölçüldüğünde bazı oranlar rastlantıyla 1,6’ya yakın çıkabilir.",
+      "difficulty": "ileri"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "a-sifirin-hikayesi",
+  "slug": "sifirin-hikayesi",
+  "title": "Sıfırın Hikâyesi: Hiçliğin Sayıya Dönüşmesi",
+  "subtitle": "En sıradan rakam, insanlık tarihinin en büyük buluşlarından biri",
+  "summary": "Sıfır hem bir yer tutucu hem de kendi başına bir sayıdır. Hindistan’dan Bağdat’a, oradan Avrupa’ya uzanan yolculuğunu anlatıyoruz.",
+  "categoryId": "matematik",
+  "tags": [
+    "sıfır",
+    "sayı sistemi",
+    "matematik tarihi",
+    "harezmi"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-nautilus",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Bugün 205 ile 25 arasındaki farkı hiç düşünmeden okuyoruz. Oysa bu kolaylık, sıfırın basamak değerli bir sayı sisteminde boş bir basamağı gösteren işaret olarak kullanılmasına dayanır. Bu fikrin ortaya çıkışı ve kabul görmesi binlerce yıl sürdü."
+      ]
+    },
+    {
+      "heading": "Yer tutucudan sayıya",
+      "paragraphs": [
+        "Babilliler altmışlık sayı sistemlerinde boş basamağı göstermek için bir süre sonra özel bir işaret kullanmaya başladı; Maya takviminde de sıfır işlevi gören bir simge vardı. Ancak bu işaretler hesaplarda kendi başına bir sayı olarak kullanılmıyordu.",
+        "Sıfırı toplama, çıkarma ve çarpma kurallarıyla birlikte gerçek bir sayı olarak ele alan bilinen ilk metinlerden biri, Hint matematikçi Brahmagupta’nın 628’de yazdığı Brahmasphutasiddhanta’dır. Brahmagupta örneğin bir sayıdan kendisi çıkarıldığında sıfır kaldığını açıkça kurallaştırdı."
+      ]
+    },
+    {
+      "heading": "Bağdat’tan Avrupa’ya",
+      "paragraphs": [
+        "Hint sayı sistemi İslam dünyasına ulaştı. 9. yüzyılda Bağdat’ta çalışan el-Harezmi, bu sistemle hesap yapmayı anlatan bir eser yazdı. Eserin Latince çevirileri Avrupa’da yeni yöntemi yaydı; “algoritma” kelimesi de Harezmi’nin adının Latinceleşmiş biçiminden gelir.",
+        "Fibonacci’nin 1202 tarihli Liber Abaci’si, Hint-Arap rakamlarının Avrupa’da tanınmasında önemli rol oynadı. Yine de Roma rakamlarının ticari kayıtlardan tamamen çekilmesi yüzyıllar aldı."
+      ]
+    }
+  ],
+  "highlights": [
+    "Sıfır hem boş basamağı gösteren bir işaret hem de kendi başına bir sayıdır.",
+    "Brahmagupta 628’de sıfırla işlem kurallarını tanımlayan ilk bilinen metinlerden birini yazdı.",
+    "El-Harezmi’nin eserleri Hint-Arap sayı sisteminin yayılmasında önemli rol oynadı.",
+    "“Algoritma” kelimesi el-Harezmi’nin adından türemiştir."
+  ],
+  "glossary": [
+    {
+      "term": "Basamak değeri",
+      "definition": "Bir rakamın değerinin bulunduğu konuma göre değişmesi."
+    },
+    {
+      "term": "Yer tutucu",
+      "definition": "Boş bir basamağı gösteren işaret."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-mactutor-zero",
+      "supports": "Sıfırın tarihi ve farklı uygarlıklardaki kullanımı"
+    },
+    {
+      "sourceId": "src-mactutor-brahmagupta",
+      "supports": "Brahmagupta’nın sıfırla işlem kuralları"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-altin-oran"
+  ],
+  "questions": [
+    {
+      "id": "sifirin-hikayesi-q1",
+      "question": "Sıfırla işlem kurallarını tanımlayan ilk bilinen metinlerden birini kim yazdı?",
+      "options": [
+        "Brahmagupta",
+        "Öklid",
+        "Arşimet",
+        "Newton"
+      ],
+      "explanation": "Brahmagupta 628’de sıfırla toplama, çıkarma ve çarpma kurallarını yazdı.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "sifirin-hikayesi-q2",
+      "question": "“Algoritma” kelimesi kimin adından türemiştir?",
+      "options": [
+        "El-Harezmi",
+        "Fibonacci",
+        "Pisagor",
+        "Descartes"
+      ],
+      "explanation": "Kelime, el-Harezmi’nin adının Latinceleşmiş biçiminden gelir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "sifirin-hikayesi-q3",
+      "question": "Basamak değerli bir sistemde sıfırın temel görevlerinden biri nedir?",
+      "options": [
+        "Boş bir basamağı göstermek.",
+        "Sayıları renklendirmek.",
+        "Yalnızca kesirleri göstermek.",
+        "Negatif sayıları yasaklamak."
+      ],
+      "explanation": "Sıfır, 205 gibi sayılarda boş basamağı belirtir.",
+      "difficulty": "baslangic"
+    }
+  ]
+}

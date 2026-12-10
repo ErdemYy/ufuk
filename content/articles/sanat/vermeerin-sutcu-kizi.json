@@ -1,0 +1,104 @@
+{
+  "id": "a-vermeer-sutcu-kiz",
+  "slug": "vermeerin-sutcu-kizi",
+  "title": "Vermeer’in Sütçü Kız’ı: Sıradan Bir Anın Işığı",
+  "subtitle": "Mutfakta süt döken bir kadın neden başyapıt sayılıyor?",
+  "summary": "Johannes Vermeer, gündelik bir sahneyi ışık, renk ve sessizlikle olağanüstü kıldı. Sütçü Kız’a yakından bakıp ressamın tekniğini keşfediyoruz.",
+  "categoryId": "sanat",
+  "tags": [
+    "vermeer",
+    "hollanda resmi",
+    "ışık",
+    "barok"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-milkmaid",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Sütçü Kız, Hollandalı ressam Johannes Vermeer’in 1660 dolaylarında yaptığı küçük bir tablodur; bugün Amsterdam’daki Rijksmuseum’da sergilenir. Resimde bir mutfakta, pencereden gelen ışıkta testiden bir kaba dikkatle süt döken bir kadın görürüz. Konu sade, ama etkisi güçlüdür."
+      ]
+    },
+    {
+      "heading": "Işığın ressamı",
+      "paragraphs": [
+        "Vermeer, ışığın yüzeylere nasıl düştüğünü sabırla gözlemledi. Duvardaki çatlaklar, ekmek kabuğundaki parlak noktalar ve kadının kollarındaki ışık, küçük boya dokunuşlarıyla kurulur. Ekmeğin üzerindeki ışıltılı noktalar, yakından bakıldığında yalnızca küçük boya lekeleridir; uzaktan ise ışığın kendisi gibi görünür.",
+        "Kadının önlüğündeki yoğun mavi, o dönemde son derece pahalı olan ve lapis lazuli taşından elde edilen ultramarin pigmentiyle yapılmıştır. Vermeer’in bu değerli boyayı bir mutfak sahnesinde cömertçe kullanması dikkat çekicidir."
+      ]
+    },
+    {
+      "heading": "Gündelik hayatın değeri",
+      "paragraphs": [
+        "17. yüzyıl Hollanda’sında sanatçılar sıklıkla ev içi sahneleri, pazar yerlerini ve sıradan insanları resmetti. Vermeer bu geleneğin içinde, sakinliği ve dikkati yüceltir: Kadın tek bir işe odaklanmış, zaman sanki durmuştur.",
+        "Teknik incelemeler, Vermeer’in resmi yaparken bazı öğeleri değiştirdiğini ortaya koydu. Örneğin arka plandaki duvarda başlangıçta başka nesnelerin bulunduğu düşünülüyor. Ressam sahneyi sadeleştirerek bakışı kadına ve ışığa yönlendirmiştir."
+      ]
+    }
+  ],
+  "highlights": [
+    "Sütçü Kız, Vermeer’in 1660 dolaylarında yaptığı bir tablodur ve Rijksmuseum’da bulunur.",
+    "Ekmekteki parlak noktalar, uzaktan ışık gibi görünen küçük boya lekeleridir.",
+    "Önlükteki mavi, lapis lazuliden elde edilen pahalı ultramarin pigmentiyle yapıldı.",
+    "Vermeer sahneyi sadeleştirerek bakışı kadına ve ışığa yönlendirdi."
+  ],
+  "glossary": [
+    {
+      "term": "Pigment",
+      "definition": "Boyaya rengini veren toz hâlindeki madde."
+    },
+    {
+      "term": "Ultramarin",
+      "definition": "Lapis lazuli taşından elde edilen, tarihte çok değerli olan mavi pigment."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-rijks-milkmaid",
+      "supports": "Tablonun tarihi, tekniği ve incelemeleri"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-newton-renk"
+  ],
+  "questions": [
+    {
+      "id": "vermeer-sutcu-kiz-q1",
+      "question": "Sütçü Kız bugün hangi müzede sergilenir?",
+      "options": [
+        "Rijksmuseum",
+        "Louvre",
+        "Prado",
+        "British Museum"
+      ],
+      "explanation": "Tablo Amsterdam’daki Rijksmuseum koleksiyonundadır.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "vermeer-sutcu-kiz-q2",
+      "question": "Önlükteki mavi hangi pigmentle yapıldı?",
+      "options": [
+        "Ultramarin.",
+        "Kömür karası.",
+        "Toprak sarısı.",
+        "Kurşun beyazı."
+      ],
+      "explanation": "Lapis lazuliden elde edilen ultramarin o dönemde çok pahalıydı.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "vermeer-sutcu-kiz-q3",
+      "question": "Ekmeğin üzerindeki ışıltılı etki nasıl elde edildi?",
+      "options": [
+        "Küçük boya noktalarıyla.",
+        "Altın varakla.",
+        "Fotoğraf baskısıyla.",
+        "Cam parçalarıyla."
+      ],
+      "explanation": "Vermeer, uzaktan ışık gibi görünen küçük boya lekeleri kullandı.",
+      "difficulty": "orta"
+    }
+  ]
+}

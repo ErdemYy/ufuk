@@ -1,0 +1,109 @@
+{
+  "id": "a-bilimsel-yontem",
+  "slug": "bilim-nasil-calisir",
+  "title": "Bilim Nasıl Çalışır?",
+  "subtitle": "Gözlem, hipotez, sınama ve yanılabilirlik",
+  "summary": "Bilim kesin gerçeklerin listesi değil, dünyayı anlamak için sürekli kendini düzelten bir yöntemdir. Bilimsel düşünmenin temel adımlarını anlatıyoruz.",
+  "categoryId": "bilim",
+  "tags": [
+    "bilimsel yöntem",
+    "hipotez",
+    "deney",
+    "popper"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-prism",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Bilim çoğu zaman bir soruyla başlar: Bu neden böyle? Bilim insanları gözlemlerine dayanarak olası bir açıklama, yani bir hipotez önerir. Ardından hipotezden test edilebilir öngörüler çıkarır ve bunları deney ya da yeni gözlemlerle sınar."
+      ]
+    },
+    {
+      "heading": "Yanlışlanabilirlik",
+      "paragraphs": [
+        "Filozof Karl Popper, bilimsel bir iddianın ayırt edici özelliğinin yanlışlanabilir olması gerektiğini savundu: Bir iddia, hangi gözlemlerin onu çürüteceğini açıkça söyleyebilmelidir. “Yarın ya yağmur yağacak ya da yağmayacak” sözü her durumda doğrudur, ama dünya hakkında bize hiçbir şey öğretmez.",
+        "Popper’a göre ne kadar çok başarılı test geçerse geçsin bir kuram kesin olarak kanıtlanamaz; ancak sınavlardan geçtikçe güvenimiz artar. Bu görüş bilim felsefesinde etkili olmakla birlikte, bilimin gerçekte nasıl işlediğine dair tek açıklama değildir ve eleştirilmiştir."
+      ]
+    },
+    {
+      "heading": "Kendini düzelten bir süreç",
+      "paragraphs": [
+        "Bilimsel bulgular hakem değerlendirmesinden geçer, başka ekipler tarafından tekrarlanmaya çalışılır ve tartışılır. Tekrarlanamayan sonuçlar zamanla güven kaybeder. Bu yüzden tek bir çalışmaya değil, birçok bağımsız çalışmanın birlikte gösterdiğine bakmak daha güvenilirdir.",
+        "Bilimin görüşlerini yeni kanıtlarla değiştirmesi bir zayıflık değil, yöntemin gücüdür."
+      ]
+    }
+  ],
+  "highlights": [
+    "Bilim gözlem, hipotez ve sınama döngüsüyle ilerler.",
+    "Popper’a göre bilimsel bir iddia yanlışlanabilir olmalıdır.",
+    "Kuramlar kesin olarak kanıtlanamaz; ama sınavlardan geçtikçe güvenimiz artar.",
+    "Tek bir çalışmadan çok, birçok bağımsız çalışmanın ortak sonucuna bakmak daha güvenilirdir."
+  ],
+  "glossary": [
+    {
+      "term": "Hipotez",
+      "definition": "Bir olgu için önerilen ve sınanabilen açıklama."
+    },
+    {
+      "term": "Yanlışlanabilirlik",
+      "definition": "Bir iddianın, onu çürütebilecek gözlemlerin tanımlanabilmesi özelliği."
+    },
+    {
+      "term": "Hakem değerlendirmesi",
+      "definition": "Bir çalışmanın yayımlanmadan önce alanındaki uzmanlarca incelenmesi."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-sep-popper",
+      "supports": "Yanlışlanabilirlik ölçütü ve eleştirileri"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-sokrates",
+    "a-gokyuzu-mavi"
+  ],
+  "questions": [
+    {
+      "id": "bilimsel-yontem-q1",
+      "question": "Hipotez nedir?",
+      "options": [
+        "Bir olgu için önerilen ve sınanabilen açıklama.",
+        "Kesin olarak kanıtlanmış bir yasa.",
+        "Bir deneyin sonucu.",
+        "Bilimsel bir dergi."
+      ],
+      "explanation": "Hipotez, öngörüleri test edilebilen önerilmiş bir açıklamadır.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "bilimsel-yontem-q2",
+      "question": "Popper’a göre bilimsel bir iddianın özelliği nedir?",
+      "options": [
+        "Yanlışlanabilir olması.",
+        "Herkes tarafından beğenilmesi.",
+        "Hiç sınanamaması.",
+        "Eski olması."
+      ],
+      "explanation": "Bilimsel bir iddia hangi gözlemlerin onu çürüteceğini söyleyebilmelidir.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "bilimsel-yontem-q3",
+      "question": "Bir bulguya güvenmek için hangisi daha sağlıklıdır?",
+      "options": [
+        "Birçok bağımsız çalışmanın ortak sonucuna bakmak.",
+        "Yalnızca en yeni haberi okumak.",
+        "Tek bir çalışmaya dayanmak.",
+        "En çok paylaşılan videoya inanmak."
+      ],
+      "explanation": "Tekrarlanan ve bağımsız çalışmalarla desteklenen sonuçlar daha güvenilirdir.",
+      "difficulty": "baslangic"
+    }
+  ]
+}

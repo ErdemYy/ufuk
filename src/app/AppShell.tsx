@@ -1,6 +1,8 @@
 import { motion } from 'motion/react'
-import { useEffect } from 'react'
-import { Link, useLocation, useOutlet } from 'react-router'
+import { Suspense, useEffect } from 'react'
+import { Link, useLocation, useNavigate, useOutlet } from 'react-router'
+import { getMeta, onDataEvent } from '../data/db'
+import { useToast } from '../components/Toast'
 import { BottomNav, SideNav } from '../components/BottomNav'
 import { BrandSymbol, Wordmark } from '../components/Wordmark'
 
@@ -13,10 +15,31 @@ export function AppShell() {
   const location = useLocation()
   const outlet = useOutlet()
   const immersive = isImmersive(location.pathname)
+  const navigate = useNavigate()
+  const toast = useToast()
 
   useEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
   }, [location.pathname])
+
+  // İlk açılışta isteğe bağlı karşılama (yalnızca ana sayfadan, bir kez)
+  useEffect(() => {
+    if (location.pathname !== '/') return
+    void getMeta<string | null>('onboarding', null).then((v) => {
+      if (!v) navigate('/hosgeldin', { replace: true })
+    })
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
+  // Başka sekmede geri yükleme veya silme yapıldığında bilgilendir
+  useEffect(
+    () =>
+      onDataEvent((e) => {
+        if (e.type === 'replaced') toast.show('Veriler başka bir sekmede geri yüklendi')
+        if (e.type === 'cleared') toast.show('Veriler başka bir sekmede silindi')
+      }),
+    [toast],
+  )
 
   // Yalnızca giriş animasyonu: çıkış animasyonu rota bağlamı değiştiği için
   // eski sayfayı yeni verilerle yeniden çizebilir; bu yüzden kullanılmaz.
@@ -27,7 +50,7 @@ export function AppShell() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.24, ease: [0.22, 0.61, 0.36, 1] }}
     >
-      {outlet}
+      <Suspense fallback={<div className="min-h-[60dvh]" aria-busy="true" />}>{outlet}</Suspense>
     </motion.div>
   )
 

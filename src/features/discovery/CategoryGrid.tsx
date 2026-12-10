@@ -1,10 +1,10 @@
 import { Link } from 'react-router'
-import { categories } from '../../data/categories'
+import { categories, homeCategories } from '../../content/catalog'
 import { CategoryIcon } from '../../components/icons'
 
 /** Referanstaki iki sütunlu, dört kartlı kategori ızgarası. */
 export function CategoryGrid() {
-  const items = categories.filter((c) => c.featuredOnHome)
+  const items = homeCategories
   return (
     <section aria-labelledby="kategoriler-baslik" className="mt-[17px] px-[var(--ufuk-gutter-card)] md:px-0">
       <h2 id="kategoriler-baslik" className="ufuk-sr-only">
@@ -23,6 +23,11 @@ export function CategoryGrid() {
           </li>
         ))}
       </ul>
+      <div className="mt-[10px] flex justify-end">
+        <Link to="/kategoriler" className="ufuk-pressable inline-flex h-10 items-center gap-1 rounded-full px-3 text-[13.5px] font-medium text-bronze-text hover:bg-sand/70">
+          Tüm kategoriler ({categories.length})
+        </Link>
+      </div>
     </section>
   )
 }

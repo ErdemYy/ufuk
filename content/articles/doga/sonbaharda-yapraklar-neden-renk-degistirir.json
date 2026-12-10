@@ -1,0 +1,107 @@
+{
+  "id": "a-sonbahar-yapraklari",
+  "slug": "sonbaharda-yapraklar-neden-renk-degistirir",
+  "title": "Sonbaharda Yapraklar Neden Renk Değiştirir?",
+  "subtitle": "Yeşilin ardında saklanan sarılar ve yeni üretilen kırmızılar",
+  "summary": "Sonbahar ormanlarının renk cümbüşü, ağaçların kışa hazırlanmasının bir parçasıdır. Klorofil, karotenoitler ve antosiyaninlerin hikâyesini anlatıyoruz.",
+  "categoryId": "doga",
+  "tags": [
+    "yaprak",
+    "sonbahar",
+    "fotosentez",
+    "orman"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-beech-forest",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Yaz boyunca yapraklar yeşildir, çünkü fotosentezi sağlayan klorofil pigmentiyle doludur. Klorofil sürekli parçalanır ve yeniden üretilir. Günler kısalıp sıcaklıklar düştüğünde yaprak döken ağaçlar kışa hazırlanmaya başlar ve klorofil üretimini azaltır."
+      ]
+    },
+    {
+      "heading": "Saklı sarılar",
+      "paragraphs": [
+        "Yapraklarda klorofilin yanında sarı ve turuncu renkteki karotenoitler de bulunur. Yaz boyunca bol klorofil bu renkleri gölgede bırakır. Klorofil azaldığında karotenoitler görünür hâle gelir ve yapraklar sarıya, turuncuya döner."
+      ]
+    },
+    {
+      "heading": "Yeni üretilen kırmızılar",
+      "paragraphs": [
+        "Kırmızı ve mor tonlar ise çoğunlukla antosiyanin adı verilen pigmentlerden gelir. Birçok ağaç türü antosiyaninleri sonbaharda yeni üretir. Güneşli günler ve serin ama donsuz geceler bu pigmentlerin oluşumunu artırabilir; bu yüzden renklerin canlılığı yıldan yıla değişir.",
+        "Sonunda yaprak sapının dibinde bir ayrılma tabakası oluşur ve yaprak düşer. Ağaç, değerli besinlerin bir kısmını yaprak düşmeden önce geri çeker ve kışı bu birikimle geçirir."
+      ]
+    }
+  ],
+  "highlights": [
+    "Yaz yapraklarının yeşil rengi fotosentezi sağlayan klorofilden gelir.",
+    "Sonbaharda klorofil azaldığında yapraktaki sarı ve turuncu karotenoitler görünür hâle gelir.",
+    "Kırmızı tonlar çoğunlukla sonbaharda yeni üretilen antosiyaninlerden gelir.",
+    "Güneşli günler ve serin geceler renklerin canlılığını etkileyebilir."
+  ],
+  "glossary": [
+    {
+      "term": "Klorofil",
+      "definition": "Bitkilerde ışık enerjisini yakalayan yeşil pigment."
+    },
+    {
+      "term": "Karotenoit",
+      "definition": "Sarı ve turuncu renk veren bitki pigmentleri."
+    },
+    {
+      "term": "Antosiyanin",
+      "definition": "Kırmızı ve mor tonlar veren bitki pigmentleri."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-esf-leaves",
+      "supports": "Sonbahar renklerinin oluşumu"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-mikoriza"
+  ],
+  "questions": [
+    {
+      "id": "sonbahar-yapraklari-q1",
+      "question": "Yaz yapraklarını yeşil yapan pigment hangisidir?",
+      "options": [
+        "Klorofil.",
+        "Antosiyanin.",
+        "Karotenoit.",
+        "Melanin."
+      ],
+      "explanation": "Klorofil ışık enerjisini yakalar ve yapraklara yeşil rengini verir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "sonbahar-yapraklari-q2",
+      "question": "Sonbaharda sarı renkler neden ortaya çıkar?",
+      "options": [
+        "Klorofil azalınca karotenoitler görünür hâle gelir.",
+        "Yapraklar güneşte yanar.",
+        "Ağaç yeni bir sarı boya emer.",
+        "Yağmur yaprakları boyar."
+      ],
+      "explanation": "Karotenoitler yaz boyunca da vardır ama klorofil onları gölgede bırakır.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "sonbahar-yapraklari-q3",
+      "question": "Kırmızı sonbahar renkleri çoğunlukla nereden gelir?",
+      "options": [
+        "Sonbaharda üretilen antosiyaninlerden.",
+        "Topraktaki demirden.",
+        "Klorofilin kendisinden.",
+        "Kuşların bıraktığı tohumlardan."
+      ],
+      "explanation": "Birçok ağaç antosiyaninleri sonbaharda yeni üretir.",
+      "difficulty": "orta"
+    }
+  ]
+}

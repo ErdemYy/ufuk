@@ -1,0 +1,114 @@
+{
+  "id": "a-mikrobiyota",
+  "slug": "mikrobiyota-icimizdeki-ekosistem",
+  "title": "Mikrobiyota: İçimizdeki Ekosistem",
+  "subtitle": "Bağırsaklarımızdaki trilyonlarca mikrop bize ne yapıyor?",
+  "summary": "Vücudumuz yalnızca kendi hücrelerimizden oluşmaz. Mikrobiyotanın sindirimden bağışıklığa uzanan rolünü ve abartılı iddiaları birlikte ele alıyoruz.",
+  "categoryId": "biyoloji",
+  "tags": [
+    "mikrobiyota",
+    "bakteri",
+    "bağırsak",
+    "bağışıklık"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-dna",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Bağırsaklarımızda, derimizde ve ağzımızda sayısız bakteri, mantar ve başka mikroorganizma yaşar. Bu topluluğun tamamına mikrobiyota denir. Mikropların çoğu zararsızdır; pek çoğu da bizim için yararlı işler görür."
+      ]
+    },
+    {
+      "heading": "Kaç mikrop taşıyoruz?",
+      "paragraphs": [
+        "Uzun yıllar boyunca vücuttaki bakterilerin insan hücrelerinden on kat fazla olduğu söylendi. 2016’da yayımlanan bir hesaplama bu oranın çok abartılı olduğunu gösterdi: Ortalama bir yetişkinde bakteri ve insan hücresi sayıları aynı büyüklük düzeyindedir, yani kabaca bire birdir. Bakterilerin toplam kütlesi ise yalnızca birkaç yüz gram kadardır."
+      ]
+    },
+    {
+      "heading": "Ne işe yararlar?",
+      "paragraphs": [
+        "Bağırsak bakterileri, kendi başımıza sindiremediğimiz bazı lifleri parçalayarak bağırsak hücrelerini besleyen kısa zincirli yağ asitleri üretir. Bazı vitaminlerin üretimine katkıda bulunurlar ve zararlı mikropların yerleşmesini zorlaştırırlar.",
+        "Mikrobiyota bağışıklık sisteminin gelişiminde de rol oynar. Mikropsuz ortamda büyütülen laboratuvar hayvanlarında bağışıklık sisteminin bazı bölümlerinin farklı geliştiği görülmüştür."
+      ]
+    },
+    {
+      "heading": "Abartılara dikkat",
+      "paragraphs": [
+        "Mikrobiyota ile obezite, depresyon ya da bazı hastalıklar arasında ilişkiler bulunuyor; ancak bu çalışmaların çoğu korelasyon gösteriyor ve neyin neye yol açtığı her zaman net değil. Hayvan deneylerinden elde edilen sonuçlar da insanlara doğrudan aktarılamayabilir.",
+        "Bu nedenle “bağırsağını düzelt, her şey düzelsin” türünden iddialara temkinle yaklaşmak gerekir. Lifli ve çeşitli beslenmenin mikrobiyota çeşitliliğini destekleyebildiği ise birçok araştırmada gözlenen bir eğilimdir."
+      ]
+    }
+  ],
+  "highlights": [
+    "Vücudumuzda yaşayan mikroorganizmaların bütününe mikrobiyota denir.",
+    "Güncel hesaplara göre bakteri ve insan hücresi sayıları kabaca bire birdir; “on kat” iddiası abartılıdır.",
+    "Bağırsak bakterileri lifleri parçalar ve bağışıklık sisteminin gelişimine katkıda bulunur.",
+    "Mikrobiyota ile hastalıklar arasındaki birçok bulgu ilişkiseldir; kesin neden-sonuç her zaman kanıtlanmış değildir."
+  ],
+  "glossary": [
+    {
+      "term": "Mikrobiyota",
+      "definition": "Belirli bir ortamda yaşayan mikroorganizmaların tümü."
+    },
+    {
+      "term": "Kısa zincirli yağ asidi",
+      "definition": "Bakterilerin lifleri parçalamasıyla oluşan ve bağırsak hücrelerini besleyen moleküller."
+    },
+    {
+      "term": "Korelasyon",
+      "definition": "İki değişkenin birlikte değişmesi; tek başına neden-sonuç ilişkisi göstermez."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-sender-2016",
+      "supports": "İnsan ve bakteri hücre sayılarının güncel tahmini"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-dna"
+  ],
+  "questions": [
+    {
+      "id": "mikrobiyota-q1",
+      "question": "Güncel tahminlere göre vücuttaki bakteri ve insan hücre sayıları nasıldır?",
+      "options": [
+        "Kabaca bire birdir.",
+        "Bakteriler yüz kat fazladır.",
+        "Bakteriler on kat fazladır.",
+        "Vücutta bakteri yoktur."
+      ],
+      "explanation": "2016’daki hesaplama, eski “on kat” iddiasının abartılı olduğunu ve oranın yaklaşık bire bir olduğunu gösterdi.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "mikrobiyota-q2",
+      "question": "Bağırsak bakterilerinin bilinen işlevlerinden biri hangisidir?",
+      "options": [
+        "Bazı lifleri parçalamak.",
+        "Kan pompalamak.",
+        "Kemikleri uzatmak.",
+        "Görmeyi sağlamak."
+      ],
+      "explanation": "Bakteriler sindiremediğimiz bazı lifleri parçalayarak kısa zincirli yağ asitleri üretir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "mikrobiyota-q3",
+      "question": "Mikrobiyota ile hastalık arasındaki birçok bulgu neden temkinle yorumlanmalı?",
+      "options": [
+        "Çoğu ilişkiseldir ve neden-sonuç her zaman net değildir.",
+        "Mikroplar hiç incelenememektedir.",
+        "Bütün çalışmalar sahte çıkmıştır.",
+        "Bağırsakta mikrop bulunmaz."
+      ],
+      "explanation": "Korelasyon, hangi etkenin hangisine yol açtığını tek başına göstermez.",
+      "difficulty": "orta"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "a-antikythera",
+  "slug": "antikythera-duzenegi",
+  "title": "Antikythera Düzeneği: Antik Çağın Hesap Makinesi",
+  "subtitle": "Bir batıktan çıkan bronz dişliler gökyüzünü nasıl hesaplıyordu?",
+  "summary": "1901’de bir Roma dönemi batığından çıkarılan paslı bronz parçalar, antik dünyanın bilinen en karmaşık mekanik aleti çıktı. Düzeneğin sırlarını anlatıyoruz.",
+  "categoryId": "tarih",
+  "tags": [
+    "antikythera",
+    "antik yunan",
+    "astronomi",
+    "dişli"
+  ],
+  "difficulty": "orta",
+  "cover": "img-antikythera",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "1900–1901 yıllarında Yunanistan’daki Antikythera adası açıklarında süngerciler bir batık buldu. Çıkarılan heykeller ve amforaların yanında, ilk başta pek dikkat çekmeyen, birbirine kaynamış paslı bronz parçalar da vardı. Bu parçalar daha sonra Antikythera Düzeneği olarak tanındı."
+      ]
+    },
+    {
+      "heading": "İçerideki dişliler",
+      "paragraphs": [
+        "Yüzyıl boyunca yapılan incelemeler, parçaların içinde çok sayıda bronz dişli çark olduğunu ortaya koydu. 2006’da yayımlanan çalışma, yüksek çözünürlüklü X ışını tomografisi ve yüzey görüntüleme yöntemleriyle düzeneğin yapısını ve üzerindeki yazıların önemli bir kısmını çözdü.",
+        "Bir kol çevrildiğinde dişliler Güneş’in ve Ay’ın gökyüzündeki konumlarını, Ay’ın evrelerini ve tutulmaların tahmini zamanlarını gösterebiliyordu. Düzenek, Ay’ın yörüngesindeki hız değişimini bile dişli düzeneğiyle modelliyordu."
+      ]
+    },
+    {
+      "heading": "Neden şaşırtıcı?",
+      "paragraphs": [
+        "Düzeneğin yapım tarihi tartışmalı olsa da genellikle MÖ 2. yüzyıl ile 1. yüzyıl arasına tarihlenir. Bu karmaşıklıkta bir dişli mekanizmaya benzer bir örnek, ancak yüzyıllar sonra ortaya çıkan mekanik saatlerde görülür.",
+        "Antikythera Düzeneği, antik Yunan astronomisinin ve zanaatkârlığının ne kadar ileri olduğunu gösteriyor. Aynı zamanda, günümüze ulaşmayan benzer aletlerin de var olmuş olabileceğini düşündürüyor."
+      ]
+    }
+  ],
+  "highlights": [
+    "Antikythera Düzeneği 1901’de Yunanistan açıklarındaki bir batıktan çıkarıldı.",
+    "Düzenek, Güneş ve Ay’ın konumlarını, Ay evrelerini ve tutulmaları hesaplayan bronz dişliler içerir.",
+    "2006’daki çalışma X ışını tomografisiyle yapının ve yazıtların önemli bir kısmını çözdü.",
+    "Benzer karmaşıklıkta dişli mekanizmalar ancak yüzyıllar sonra mekanik saatlerde görülür."
+  ],
+  "glossary": [
+    {
+      "term": "Tomografi",
+      "definition": "Bir nesnenin içini katman katman görüntüleyen yöntem."
+    },
+    {
+      "term": "Dişli çark",
+      "definition": "Kenarındaki dişlerle başka bir çarka hareket aktaran makine parçası."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-freeth-2006",
+      "supports": "Düzeneğin yapısının ve işlevlerinin çözümlenmesi"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-ancient-greece",
+    "a-transistor"
+  ],
+  "questions": [
+    {
+      "id": "antikythera-q1",
+      "question": "Antikythera Düzeneği nerede bulundu?",
+      "options": [
+        "Bir Roma dönemi batığında.",
+        "Bir piramidin içinde.",
+        "Atina Akropolisi’nde.",
+        "Bir manastır kütüphanesinde."
+      ],
+      "explanation": "Parçalar Antikythera adası açıklarındaki bir batıktan çıkarıldı.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "antikythera-q2",
+      "question": "Düzenek neyi hesaplayabiliyordu?",
+      "options": [
+        "Güneş ve Ay’ın konumlarını ve tutulmaları.",
+        "Hava sıcaklığını.",
+        "Gemilerin hızını.",
+        "Vergi miktarlarını."
+      ],
+      "explanation": "Dişliler gök cisimlerinin konumlarını ve tutulma zamanlarını gösteriyordu.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "antikythera-q3",
+      "question": "2006’daki çalışmada hangi yöntem kullanıldı?",
+      "options": [
+        "X ışını tomografisi.",
+        "Karbon kalem çizimi.",
+        "Manyetik pusula.",
+        "Radyo dinlemesi."
+      ],
+      "explanation": "Yüksek çözünürlüklü X ışını tomografisi içteki dişlileri görünür kıldı.",
+      "difficulty": "ileri"
+    }
+  ]
+}

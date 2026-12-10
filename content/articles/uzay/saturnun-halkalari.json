@@ -1,0 +1,105 @@
+{
+  "id": "a-saturn-halkalari",
+  "slug": "saturnun-halkalari",
+  "title": "Satürn’ün Halkaları Ne Kadar Genç?",
+  "subtitle": "Buz parçalarından oluşan devasa ve şaşırtıcı derecede ince bir disk",
+  "summary": "Satürn’ün halkaları Güneş Sistemi’nin en göz alıcı yapılarından biri. Neyden oluştuklarını ve Cassini’nin yaşları hakkında ortaya koyduğu ipuçlarını anlatıyoruz.",
+  "categoryId": "uzay",
+  "tags": [
+    "satürn",
+    "halkalar",
+    "cassini",
+    "gezegenler"
+  ],
+  "difficulty": "orta",
+  "cover": "img-saturn",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Satürn’ün halkaları gezegenden yüz binlerce kilometre uzağa yayılır; ancak ana halkaların kalınlığı birçok yerde yalnızca on metreler düzeyindedir. Halkalar, toz tanesi büyüklüğünden ev büyüklüğüne kadar değişen sayısız buz ve kaya parçasından oluşur; bu parçaların büyük çoğunluğu su buzudur."
+      ]
+    },
+    {
+      "heading": "Cassini’nin son dalışları",
+      "paragraphs": [
+        "NASA ve ESA’nın ortak görevi Cassini, 2004’ten 2017’ye kadar Satürn’ü inceledi. Görevin sonunda araç, gezegenle halkalar arasındaki boşluktan defalarca geçti. Bu geçişler sırasında yapılan kütleçekim ölçümleri, halkaların toplam kütlesinin hesaplanmasını sağladı.",
+        "2019’da yayımlanan çalışmaya göre halkalar beklenenden hafif. Halkaların temiz, parlak buzu ve görece düşük kütlesi, bazı araştırmacıların onların yalnızca on milyonlarca ya da birkaç yüz milyon yaşında olabileceğini düşünmesine yol açtı."
+      ]
+    },
+    {
+      "heading": "Tartışma sürüyor",
+      "paragraphs": [
+        "Diğer araştırmacılar, halkaların Güneş Sistemi kadar eski olabileceğini ve kirlenmeye karşı sanıldığından dirençli olduğunu öne sürüyor. Halkaların yaşı bugün hâlâ tartışmalı bir sorudur.",
+        "Bilinen bir şey var: Halkalar durağan değil. Malzemenin bir kısmı yavaş yavaş gezegene düşüyor; bu da halkaların uzak gelecekte bugünkünden çok farklı görünebileceği anlamına geliyor."
+      ]
+    }
+  ],
+  "highlights": [
+    "Satürn’ün halkaları büyük ölçüde su buzundan oluşan sayısız parçadan oluşur.",
+    "Ana halkalar çok geniş olmasına rağmen birçok yerde yalnızca on metreler kalınlığındadır.",
+    "Cassini’nin son dalışları, halkaların kütlesinin ölçülmesini sağladı.",
+    "Halkaların genç mi yoksa Güneş Sistemi kadar eski mi olduğu hâlâ tartışılıyor."
+  ],
+  "glossary": [
+    {
+      "term": "Kütleçekim ölçümü",
+      "definition": "Bir uzay aracının yörüngesindeki küçük sapmalardan cisimlerin kütlesini hesaplama yöntemi."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-iess-2019",
+      "supports": "Halkaların kütlesi ve yaşına ilişkin çıkarımlar"
+    },
+    {
+      "sourceId": "src-nasa-saturn",
+      "supports": "Satürn ve halkaları hakkında genel bilgi"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-black-holes",
+    "a-cosmic-expansion"
+  ],
+  "questions": [
+    {
+      "id": "saturn-halkalari-q1",
+      "question": "Satürn’ün halkaları büyük ölçüde neyden oluşur?",
+      "options": [
+        "Su buzundan.",
+        "Demir tozundan.",
+        "Gaz bulutlarından.",
+        "Sıvı metanlardan."
+      ],
+      "explanation": "Halka parçalarının büyük çoğunluğu su buzudur.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "saturn-halkalari-q2",
+      "question": "Halkaların kütlesini ölçen ölçümler hangi görevden geldi?",
+      "options": [
+        "Cassini.",
+        "Apollo 11.",
+        "Voyager 1’in iniş aracı.",
+        "Hubble’ın ilk görüntüsü."
+      ],
+      "explanation": "Cassini’nin gezegenle halkalar arasındaki dalışları kütle ölçümünü mümkün kıldı.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "saturn-halkalari-q3",
+      "question": "Halkaların yaşı hakkında hangisi doğrudur?",
+      "options": [
+        "Hâlâ tartışmalıdır.",
+        "Kesin olarak 10 bin yıldır.",
+        "Gezegenden daha yaşlıdır.",
+        "Cassini halkaların oluşumunu gözlemledi."
+      ],
+      "explanation": "Bazı veriler genç halkalara işaret ederken başka araştırmacılar eski olabileceklerini savunuyor.",
+      "difficulty": "orta"
+    }
+  ]
+}

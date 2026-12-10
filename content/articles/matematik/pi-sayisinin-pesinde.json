@@ -1,0 +1,105 @@
+{
+  "id": "a-pi",
+  "slug": "pi-sayisinin-pesinde",
+  "title": "Pi Sayısının Peşinde",
+  "subtitle": "Bir çemberin çevresinden sonsuz basamaklara",
+  "summary": "Pi, bir çemberin çevresinin çapına oranıdır ve basamakları hiç bitmez. Arşimet’ten bilgisayarlara uzanan hesaplama yarışını anlatıyoruz.",
+  "categoryId": "matematik",
+  "tags": [
+    "pi",
+    "geometri",
+    "arşimet",
+    "irrasyonel sayılar"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-nautilus",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Hangi büyüklükte olursa olsun, bir çemberin çevresini çapına böldüğünüzde hep aynı sayıyı elde edersiniz: yaklaşık 3,14159. Bu sayıya Yunan harfi π (pi) ile gösterilen pi sayısı denir."
+      ]
+    },
+    {
+      "heading": "Arşimet’in yöntemi",
+      "paragraphs": [
+        "MÖ 3. yüzyılda Siracusalı Arşimet, bir çemberin içine ve dışına kenar sayısı giderek artan düzgün çokgenler çizdi. Çokgenlerin çevresini hesaplamak, çemberinkinden daha kolaydı ve çemberin çevresi bu iki değer arasında kalmak zorundaydı.",
+        "96 kenarlı çokgenlere kadar ilerleyen Arşimet, pi’nin 223/71 ile 22/7 arasında olduğunu gösterdi. Bu, iki ondalık basamağa kadar doğru bir yaklaşımdır ve 22/7 bugün de pratik bir tahmin olarak kullanılır."
+      ]
+    },
+    {
+      "heading": "Bitmeyen basamaklar",
+      "paragraphs": [
+        "1761’de Johann Lambert, pi’nin irrasyonel olduğunu, yani iki tam sayının oranı olarak yazılamayacağını kanıtladı. Bu yüzden ondalık basamakları hiç bitmez ve belirli bir düzenle tekrar etmez.",
+        "Bilgisayarlar pi’nin trilyonlarca basamağını hesapladı. Oysa mühendislik ve bilimdeki hesapların çoğu için birkaç düzine basamak fazlasıyla yeterlidir. Bu dev hesaplamalar daha çok bilgisayar donanımını ve algoritmaları sınamak için yapılır."
+      ]
+    }
+  ],
+  "highlights": [
+    "Pi, bir çemberin çevresinin çapına oranıdır ve yaklaşık 3,14159’dur.",
+    "Arşimet, çokgen yöntemiyle pi’nin 223/71 ile 22/7 arasında olduğunu gösterdi.",
+    "Lambert 1761’de pi’nin irrasyonel olduğunu kanıtladı.",
+    "Bilimsel hesapların çoğu için pi’nin birkaç düzine basamağı yeterlidir."
+  ],
+  "glossary": [
+    {
+      "term": "İrrasyonel sayı",
+      "definition": "İki tam sayının oranı olarak yazılamayan, ondalık basamakları düzenli tekrar etmeyen sayı."
+    },
+    {
+      "term": "Düzgün çokgen",
+      "definition": "Bütün kenarları ve açıları eşit olan çokgen."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-mactutor-pi",
+      "supports": "Pi’nin hesaplanma tarihi"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-altin-oran",
+    "a-sifirin-hikayesi"
+  ],
+  "questions": [
+    {
+      "id": "pi-q1",
+      "question": "Pi neyin oranıdır?",
+      "options": [
+        "Bir çemberin çevresinin çapına.",
+        "Bir karenin alanının kenarına.",
+        "Bir üçgenin açılarının toplamına.",
+        "Bir kürenin hacminin yarıçapına."
+      ],
+      "explanation": "Pi, her çemberde çevrenin çapa oranıdır.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "pi-q2",
+      "question": "Arşimet pi’yi hesaplamak için ne kullandı?",
+      "options": [
+        "Çemberin içine ve dışına çizilen çokgenler.",
+        "Bilgisayar.",
+        "Teleskop.",
+        "Logaritma cetveli."
+      ],
+      "explanation": "Kenar sayısı artan çokgenlerin çevresi, çemberin çevresini iki yandan sınırlar.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "pi-q3",
+      "question": "Pi’nin irrasyonel olması ne anlama gelir?",
+      "options": [
+        "İki tam sayının oranı olarak yazılamaz.",
+        "Negatif bir sayıdır.",
+        "Tam olarak 22/7’ye eşittir.",
+        "Hiç hesaplanamaz."
+      ],
+      "explanation": "Lambert’in kanıtına göre pi bir kesir olarak yazılamaz; basamakları düzenli tekrar etmez.",
+      "difficulty": "orta"
+    }
+  ]
+}

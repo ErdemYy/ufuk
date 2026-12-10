@@ -1,0 +1,131 @@
+{
+  "id": "a-acik-anahtarli-sifreleme",
+  "slug": "acik-anahtarli-sifreleme",
+  "title": "Açık Anahtarlı Şifreleme: Herkesin Görebildiği Kilit",
+  "subtitle": "Hiç tanışmadığın biriyle internette nasıl güvenle konuşabilirsin?",
+  "summary": "Bankacılık uygulamaları ve güvenli web siteleri, 1970’lerde ortaya atılan zarif bir fikre dayanır: Kilidi herkese verip anahtarı kendinde tutmak.",
+  "categoryId": "teknoloji",
+  "tags": [
+    "şifreleme",
+    "kriptografi",
+    "güvenlik",
+    "rsa"
+  ],
+  "difficulty": "orta",
+  "cover": "img-circuit",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Eski şifreleme yöntemlerinde iki tarafın aynı gizli anahtarı paylaşması gerekiyordu. Ama bu anahtarı güvenle nasıl iletecektin? Daha önce hiç karşılaşmadığın bir web sitesiyle anahtar paylaşmak için önce güvenli bir kanal gerekir; güvenli kanal için de anahtar. Bu kısır döngü, “anahtar dağıtımı sorunu” olarak bilinir."
+      ]
+    },
+    {
+      "heading": "Bir anahtar çifti",
+      "paragraphs": [
+        "1976’da Whitfield Diffie ve Martin Hellman, iki tarafın herkese açık bir kanal üzerinden ortak bir gizli anahtar oluşturabileceğini gösterdi ve açık anahtarlı kriptografi fikrini ortaya koydu. Bu yaklaşımda her kişinin birbirine matematiksel olarak bağlı iki anahtarı vardır: herkese verilebilen açık anahtar ve yalnızca sahibinde kalan özel anahtar.",
+        "Açık anahtarla kilitlenen bir mesajı yalnızca ilgili özel anahtar açabilir. Bunu, herkesin kapatabildiği ama yalnızca sahibinin açabildiği bir asma kilide benzetebiliriz."
+      ]
+    },
+    {
+      "heading": "RSA ve büyük sayılar",
+      "paragraphs": [
+        "1977’de Ron Rivest, Adi Shamir ve Leonard Adleman, bu fikri uygulayan RSA yöntemini geliştirdi; çalışma 1978’de yayımlandı. RSA’nın güvenliği, iki büyük asal sayıyı çarpmanın kolay, ama çarpımdan bu asal sayıları geri bulmanın son derece zor olmasına dayanır.",
+        "Aynı yapı dijital imzalara da olanak tanır: Bir belgeyi özel anahtarınla imzalarsın, herkes açık anahtarınla imzanın gerçekten senden geldiğini doğrulayabilir."
+      ]
+    },
+    {
+      "heading": "Gündelik hayatta",
+      "paragraphs": [
+        "Tarayıcının adres çubuğundaki kilit simgesi, bağlantının HTTPS ile korunduğunu gösterir. Bağlantı kurulurken açık anahtarlı yöntemlerle ortak bir oturum anahtarı oluşturulur; ardından veriler daha hızlı çalışan simetrik şifrelemeyle korunur.",
+        "Kuantum bilgisayarların ileride bugünkü bazı açık anahtarlı yöntemleri zayıflatabileceği düşünülüyor. Bu nedenle araştırmacılar, kuantum bilgisayarlara dayanıklı olması hedeflenen yeni algoritmalar üzerinde çalışıyor ve bunlar standartlaştırılmaya başlandı."
+      ]
+    }
+  ],
+  "highlights": [
+    "Açık anahtarlı şifreleme, anahtarı önceden paylaşmadan güvenli iletişim kurmayı mümkün kılar.",
+    "Diffie ve Hellman fikri 1976’da yayımladı; RSA yöntemi 1977’de geliştirildi.",
+    "RSA’nın güvenliği, büyük bir sayıyı asal çarpanlarına ayırmanın zorluğuna dayanır.",
+    "HTTPS bağlantıları açık anahtarlı yöntemleri, ardından hızlı simetrik şifrelemeyi birlikte kullanır."
+  ],
+  "glossary": [
+    {
+      "term": "Açık anahtar",
+      "definition": "Herkesle paylaşılabilen, şifreleme veya imza doğrulamada kullanılan anahtar."
+    },
+    {
+      "term": "Özel anahtar",
+      "definition": "Yalnızca sahibinin bildiği, şifre çözme veya imzalamada kullanılan anahtar."
+    },
+    {
+      "term": "Dijital imza",
+      "definition": "Bir belgenin kimden geldiğini ve değiştirilmediğini doğrulamaya yarayan kriptografik işaret."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-diffie-hellman-1976",
+      "supports": "Açık anahtarlı kriptografi fikri ve anahtar değişimi"
+    },
+    {
+      "sourceId": "src-rsa-1978",
+      "supports": "RSA yöntemi ve dijital imzalar"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-internet-nasil-calisir"
+  ],
+  "questions": [
+    {
+      "id": "acik-anahtarli-sifreleme-q1",
+      "question": "Açık anahtarlı şifreleme hangi sorunu çözmeye yardım eder?",
+      "options": [
+        "Gizli anahtarı önceden güvenli biçimde paylaşma zorunluluğunu.",
+        "Bilgisayarların yavaşlığını.",
+        "İnternet kablolarının kopmasını.",
+        "Ekranların parlamasını."
+      ],
+      "explanation": "Anahtar dağıtımı sorunu, iki tarafın önceden gizli bir anahtar paylaşma ihtiyacıdır; açık anahtarlı yöntemler bunu ortadan kaldırır.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "acik-anahtarli-sifreleme-q2",
+      "question": "Açık anahtarla şifrelenen mesajı kim açabilir?",
+      "options": [
+        "İlgili özel anahtarın sahibi.",
+        "Açık anahtarı bilen herkes.",
+        "Yalnızca internet sağlayıcısı.",
+        "Hiç kimse."
+      ],
+      "explanation": "Açık anahtarla kilitlenen veri yalnızca eşleşen özel anahtarla çözülebilir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "acik-anahtarli-sifreleme-q3",
+      "question": "RSA’nın güvenliği neye dayanır?",
+      "options": [
+        "Büyük bir sayıyı asal çarpanlarına ayırmanın zorluğuna.",
+        "Parolaların uzunluğuna.",
+        "Bilgisayarın saatine.",
+        "Şifrelenen dosyanın boyutuna."
+      ],
+      "explanation": "İki büyük asalı çarpmak kolaydır; çarpımdan asalları geri bulmak ise bugünkü bilgisayarlarla son derece zordur.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "acik-anahtarli-sifreleme-q4",
+      "question": "HTTPS bağlantısında veriler çoğunlukla nasıl korunur?",
+      "options": [
+        "Açık anahtarla oturum anahtarı kurulur, sonra simetrik şifreleme kullanılır.",
+        "Yalnızca açık anahtarla her bayt ayrı ayrı şifrelenir.",
+        "Veriler hiç şifrelenmez.",
+        "Yalnızca parola ile korunur."
+      ],
+      "explanation": "Açık anahtarlı yöntemler yavaştır; bu yüzden ortak bir anahtar kurmak için kullanılır, asıl veri hızlı simetrik şifrelemeyle korunur.",
+      "difficulty": "ileri"
+    }
+  ]
+}

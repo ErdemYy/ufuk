@@ -1,0 +1,125 @@
+{
+  "id": "a-levha-tektonigi",
+  "slug": "levha-tektonigi-hareket-eden-kitalar",
+  "title": "Levha Tektoniği: Hareket Eden Kıtalar",
+  "subtitle": "Ayaklarımızın altındaki zemin yılda birkaç santimetre kayıyor",
+  "summary": "Dağlar, depremler ve okyanuslar aynı büyük sürecin parçaları. Levha tektoniğinin nasıl keşfedildiğini ve Türkiye’yi neden yakından ilgilendirdiğini anlatıyoruz.",
+  "categoryId": "cografya",
+  "tags": [
+    "levha tektoniği",
+    "deprem",
+    "kıta kayması",
+    "jeoloji"
+  ],
+  "difficulty": "orta",
+  "cover": "img-earth",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Dünya’nın dış katmanı tek parça değildir. Yerkabuğu ve üst mantonun katı kısmından oluşan taşküre, büyüklü küçüklü levhalara bölünmüştür. Bu levhalar altlarındaki daha sıcak ve yavaş akabilen katman üzerinde, yılda birkaç santimetre hızla hareket eder; bu, tırnaklarımızın uzama hızına yakındır."
+      ]
+    },
+    {
+      "heading": "Wegener’in cesur fikri",
+      "paragraphs": [
+        "1912’de Alfred Wegener, kıtaların bir zamanlar tek bir büyük kara kütlesi olarak birleşik olduğunu ve zamanla birbirinden uzaklaştığını öne sürdü. Güney Amerika ile Afrika kıyılarının yapboz gibi örtüşmesi, iki kıtada aynı fosillerin ve kaya türlerinin bulunması bu fikri destekliyordu.",
+        "Ancak Wegener kıtaları neyin hareket ettirdiğini inandırıcı biçimde açıklayamadı ve fikri uzun süre kabul görmedi. 1950’ler ve 60’larda okyanus tabanının haritalanması, okyanus ortası sırtlarda yeni kabuk oluştuğunu gösterince kıta kayması, kapsamlı levha tektoniği kuramının parçası olarak benimsendi."
+      ]
+    },
+    {
+      "heading": "Levhalar buluştuğunda",
+      "paragraphs": [
+        "Levhaların birbirinden uzaklaştığı yerlerde yeni okyanus tabanı oluşur. Çarpıştıkları yerlerde dağlar yükselir ya da bir levha diğerinin altına dalar. Yan yana kaydıkları yerlerde ise gerilim birikir ve aniden boşaldığında depremler olur.",
+        "Türkiye, Avrasya, Afrika ve Arap levhalarının etkileştiği bir bölgededir. Anadolu’nun büyük kısmı batıya doğru hareket eder ve bu hareket, Kuzey Anadolu ve Doğu Anadolu fayları gibi büyük fay hatları boyunca gerçekleşir. Bu yüzden depreme hazırlık, ülkemiz için bir jeoloji gerçeğidir."
+      ]
+    }
+  ],
+  "highlights": [
+    "Dünya’nın taşküresi yılda birkaç santimetre hareket eden levhalara bölünmüştür.",
+    "Alfred Wegener 1912’de kıta kayması fikrini öne sürdü, ancak mekanizmayı açıklayamadı.",
+    "Okyanus tabanı araştırmaları 1960’larda levha tektoniği kuramının kabul edilmesini sağladı.",
+    "Türkiye birden fazla levhanın etkileştiği bir bölgede yer aldığı için depreme hazırlıklı olmalıdır."
+  ],
+  "glossary": [
+    {
+      "term": "Taşküre (litosfer)",
+      "definition": "Yerkabuğu ve üst mantonun katı bölümünden oluşan dış katman."
+    },
+    {
+      "term": "Fay",
+      "definition": "Kayaların kırılıp birbirine göre yer değiştirdiği yüzey."
+    },
+    {
+      "term": "Okyanus ortası sırt",
+      "definition": "Levhaların ayrıldığı ve yeni okyanus tabanının oluştuğu sualtı dağ sırası."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-usgs-dynamic-earth",
+      "supports": "Levha tektoniği kuramı ve tarihçesi"
+    },
+    {
+      "sourceId": "src-wegener-1915",
+      "supports": "Kıta kayması fikrinin kapsamlı sunumu"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-kapadokya",
+    "a-earth-habitability"
+  ],
+  "questions": [
+    {
+      "id": "levha-tektonigi-q1",
+      "question": "Levhalar yılda yaklaşık ne kadar hareket eder?",
+      "options": [
+        "Birkaç santimetre.",
+        "Birkaç kilometre.",
+        "Birkaç metre.",
+        "Hiç hareket etmez."
+      ],
+      "explanation": "Levha hızları genellikle yılda birkaç santimetre düzeyindedir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "levha-tektonigi-q2",
+      "question": "Wegener’in fikri neden uzun süre kabul görmedi?",
+      "options": [
+        "Kıtaları neyin hareket ettirdiğini açıklayamadı.",
+        "Hiç kanıt sunmadı.",
+        "Kıtaların hiç uyuşmadığını gösterdi.",
+        "Fikri yalnızca Ay için geçerliydi."
+      ],
+      "explanation": "Kıyıların uyumu ve fosiller destekliyordu, ama bir mekanizma eksikti.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "levha-tektonigi-q3",
+      "question": "Okyanus ortası sırtlarda ne olur?",
+      "options": [
+        "Yeni okyanus tabanı oluşur.",
+        "Kıtalar erir.",
+        "Okyanus kurur.",
+        "Volkanlar söner."
+      ],
+      "explanation": "Levhaların ayrıldığı sırtlarda yükselen magma yeni kabuk oluşturur.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "levha-tektonigi-q4",
+      "question": "Anadolu’nun batıya hareketi büyük ölçüde hangi yapılar boyunca gerçekleşir?",
+      "options": [
+        "Kuzey Anadolu ve Doğu Anadolu fayları.",
+        "Boğaz’daki akıntılar.",
+        "Toros Dağları’ndaki mağaralar.",
+        "Tuz Gölü havzası."
+      ],
+      "explanation": "Bu büyük fay hatları Anadolu’nun batıya kaymasını taşır ve depremlerin önemli kaynaklarıdır.",
+      "difficulty": "ileri"
+    }
+  ]
+}

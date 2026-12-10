@@ -1,0 +1,103 @@
+{
+  "id": "a-pamukkale",
+  "slug": "pamukkale-travertenleri",
+  "title": "Pamukkale’nin Beyaz Basamakları",
+  "subtitle": "Sıcak su, kireç ve zamanın ördüğü doğal teraslar",
+  "summary": "Pamukkale’nin kar beyazı terasları, yeraltından gelen sıcak suların bıraktığı mineral birikintileriyle oluştu. Bu doğal oluşumun nasıl meydana geldiğini anlatıyoruz.",
+  "categoryId": "cografya",
+  "tags": [
+    "pamukkale",
+    "traverten",
+    "jeoloji",
+    "denizli"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-earth",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Denizli yakınlarındaki Pamukkale’de, bir yamaç boyunca basamak basamak dizilen beyaz teraslar uzanır. Bu teraslar, yeraltından çıkan kalsiyum bikarbonat bakımından zengin sıcak suların bıraktığı tortulardan oluşur. Alan, antik Hierapolis kentiyle birlikte 1988’de UNESCO Dünya Mirası Listesi’ne alındı."
+      ]
+    },
+    {
+      "heading": "Teraslar nasıl oluşur?",
+      "paragraphs": [
+        "Yerin derinliklerinde ısınan su, kireçtaşlarından geçerken çözünmüş kalsiyum ve karbondioksit taşır. Su yüzeye çıkıp yamaçtan aşağı akarken karbondioksit havaya kaçar. Bu da suda çözünmüş kalsiyum karbonatın çökelmesine yol açar.",
+        "Çökelen beyaz mineral zamanla katman katman birikerek traverten adı verilen kayayı oluşturur. Akışın yavaşladığı kenarlarda daha fazla birikim olur; böylece suyu tutan sığ havuzlar ve basamaklar ortaya çıkar."
+      ]
+    },
+    {
+      "heading": "Korumak gerekir",
+      "paragraphs": [
+        "Pamukkale’nin beyazlığı kırılgandır. Geçmişte terasların üzerine yapılan oteller ve yoğun ziyaretçi trafiği, su akışının azalmasına ve terasların kirlenmesine yol açtı. Bugün ziyaretçilerin terasların yalnızca belirli bölümlerinde ve çıplak ayakla yürümesine izin veriliyor; su akışı da teraslara dönüşümlü olarak yönlendiriliyor."
+      ]
+    }
+  ],
+  "highlights": [
+    "Pamukkale terasları, sıcak sulardan çökelen kalsiyum karbonatın birikmesiyle oluştu.",
+    "Su yüzeye çıkınca karbondioksit havaya kaçar ve mineral çökelir.",
+    "Bu çökelmeyle oluşan kayaya traverten denir.",
+    "Pamukkale ve Hierapolis 1988’de UNESCO Dünya Mirası Listesi’ne alındı."
+  ],
+  "glossary": [
+    {
+      "term": "Traverten",
+      "definition": "Kaynak sularından çökelen kalsiyum karbonatın oluşturduğu kaya."
+    },
+    {
+      "term": "Çökelme",
+      "definition": "Suda çözünmüş bir maddenin katı olarak ayrılıp birikmesi."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-unesco-pamukkale",
+      "supports": "Terasların oluşumu, koruma ve Dünya Mirası statüsü"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-kapadokya"
+  ],
+  "questions": [
+    {
+      "id": "pamukkale-q1",
+      "question": "Pamukkale’nin beyaz terasları hangi kayadan oluşur?",
+      "options": [
+        "Traverten.",
+        "Granit.",
+        "Bazalt.",
+        "Mermer."
+      ],
+      "explanation": "Sıcak sulardan çökelen kalsiyum karbonat travertenleri oluşturur.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "pamukkale-q2",
+      "question": "Su yüzeye çıktığında mineralin çökelmesine ne yol açar?",
+      "options": [
+        "Karbondioksitin havaya kaçması.",
+        "Suyun donması.",
+        "Ay’ın çekimi.",
+        "Rüzgârın tuz taşıması."
+      ],
+      "explanation": "Karbondioksit kaybı kalsiyum karbonatın çözünmüş kalamamasına yol açar.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "pamukkale-q3",
+      "question": "Pamukkale hangi antik kentle birlikte UNESCO listesindedir?",
+      "options": [
+        "Hierapolis",
+        "Efes",
+        "Troya",
+        "Bergama"
+      ],
+      "explanation": "Alan, antik Hierapolis kentiyle birlikte listeye alındı.",
+      "difficulty": "baslangic"
+    }
+  ]
+}

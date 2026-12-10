@@ -46,3 +46,6 @@ docs/reports/evidence/
 .wrangler/
 .dev.vars
 *.ufukbackup
+
+# İçerik derlemesinin ürettiği dosyalar (npm run content:build)
+src/generated/

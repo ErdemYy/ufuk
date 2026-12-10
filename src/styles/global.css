@@ -147,17 +147,33 @@
   }
 
   /* Makale okuma tipografisi */
+  /* Okuma metni: rem tabanlı olduğu için işletim sistemi yazı boyutu ayarına uyar;
+     okuma ayarları yalnızca bir çarpan uygular. */
   .ufuk-prose {
     font-family: var(--ufuk-font-sans);
     color: var(--ufuk-ink-body);
-    font-size: 16.5px;
-    line-height: 1.72;
+    font-size: calc(1.03125rem * var(--ufuk-reading-scale, 1));
+    line-height: var(--ufuk-reading-leading, 1.72);
+  }
+  @media (min-width: 768px) {
+    .ufuk-prose {
+      font-size: calc(1.09375rem * var(--ufuk-reading-scale, 1));
+    }
+  }
+  [data-font-scale='kucuk'] {
+    --ufuk-reading-scale: 0.94;
+  }
+  [data-font-scale='buyuk'] {
+    --ufuk-reading-scale: 1.14;
+  }
+  [data-line-spacing='genis'] {
+    --ufuk-reading-leading: 1.92;
   }
   .ufuk-prose p + p {
     margin-top: 1.05em;
   }
   .ufuk-prose h2 {
-    font-size: 23px;
+    font-size: 1.39em;
     line-height: 1.25;
     font-weight: 600;
     margin-top: 1.9em;

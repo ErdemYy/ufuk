@@ -1,0 +1,425 @@
+{
+  "checkedAt": "2026-12-10",
+  "summary": {
+    "verified": 67,
+    "offline-only": 11,
+    "verified-manual": 5
+  },
+  "results": {
+    "src-riess-1998": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant\" — The Astronomical Journal 1998"
+    },
+    "src-perlmutter-1999": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Measurements of Ω and Λ from 42 High‐Redshift Supernovae\" — The Astrophysical Journal 1999"
+    },
+    "src-planck-2018-vi": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"<i>Planck</i>\n                    2018 results\" — Astronomy &amp; Astrophysics 2020"
+    },
+    "src-nobel-physics-2011": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: 2011, Perlmutter"
+    },
+    "src-eht-2019-i": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole\" — The Astrophysical Journal Letters 2019"
+    },
+    "src-ligo-2016": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Observation of Gravitational Waves from a Binary Black Hole Merger\" — Physical Review Letters 2016"
+    },
+    "src-nobel-physics-2020": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: 2020, black hole"
+    },
+    "src-kasting-1993": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Habitable Zones around Main Sequence Stars\" — Icarus 1993"
+    },
+    "src-laskar-1993": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Stabilization of the Earth's obliquity by the Moon\" — Nature 1993"
+    },
+    "src-nasa-earth": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Earth"
+    },
+    "src-brickman-1978": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Lottery winners and accident victims: Is happiness relative?\" — Journal of Personality and Social Psychology 1978"
+    },
+    "src-emmons-2003": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life.\" — Journal of Personality and Social Psychology 2003"
+    },
+    "src-killingsworth-2023": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Income and emotional well-being: A conflict resolved\" — Proceedings of the National Academy of Sciences 2023"
+    },
+    "src-waldinger-2023": {
+      "status": "offline-only",
+      "checkedAt": "2026-12-10",
+      "detail": "book: çevrimiçi adres yok (kitap / antik metin / basılı kaynak)"
+    },
+    "src-rumelhart-1986": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Learning representations by back-propagating errors\" — Nature 1986"
+    },
+    "src-vaswani-2017": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Attention Is All You Need"
+    },
+    "src-goodfellow-2016": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Deep Learning"
+    },
+    "src-ouyang-2022": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: human feedback"
+    },
+    "src-herodotus-histories": {
+      "status": "offline-only",
+      "checkedAt": "2026-12-10",
+      "detail": "primary-text: çevrimiçi adres yok (kitap / antik metin / basılı kaynak)"
+    },
+    "src-thucydides": {
+      "status": "offline-only",
+      "checkedAt": "2026-12-10",
+      "detail": "primary-text: çevrimiçi adres yok (kitap / antik metin / basılı kaynak)"
+    },
+    "src-aristotle-athpol": {
+      "status": "offline-only",
+      "checkedAt": "2026-12-10",
+      "detail": "primary-text: çevrimiçi adres yok (kitap / antik metin / basılı kaynak)"
+    },
+    "src-unesco-acropolis": {
+      "status": "verified-manual",
+      "checkedAt": "2026-12-10",
+      "detail": "Site otomatik istemcilere HTTP 403 döndürüyor; sayfa tarayıcıda açılarak doğrulandı: \"Acropolis, Athens\", dosya no 404, 1987 listeye alınış."
+    },
+    "src-bardeen-brattain-1948": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"The Transistor, A Semi-Conductor Triode\" — Physical Review 1948"
+    },
+    "src-nobel-physics-1956": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: 1956"
+    },
+    "src-moore-1965": {
+      "status": "offline-only",
+      "checkedAt": "2026-12-10",
+      "detail": "paper: çevrimiçi adres yok (kitap / antik metin / basılı kaynak)"
+    },
+    "src-cerf-kahn-1974": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"A Protocol for Packet Network Intercommunication\" — IEEE Transactions on Communications 1974"
+    },
+    "src-cern-web": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Berners-Lee"
+    },
+    "src-diffie-hellman-1976": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"New directions in cryptography\" — IEEE Transactions on Information Theory 1976"
+    },
+    "src-rsa-1978": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"A method for obtaining digital signatures and public-key cryptosystems\" — Communications of the ACM 1978"
+    },
+    "src-nobel-chemistry-2019": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: 2019"
+    },
+    "src-nobel-chemistry-2019-popular": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: battery"
+    },
+    "src-watson-crick-1953": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid\" — Nature 1953"
+    },
+    "src-nurk-2022": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"The complete sequence of a human genome\" — Science 2022"
+    },
+    "src-jinek-2012": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity\" — Science 2012"
+    },
+    "src-nobel-chemistry-2020": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: 2020"
+    },
+    "src-sender-2016": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Revised Estimates for the Number of Human and Bacteria Cells in the Body\" — PLOS Biology 2016"
+    },
+    "src-margulis-1967": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"On the origin of mitosing cells\" — Journal of Theoretical Biology 1967"
+    },
+    "src-sep-socrates": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Socrates"
+    },
+    "src-plato-apology": {
+      "status": "offline-only",
+      "checkedAt": "2026-12-10",
+      "detail": "primary-text: çevrimiçi adres yok (kitap / antik metin / basılı kaynak)"
+    },
+    "src-sep-plato": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Plato"
+    },
+    "src-plato-republic": {
+      "status": "offline-only",
+      "checkedAt": "2026-12-10",
+      "detail": "primary-text: çevrimiçi adres yok (kitap / antik metin / basılı kaynak)"
+    },
+    "src-sep-stoicism": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Stoic"
+    },
+    "src-epictetus-enchiridion": {
+      "status": "offline-only",
+      "checkedAt": "2026-12-10",
+      "detail": "primary-text: çevrimiçi adres yok (kitap / antik metin / basılı kaynak)"
+    },
+    "src-sep-identity-time": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: identity"
+    },
+    "src-plutarch-theseus": {
+      "status": "offline-only",
+      "checkedAt": "2026-12-10",
+      "detail": "primary-text: çevrimiçi adres yok (kitap / antik metin / basılı kaynak)"
+    },
+    "src-unesco-goreme": {
+      "status": "verified-manual",
+      "checkedAt": "2026-12-10",
+      "detail": "Site otomatik istemcilere HTTP 403 döndürüyor; sayfa tarayıcıda açılarak doğrulandı: \"Göreme National Park and the Rock Sites of Cappadocia\", listeye alınış 1985."
+    },
+    "src-usgs-dynamic-earth": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Plate Tectonics"
+    },
+    "src-wegener-1915": {
+      "status": "offline-only",
+      "checkedAt": "2026-12-10",
+      "detail": "book: çevrimiçi adres yok (kitap / antik metin / basılı kaynak)"
+    },
+    "src-noaa-conveyor": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: conveyor"
+    },
+    "src-rijks-milkmaid": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Vermeer"
+    },
+    "src-newton-1672": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"A letter of Mr. Isaac Newton, Professor of the Mathematicks in the University of Cambridge; containing his new theory about light and colors: sent by the author to the publisher from Cambridge, Febr. 6. 1671/72; in order to be communicated to the R. Society\" — Philosophical Transactions of the Royal Society of London 1672"
+    },
+    "src-vatican-school-athens": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Segnatura"
+    },
+    "src-falbo-2005": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"The Golden Ratio—A Contrary Viewpoint\" — The College Mathematics Journal 2005"
+    },
+    "src-mactutor-fibonacci": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Fibonacci"
+    },
+    "src-mactutor-zero": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: zero"
+    },
+    "src-mactutor-brahmagupta": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Brahmagupta"
+    },
+    "src-euclid-elements-ix20": {
+      "status": "offline-only",
+      "checkedAt": "2026-12-10",
+      "detail": "primary-text: çevrimiçi adres yok (kitap / antik metin / basılı kaynak)"
+    },
+    "src-mactutor-primes": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: prime"
+    },
+    "src-karst-2023": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests\" — Nature Ecology &amp; Evolution 2023"
+    },
+    "src-klein-2007": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Importance of pollinators in changing landscapes for world crops\" — Proceedings of the Royal Society B: Biological Sciences 2006"
+    },
+    "src-ipbes-pollinators-2016": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: pollinators"
+    },
+    "src-iess-2019": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Measurement and implications of Saturn’s gravity field and ring mass\" — Science 2019"
+    },
+    "src-nasa-saturn": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Saturn"
+    },
+    "src-esahubble-pillars": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Pillars"
+    },
+    "src-unesco-gobeklitepe": {
+      "status": "verified-manual",
+      "checkedAt": "2026-12-10",
+      "detail": "Site otomatik istemcilere HTTP 403 döndürüyor; sayfa tarayıcıda açılarak doğrulandı: \"Göbekli Tepe\", listeye alınış 2018."
+    },
+    "src-freeth-2006": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism\" — Nature 2006"
+    },
+    "src-unesco-rome": {
+      "status": "verified-manual",
+      "checkedAt": "2026-12-10",
+      "detail": "Site otomatik istemcilere HTTP 403 döndürüyor; sayfa tarayıcıda açılarak doğrulandı: \"Historic Centre of Rome …\"."
+    },
+    "src-nasa-blue-sky": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: blue"
+    },
+    "src-nobel-medicine-1945": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: 1945"
+    },
+    "src-who-amr": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: resistance"
+    },
+    "src-sep-popper": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Popper"
+    },
+    "src-murre-dros-2015": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Replication and Analysis of Ebbinghaus’ Forgetting Curve\" — PLOS ONE 2015"
+    },
+    "src-roediger-karpicke-2006": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Test-Enhanced Learning\" — Psychological Science 2006"
+    },
+    "src-kaptchuk-miller-2015": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Placebo Effects in Medicine\" — New England Journal of Medicine 2015"
+    },
+    "src-tversky-kahneman-1974": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Judgment under Uncertainty: Heuristics and Biases\" — Science 1974"
+    },
+    "src-turing-1950": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"I.—COMPUTING MACHINERY AND INTELLIGENCE\" — Mind 1950"
+    },
+    "src-jumper-2021": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "Crossref: \"Highly accurate protein structure prediction with AlphaFold\" — Nature 2021"
+    },
+    "src-nobel-chemistry-2024": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: 2024"
+    },
+    "src-noaa-coral-bleaching": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: bleach"
+    },
+    "src-unesco-pamukkale": {
+      "status": "verified-manual",
+      "checkedAt": "2026-12-10",
+      "detail": "Site otomatik istemcilere HTTP 403 döndürüyor; sayfa tarayıcıda açılarak doğrulandı: \"Hierapolis-Pamukkale\", listeye alınış 1988."
+    },
+    "src-musee-rodin-thinker": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Thinker"
+    },
+    "src-mactutor-pi": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: Archimedes"
+    },
+    "src-esf-leaves": {
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "detail": "HTTP 200; terimler bulundu: anthocyanin"
+    }
+  }
+}

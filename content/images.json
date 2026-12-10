@@ -1,0 +1,22 @@
+[
+  { "id": "img-galaxy", "base": "galaxy", "alt": "Hubble Uzay Teleskobu ile görüntülenen M81 sarmal galaksisi; parlak çekirdeğin çevresinde mavi kollar", "focus": "58% 45%", "creditId": "galaxy-m81", "kind": "photo" },
+  { "id": "img-earth", "base": "earth", "alt": "Uluslararası Uzay İstasyonu’ndan gece tarafı görünen Dünya; ufukta şafak ışığı ve şehir ışıkları", "focus": "50% 40%", "creditId": "earth-iss072e340644", "glow": { "x": "50%", "y": "57%" }, "kind": "photo" },
+  { "id": "img-blackhole", "base": "blackhole", "alt": "Bir kara deliğin çevresindeki parlak birikim diskinin NASA bilgisayar görselleştirmesi", "focus": "50% 50%", "creditId": "blackhole-svs14146", "kind": "visualization" },
+  { "id": "img-statue", "base": "statue", "alt": "Pentelikon mermerinden Apollon başı; dalgalı saçlar ve sakin bir yüz ifadesi", "focus": "50% 40%", "creditId": "statue-apollo-kassel", "kind": "photo" },
+  { "id": "img-robot", "base": "robot", "alt": "İnsansı robot Sophia’nın yakın plan portresi", "focus": "40% 35%", "creditId": "robot-sophia-itu", "kind": "photo" },
+  { "id": "img-parthenon", "base": "parthenon", "alt": "Atina Akropolisi’ndeki Parthenon’un Dor sütunları ve mavi gökyüzü", "focus": "50% 40%", "creditId": "parthenon-south", "kind": "photo" },
+  { "id": "img-athens-school", "base": "athens-school", "alt": "Raffaello’nun Atina Okulu freski; kemerli salonda tartışan antik filozoflar", "focus": "50% 45%", "creditId": "athens-school-raphael", "kind": "artwork" },
+  { "id": "img-milkmaid", "base": "milkmaid", "alt": "Vermeer’in Sütçü Kız tablosu; pencere ışığında testiden süt döken bir kadın", "focus": "50% 35%", "creditId": "milkmaid-vermeer", "kind": "artwork" },
+  { "id": "img-nautilus", "base": "nautilus", "alt": "Ortadan kesilmiş nautilus kabuğu; odacıklar logaritmik bir sarmal oluşturuyor", "focus": "45% 50%", "creditId": "nautilus-chris73", "kind": "photo" },
+  { "id": "img-circuit", "base": "circuit", "alt": "Baskılı devre kartı üzerindeki altın renkli iletken yollar ve bağlantı noktaları", "focus": "50% 50%", "creditId": "circuit-quapan", "kind": "photo" },
+  { "id": "img-pillars", "base": "pillars", "alt": "Kartal Bulutsusu’ndaki Yaratılış Sütunları; yıldız doğum bölgesindeki gaz ve toz sütunları", "focus": "50% 45%", "creditId": "pillars-hubble-2014", "kind": "photo" },
+  { "id": "img-saturn", "base": "saturn", "alt": "Cassini uzay aracının görüntülediği halkalı gezegen Satürn", "focus": "50% 50%", "creditId": "saturn-cassini-equinox", "kind": "photo" },
+  { "id": "img-cappadocia", "base": "cappadocia", "alt": "Kapadokya’da gün doğumunda vadilerin üzerinde süzülen bir sıcak hava balonu", "focus": "50% 55%", "creditId": "cappadocia-musikanimal", "kind": "photo" },
+  { "id": "img-beech-forest", "base": "beech-forest", "alt": "Ladin ormanında ışık alan genç kayın ağaçları", "focus": "50% 60%", "creditId": "beech-forest-wcarter", "kind": "photo" },
+  { "id": "img-gobekli-tepe", "base": "gobekli-tepe", "alt": "Göbekli Tepe’de kazılmış taş çevre duvarı ve T biçimli dikilitaşlar", "focus": "50% 50%", "creditId": "gobekli-tepe-mem", "kind": "photo" },
+  { "id": "img-colosseum", "base": "colosseum", "alt": "Roma’da Kolezyum ve Roma Forumu kalıntıları", "focus": "35% 45%", "creditId": "colosseum-wilfredor", "kind": "photo" },
+  { "id": "img-prism", "base": "prism", "alt": "Cam prizmadan geçen beyaz ışığın gökkuşağı renklerine ayrılması", "focus": "60% 50%", "creditId": "prism-kelvinsong", "kind": "photo" },
+  { "id": "img-dna", "base": "dna", "alt": "DNA çift sarmalının atomları renkli kürelerle gösteren bilgisayar modeli", "focus": "50% 50%", "creditId": "dna-cpk-ude", "kind": "visualization" },
+  { "id": "img-thinker", "base": "thinker", "alt": "Rodin’in Düşünen Adam heykeli, açık havada", "focus": "50% 30%", "creditId": "thinker-andrewhorne", "kind": "photo" },
+  { "id": "img-antikythera", "base": "antikythera", "alt": "Antikythera düzeneğinin korozyona uğramış bronz dişli parçası", "focus": "50% 50%", "creditId": "antikythera-logg-tandy", "kind": "photo" }
+]

@@ -1,0 +1,135 @@
+{
+  "id": "a-transistor",
+  "slug": "transistor-dijital-cagin-yapi-tasi",
+  "title": "Transistör: Dijital Çağın Görünmez Yapı Taşı",
+  "subtitle": "Bir anahtarın milyarlarca kopyası nasıl bilgisayara dönüştü?",
+  "summary": "Telefonundaki işlemci milyarlarca küçük anahtardan oluşur. Transistörün nasıl çalıştığını ve neden bu kadar küçüldüğünü sade bir dille anlatıyoruz.",
+  "categoryId": "teknoloji",
+  "tags": [
+    "transistör",
+    "yarı iletken",
+    "silisyum",
+    "mikroçip"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-circuit",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Bir akıllı telefonun ana işlemcisinde milyarlarca transistör bulunur. Her biri, elektrik akımını açıp kapatabilen ya da güçlendirebilen küçük bir anahtardır. Bilgisayarların yaptığı her şey, sonuçta bu anahtarların son derece hızlı ve düzenli biçimde açılıp kapanmasına dayanır."
+      ]
+    },
+    {
+      "heading": "Vakum tüplerinden katı hâle",
+      "paragraphs": [
+        "Transistörden önce elektronik devrelerde vakum tüpleri kullanılıyordu. Tüpler büyük, kırılgan ve çok enerji harcayan parçalardı; ilk elektronik bilgisayarlar bu yüzden oda büyüklüğündeydi ve sık sık arızalanıyordu.",
+        "1947’de Bell Laboratuvarları’nda John Bardeen ve Walter Brattain, germanyum kristali üzerinde çalışan ilk nokta temaslı transistörü gösterdi. Ekipte yer alan William Shockley kısa süre sonra daha kullanışlı bir tasarım geliştirdi. Üçü 1956 Nobel Fizik Ödülü’nü paylaştı."
+      ]
+    },
+    {
+      "heading": "Yarı iletkenler neden önemli?",
+      "paragraphs": [
+        "Silisyum gibi yarı iletkenler, ne iyi bir iletken ne de tam bir yalıtkandır. İçlerine çok az miktarda başka element eklenerek, yani katkılanarak, elektriği ne kadar ileteceklerini ayarlamak mümkündür. Bugünkü yongalarda yaygın olan alan etkili transistörlerde, “kapı” adı verilen uca uygulanan küçük bir gerilim, iki uç arasındaki akımın geçip geçmeyeceğini belirler.",
+        "Bu açık ve kapalı durumlar ikilik sistemdeki 1 ve 0’ı temsil eder. Birkaç transistör bir araya gelerek mantık kapılarını, mantık kapıları da toplama yapan devreleri ve belleği oluşturur."
+      ]
+    },
+    {
+      "heading": "Küçüldükçe güçlenen bir teknoloji",
+      "paragraphs": [
+        "1965’te Gordon Moore, tek bir yongaya sığan bileşen sayısının düzenli aralıklarla katlandığını gözlemledi. “Moore yasası” olarak bilinen bu eğilim bir doğa yasası değil, sektörün onlarca yıl boyunca hedef aldığı bir gelişim hızıydı.",
+        "Transistörler küçüldükçe daha az enerjiyle daha hızlı çalıştı. Ancak bugün bazı yapılar yalnızca birkaç düzine atom genişliğinde. Bu ölçekte ısı ve kuantum etkileri ciddi mühendislik sorunları doğuruyor; bu yüzden üreticiler artık yalnızca küçültmeye değil, üç boyutlu yapılara ve yeni malzemelere de yöneliyor."
+      ]
+    }
+  ],
+  "highlights": [
+    "Transistör, elektrik akımını açıp kapatabilen ya da güçlendirebilen yarı iletken bir anahtardır.",
+    "İlk çalışan transistör 1947’de Bell Laboratuvarları’nda gösterildi; mucitleri 1956 Nobel Fizik Ödülü’nü aldı.",
+    "Moore yasası bir doğa yasası değil, yonga başına bileşen sayısındaki hızlı artışa dair bir gözlemdir.",
+    "Günümüzde transistörler atom ölçeğine yaklaştığı için ısı ve kuantum etkileri yeni sınırlar oluşturuyor."
+  ],
+  "glossary": [
+    {
+      "term": "Yarı iletken",
+      "definition": "Elektriği iletme yeteneği iletkenlerle yalıtkanlar arasında olan ve katkılama ile ayarlanabilen malzeme."
+    },
+    {
+      "term": "Katkılama",
+      "definition": "Yarı iletkene çok az miktarda başka element ekleyerek elektriksel özelliklerini değiştirme işlemi."
+    },
+    {
+      "term": "Mantık kapısı",
+      "definition": "Bir ya da daha fazla ikili girdiden kurala göre tek bir ikili çıktı üreten devre."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-bardeen-brattain-1948",
+      "supports": "İlk transistörün tanıtımı"
+    },
+    {
+      "sourceId": "src-nobel-physics-1956",
+      "supports": "1956 Nobel Fizik Ödülü"
+    },
+    {
+      "sourceId": "src-moore-1965",
+      "supports": "Moore’un bileşen sayısı gözlemi"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-internet-nasil-calisir"
+  ],
+  "questions": [
+    {
+      "id": "transistor-q1",
+      "question": "Transistörün temel işlevi nedir?",
+      "options": [
+        "Akımı açıp kapatmak veya güçlendirmek.",
+        "Elektriği depolamak.",
+        "Işığı elektriğe çevirmek.",
+        "Isıyı dağıtmak."
+      ],
+      "explanation": "Transistör, küçük bir sinyalle daha büyük bir akımı denetleyen bir anahtar ya da yükselteç gibi çalışır.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "transistor-q2",
+      "question": "İlk çalışan transistör hangi yıl gösterildi?",
+      "options": [
+        "1947",
+        "1905",
+        "1969",
+        "1989"
+      ],
+      "explanation": "Bardeen ve Brattain, nokta temaslı transistörü 1947’nin sonunda Bell Laboratuvarları’nda gösterdi.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "transistor-q3",
+      "question": "“Moore yasası” en doğru nasıl tanımlanır?",
+      "options": [
+        "Yonga başına bileşen sayısındaki hızlı artışa dair bir gözlem.",
+        "Elektriğin ışık hızında yayıldığını söyleyen fizik yasası.",
+        "Transistörlerin hiç küçülemeyeceğini söyleyen kural.",
+        "Bilgisayarların her yıl ucuzlamasını zorunlu kılan yasa."
+      ],
+      "explanation": "Moore yasası bir doğa yasası değildir; sektörün izlediği bir gelişim eğilimini tanımlar.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "transistor-q4",
+      "question": "Katkılama ne işe yarar?",
+      "options": [
+        "Yarı iletkenin elektriği iletme özelliğini ayarlar.",
+        "Silisyumu metale dönüştürür.",
+        "Yongayı soğutur.",
+        "Transistörü görünür hâle getirir."
+      ],
+      "explanation": "Çok az miktarda başka element eklemek, yarı iletkendeki yük taşıyıcılarını ve dolayısıyla iletkenliği değiştirir.",
+      "difficulty": "orta"
+    }
+  ]
+}

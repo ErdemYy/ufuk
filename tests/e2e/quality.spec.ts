@@ -1,8 +1,9 @@
 import { test, expect } from './fixtures'
 
-const ROUTES = ['/', '/makale/dunya-neden-yasanabilir', '/koleksiyon', '/test/q-psychology', '/profil', '/kategori/bilim']
+const ROUTES = ['/', '/makale/dunya-neden-yasanabilir', '/koleksiyon', '/test/q-psychology', '/profil', '/kategori/bilim', '/kategoriler', '/profil/veriler', '/ayarlar', '/hakkinda']
 
 const VIEWPORTS = [
+  [320, 640],
   [360, 800],
   [375, 812],
   [390, 844],
@@ -19,6 +20,7 @@ const VIEWPORTS = [
 ] as const
 
 test('yatay taşma yok (telefon, tablet, masaüstü)', async ({ page }) => {
+  test.setTimeout(240_000)
   const failures: string[] = []
   for (const [w, h] of VIEWPORTS) {
     await page.setViewportSize({ width: w, height: h })

@@ -1,0 +1,100 @@
+{
+  "id": "a-dusunen-adam",
+  "slug": "rodinin-dusunen-adami",
+  "title": "Rodin’in Düşünen Adam’ı",
+  "subtitle": "Bir kapının tepesinden dünyanın dört bir yanına",
+  "summary": "Düşünen Adam, düşünmenin evrensel simgesi hâline gelen bir heykel. Ama ilk olarak çok daha büyük bir eserin parçası olarak tasarlanmıştı.",
+  "categoryId": "sanat",
+  "tags": [
+    "rodin",
+    "heykel",
+    "bronz",
+    "modern sanat"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-thinker",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Fransız heykeltıraş Auguste Rodin, 1880’de Paris’te yapılacak bir dekoratif sanatlar müzesi için anıtsal bir kapı tasarlamakla görevlendirildi. Dante’nin İlahi Komedya’sının Cehennem bölümünden esinlenen bu esere Cehennem Kapısı adı verildi."
+      ]
+    },
+    {
+      "heading": "Kapının tepesindeki şair",
+      "paragraphs": [
+        "Kapının üst bölümüne, aşağıdaki sahnelere bakan oturan bir figür yerleştirildi. Bu figür başlangıçta, eserini düşünen şair Dante’yi temsil ediyordu. Rodin daha sonra figürü kapıdan bağımsız, daha büyük boyutlu bir heykel olarak da üretti ve eser zamanla Düşünen Adam adıyla tanındı."
+      ]
+    },
+    {
+      "heading": "Bedenle düşünmek",
+      "paragraphs": [
+        "Figürün çenesini eline dayaması kadar, gergin kasları ve öne eğilmiş bedeni de dikkat çeker. Rodin, düşünceyi yalnızca yüz ifadesiyle değil, bütün bedeniyle anlatır: Figür sanki tüm gücüyle düşünmektedir.",
+        "Bronz döküm tekniği sayesinde heykelin birçok kopyası yapıldı ve bugün dünyanın farklı şehirlerinde görülebiliyor. En bilinen örneklerden biri Paris’teki Rodin Müzesi’nin bahçesindedir."
+      ]
+    }
+  ],
+  "highlights": [
+    "Düşünen Adam ilk olarak Cehennem Kapısı adlı anıtsal eserin parçası olarak tasarlandı.",
+    "Figür başlangıçta eserini düşünen şair Dante’yi temsil ediyordu.",
+    "Rodin düşünceyi yüz ifadesiyle değil, bütün bedenin gerginliğiyle anlatır.",
+    "Bronz döküm sayesinde heykelin birçok kopyası dünyanın farklı yerlerinde bulunur."
+  ],
+  "glossary": [
+    {
+      "term": "Bronz döküm",
+      "definition": "Erimiş bronzun bir kalıba dökülmesiyle heykel üretme tekniği."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-musee-rodin-thinker",
+      "supports": "Heykelin tarihi ve Cehennem Kapısı ile ilişkisi"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-sokrates",
+    "a-atina-okulu"
+  ],
+  "questions": [
+    {
+      "id": "dusunen-adam-q1",
+      "question": "Düşünen Adam ilk olarak hangi eserin parçasıydı?",
+      "options": [
+        "Cehennem Kapısı.",
+        "Özgürlük Heykeli.",
+        "Eyfel Kulesi.",
+        "Sistina Şapeli."
+      ],
+      "explanation": "Figür, Rodin’in Cehennem Kapısı için tasarlandı.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "dusunen-adam-q2",
+      "question": "Figür başlangıçta kimi temsil ediyordu?",
+      "options": [
+        "Şair Dante’yi.",
+        "Napolyon’u.",
+        "Rodin’in kendisini.",
+        "Sokrates’i."
+      ],
+      "explanation": "Kapının tepesindeki figür, eserini düşünen Dante’yi temsil ediyordu.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "dusunen-adam-q3",
+      "question": "Heykelin birçok kopyasının bulunmasını hangi teknik mümkün kıldı?",
+      "options": [
+        "Bronz döküm.",
+        "Fresk.",
+        "Mozaik.",
+        "Yağlı boya."
+      ],
+      "explanation": "Kalıp kullanılan bronz döküm, aynı heykelin birden fazla kez üretilmesine olanak verir.",
+      "difficulty": "orta"
+    }
+  ]
+}

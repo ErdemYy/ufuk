@@ -1,5 +1,5 @@
-import { getCategory } from '../data/categories'
-import type { CategoryId } from '../types/content'
+import { getCategory } from '../content/catalog'
+import type { CategoryId } from '../content/types'
 import { CategoryIcon } from './icons'
 
 interface Props {

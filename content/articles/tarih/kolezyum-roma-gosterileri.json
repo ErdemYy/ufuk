@@ -1,0 +1,104 @@
+{
+  "id": "a-kolezyum",
+  "slug": "kolezyum-roma-gosterileri",
+  "title": "Kolezyum: Roma’nın Gösteri Makinesi",
+  "subtitle": "Elli bin seyirciyi ağırlayan bir mühendislik harikası",
+  "summary": "Kolezyum yalnızca bir arena değil, Roma İmparatorluğu’nun siyasetini, mühendisliğini ve gündelik hayatını anlatan bir yapı. Tarihini ve işleyişini keşfediyoruz.",
+  "categoryId": "tarih",
+  "tags": [
+    "roma",
+    "kolezyum",
+    "mimari",
+    "antik çağ"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-colosseum",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Asıl adı Flavius Amfitiyatrosu olan Kolezyum’un yapımı, İmparator Vespasianus döneminde MS 70’li yıllarda başladı ve oğlu Titus döneminde MS 80’de açılış oyunlarıyla kullanıma girdi. Tahminlere göre yaklaşık 50.000 seyirci alabiliyordu."
+      ]
+    },
+    {
+      "heading": "Kalabalığı yönetmek",
+      "paragraphs": [
+        "Yapının dış cephesinde numaralandırılmış çok sayıda giriş kemeri vardı. Seyirciler ellerindeki işaretlere göre belirli girişlerden, merdivenlerden ve koridorlardan yerlerine ulaşıyordu. Oturma düzeni toplumsal hiyerarşiyi yansıtıyordu: Ön sıralar senatörlere ayrılırken kadınlar ve yoksullar en üst kademelerde oturuyordu.",
+        "Sıcak günlerde seyircileri güneşten korumak için velarium adı verilen dev bir tente sistemi kullanıldığı biliniyor."
+      ]
+    },
+    {
+      "heading": "Arenanın altı",
+      "paragraphs": [
+        "Arena zemininin altındaki koridorlar ve odalardan oluşan bölüme hypogeum denir. Burada hayvanlar ve gladyatörler bekletiliyor, asansör benzeri kaldırma düzenekleriyle arenaya çıkarılıyordu.",
+        "Kolezyum’daki gösteriler gladyatör dövüşleri, hayvan avları ve idamları içeriyordu. Bunlar, imparatorların halkın gözünde cömertliklerini ve güçlerini sergilemesinin bir yoluydu. Bugün yapı, Roma’nın tarihî merkeziyle birlikte UNESCO Dünya Mirası Listesi’nde yer alıyor."
+      ]
+    }
+  ],
+  "highlights": [
+    "Kolezyum MS 80’de açıldı ve yaklaşık 50.000 seyirci alabiliyordu.",
+    "Oturma düzeni Roma’nın toplumsal hiyerarşisini yansıtıyordu.",
+    "Arenanın altındaki hypogeum, hayvanların ve gladyatörlerin bekletildiği bir koridor ağıydı.",
+    "Gösteriler, imparatorların güç ve cömertliğini sergilemenin bir aracıydı."
+  ],
+  "glossary": [
+    {
+      "term": "Amfitiyatro",
+      "definition": "Ortadaki arenayı çevreleyen basamaklı oturma yerlerinden oluşan yapı."
+    },
+    {
+      "term": "Hypogeum",
+      "definition": "Kolezyum’da arena zemininin altındaki koridor ve odalar bütünü."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-unesco-rome",
+      "supports": "Roma’nın tarihî merkezi ve Kolezyum’un Dünya Mirası statüsü"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-ancient-greece"
+  ],
+  "questions": [
+    {
+      "id": "kolezyum-q1",
+      "question": "Kolezyum hangi yıl açıldı?",
+      "options": [
+        "MS 80",
+        "MÖ 509",
+        "MS 476",
+        "MS 1204"
+      ],
+      "explanation": "Kolezyum, Titus döneminde MS 80’de açılış oyunlarıyla kullanıma girdi.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "kolezyum-q2",
+      "question": "Arenanın altındaki koridorlara ne ad verilir?",
+      "options": [
+        "Hypogeum",
+        "Forum",
+        "Agora",
+        "Akropolis"
+      ],
+      "explanation": "Hypogeum, hayvanların ve gladyatörlerin bekletildiği yer altı bölümüdür.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "kolezyum-q3",
+      "question": "Kolezyum’daki oturma düzeni neyi yansıtıyordu?",
+      "options": [
+        "Toplumsal hiyerarşiyi.",
+        "Seyircilerin boyunu.",
+        "Yalnızca bilet sırasını.",
+        "Hava durumunu."
+      ],
+      "explanation": "Ön sıralar senatörlere ayrılırken alt sınıflar üst kademelerde otururdu.",
+      "difficulty": "baslangic"
+    }
+  ]
+}

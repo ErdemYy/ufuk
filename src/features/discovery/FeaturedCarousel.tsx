@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from 'react'
 import { Link } from 'react-router'
-import type { Article } from '../../types/content'
+import type { CatalogEntry } from '../../content/types'
+import { getImage } from '../../content/catalog'
 import { Photo } from '../../components/Photo'
 import { ArrowRightIcon } from '../../components/icons'
 
@@ -8,7 +9,7 @@ import { ArrowRightIcon } from '../../components/icons'
  * Öne çıkan içerik carousel'i. Dokunmatik kaydırma tarayıcının yerel
  * scroll-snap davranışıyla yapılır (iOS/Android'de doğal his, ek kütüphane yok).
  */
-export function FeaturedCarousel({ items }: { items: Article[] }) {
+export function FeaturedCarousel({ items }: { items: CatalogEntry[] }) {
   const trackRef = useRef<HTMLDivElement>(null)
   const [index, setIndex] = useState(0)
 
@@ -64,7 +65,7 @@ export function FeaturedCarousel({ items }: { items: Article[] }) {
               aria-label={a.title}
               className="ufuk-pressable group relative block h-[227px] overflow-hidden rounded-[20px] bg-[#0d0b12] shadow-photo md:h-[300px] lg:h-[340px]"
             >
-              <Photo image={a.coverImage} loading={i === 0 ? 'eager' : 'lazy'} className="transition-transform duration-700 ease-out group-hover:scale-[1.025]" />
+              <Photo image={getImage(a.cover, 'cover', a.coverAlt)} loading={i === 0 ? 'eager' : 'lazy'} className="transition-transform duration-700 ease-out group-hover:scale-[1.025]" />
               {/* Başlığın okunabilirliği için alt kısımda yumuşak koyu geçiş */}
               <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgb(10_8_14/0)_38%,rgb(10_8_14/0.45)_70%,rgb(10_8_14/0.72)_100%)]" />
               <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 pr-[16px] pb-[18px] pl-[21px] md:pr-6 md:pb-7 md:pl-8">

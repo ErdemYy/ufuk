@@ -1,0 +1,109 @@
+{
+  "id": "a-asal-sayilar",
+  "slug": "asal-sayilar-sonsuz-mu",
+  "title": "Asal Sayılar Neden Sonsuz?",
+  "subtitle": "İki bin yılı aşkın süredir geçerliliğini koruyan zarif bir kanıt",
+  "summary": "Asal sayılar matematiğin yapı taşlarıdır. Öklid’in, asalların sonsuz olduğunu gösteren kısa ve şaşırtıcı kanıtını adım adım izliyoruz.",
+  "categoryId": "matematik",
+  "tags": [
+    "asal sayılar",
+    "kanıt",
+    "öklid",
+    "sayılar kuramı"
+  ],
+  "difficulty": "orta",
+  "cover": "img-nautilus",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "1’den büyük ve yalnızca 1’e ve kendisine bölünebilen sayılara asal sayı denir: 2, 3, 5, 7, 11, 13… Aritmetiğin temel teoremine göre 1’den büyük her doğal sayı, sıralama dışında tek bir biçimde asal sayıların çarpımı olarak yazılabilir. Bu yüzden asallar, sayıların “atomları” gibi düşünülür."
+      ]
+    },
+    {
+      "heading": "Öklid’in kanıtı",
+      "paragraphs": [
+        "Asal sayılar bir yerde tükenir mi? Öklid, MÖ 300 dolaylarında yazdığı Elemanlar’da bu soruya hayır yanıtını verdi. Kanıtın modern bir anlatımı şöyledir: Elimizde sonlu bir asal listesi olduğunu varsayalım. Bunların hepsini çarpıp sonuca 1 ekleyelim.",
+        "Yeni sayı, listedeki asalların hiçbirine tam bölünmez; çünkü her birine bölündüğünde kalan 1’dir. O hâlde bu sayı ya kendisi asaldır ya da listede olmayan bir asala bölünür. Her iki durumda da listemiz eksik çıkar. Hangi sonlu listeden başlarsak başlayalım bu olur; demek ki asallar sonsuzdur."
+      ]
+    },
+    {
+      "heading": "Bugün asallar",
+      "paragraphs": [
+        "Asal sayıların dağılımı hâlâ derin sorular barındırır. Aralarında yalnızca 2 fark olan ikiz asalların sonsuz olup olmadığı, örneğin, bugün de kanıtlanmamış bir sanıdır.",
+        "Asallar gündelik hayatta da önemlidir: İnternetteki bazı şifreleme yöntemleri, çok büyük bir sayıyı asal çarpanlarına ayırmanın zorluğuna dayanır."
+      ]
+    }
+  ],
+  "highlights": [
+    "Asal sayılar yalnızca 1’e ve kendilerine bölünebilen, 1’den büyük sayılardır.",
+    "Her doğal sayı, sıralama dışında tek biçimde asalların çarpımı olarak yazılabilir.",
+    "Öklid, asalların sonsuz olduğunu MÖ 300 dolaylarında kanıtladı.",
+    "İkiz asalların sonsuz olup olmadığı hâlâ kanıtlanmamış bir sorudur."
+  ],
+  "glossary": [
+    {
+      "term": "Asal sayı",
+      "definition": "1’den büyük ve yalnızca 1’e ve kendisine bölünebilen doğal sayı."
+    },
+    {
+      "term": "Sanı",
+      "definition": "Doğru olduğu düşünülen ama henüz kanıtlanmamış matematiksel önerme."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-euclid-elements-ix20",
+      "supports": "Asalların sonsuzluğunun kanıtı"
+    },
+    {
+      "sourceId": "src-mactutor-primes",
+      "supports": "Asal sayıların tarihi ve açık sorular"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-acik-anahtarli-sifreleme",
+    "a-sifirin-hikayesi"
+  ],
+  "questions": [
+    {
+      "id": "asal-sayilar-q1",
+      "question": "Hangisi asal sayıdır?",
+      "options": [
+        "13",
+        "15",
+        "21",
+        "9"
+      ],
+      "explanation": "13 yalnızca 1’e ve kendisine bölünür; diğerleri bileşik sayıdır.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "asal-sayilar-q2",
+      "question": "Öklid’in kanıtında sonlu asal listesinin çarpımına ne eklenir?",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "Listedeki en büyük asal"
+      ],
+      "explanation": "Çarpıma 1 eklenince elde edilen sayı listedeki asalların hiçbirine tam bölünmez.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "asal-sayilar-q3",
+      "question": "İkiz asallarla ilgili hangisi doğrudur?",
+      "options": [
+        "Sonsuz olup olmadıkları hâlâ kanıtlanmamıştır.",
+        "Yalnızca üç tane vardır.",
+        "Öklid tarafından sonsuz oldukları kanıtlanmıştır.",
+        "Asal sayı değillerdir."
+      ],
+      "explanation": "İkiz asal sanısı bugün de açık bir problemdir.",
+      "difficulty": "ileri"
+    }
+  ]
+}

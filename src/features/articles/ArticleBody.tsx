@@ -1,23 +1,22 @@
-import type { ContentBlock } from '../../types/content'
+import type { ArticleSection } from '../../content/types'
 
-/** Okunabilir editoryal gövde: sans-serif paragraflar, serif ara başlıklar. */
-export function ArticleBody({ blocks }: { blocks: ContentBlock[] }) {
+/**
+ * Okunabilir editoryal gövde: sans-serif paragraflar, serif ara başlıklar.
+ * İçerik her zaman düz metin olarak çizilir (HTML yorumlanmaz).
+ */
+export function ArticleBody({ sections }: { sections: ArticleSection[] }) {
   return (
-    <div className="ufuk-prose mt-9 md:text-[17.5px]">
-      {blocks.map((b, i) => {
-        switch (b.type) {
-          case 'heading':
-            return <h2 key={i}>{b.text}</h2>
-          case 'quote':
-            return (
-              <blockquote key={i} className="ufuk-serif my-6 border-l-2 border-accent pl-5 text-[20px] leading-snug text-ink">
-                {b.text}
-              </blockquote>
-            )
-          case 'paragraph':
-            return <p key={i}>{b.text}</p>
-        }
-      })}
+    <div className="ufuk-prose mt-9 max-w-[68ch]">
+      {sections.map((s, i) => (
+        <section key={i} aria-label={s.heading}>
+          {s.heading ? <h2>{s.heading}</h2> : null}
+          {s.paragraphs.map((p, j) => (
+            <p key={j} className={j > 0 || (i > 0 && !s.heading) ? 'mt-[1.05em]' : ''}>
+              {p}
+            </p>
+          ))}
+        </section>
+      ))}
     </div>
   )
 }

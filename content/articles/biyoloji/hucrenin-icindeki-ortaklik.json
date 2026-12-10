@@ -1,0 +1,116 @@
+{
+  "id": "a-endosimbiyoz",
+  "slug": "hucrenin-icindeki-ortaklik",
+  "title": "Hücrenin İçindeki Eski Ortaklık",
+  "subtitle": "Mitokondri bir zamanlar bağımsız bir bakteri miydi?",
+  "summary": "Hücrelerimizin enerji santralleri olan mitokondrilerin kökeni, yaşam tarihinin en ilginç ortaklıklarından birine işaret ediyor: endosimbiyoz.",
+  "categoryId": "biyoloji",
+  "tags": [
+    "hücre",
+    "mitokondri",
+    "evrim",
+    "endosimbiyoz"
+  ],
+  "difficulty": "ileri",
+  "cover": "img-dna",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Bitki ve hayvan hücrelerinin içinde, kendi zarlarıyla çevrili küçük yapılar bulunur. Bunlardan mitokondri, besinlerdeki enerjiyi hücrenin kullanabileceği biçime dönüştürür; bitkilerdeki kloroplastlar ise fotosentez yapar. Bu yapıların nasıl ortaya çıktığı uzun süre bir bilmeceydi."
+      ]
+    },
+    {
+      "heading": "Bir hücrenin başka bir hücreyi yutması",
+      "paragraphs": [
+        "1967’de Lynn Margulis, mitokondri ve kloroplastların bir zamanlar bağımsız yaşayan bakteriler olduğunu, başka bir hücre tarafından içeri alındıktan sonra sindirilmeyip kalıcı bir ortaklığa girdiklerini savunan kapsamlı bir makale yayımladı. Fikrin daha eski kökleri vardı, ancak Margulis onu kanıtlarla bir araya getirerek bilimsel tartışmanın merkezine taşıdı.",
+        "Başta kuşkuyla karşılanan bu “endosimbiyoz kuramı”, bugün biyolojinin geniş kabul gören açıklamaları arasındadır."
+      ]
+    },
+    {
+      "heading": "Kanıtlar neler?",
+      "paragraphs": [
+        "Mitokondri ve kloroplastların kendi DNA’ları vardır ve bu DNA, hücre çekirdeğindekinden farklı olarak bakterilerinkine benzer biçimde halkasaldır. Bu yapılar hücre içinde bakteriler gibi ikiye bölünerek çoğalır ve bakteri ribozomlarına benzeyen ribozomlar taşır.",
+        "Genetik karşılaştırmalar da mitokondrilerin bugünkü bazı bakteri gruplarıyla, kloroplastların ise siyanobakterilerle akraba olduğunu gösterir."
+      ]
+    },
+    {
+      "heading": "Neden önemli?",
+      "paragraphs": [
+        "Endosimbiyoz, evrimin yalnızca küçük değişikliklerin birikmesiyle değil, bazen farklı canlıların birleşmesiyle de büyük sıçramalar yapabileceğini gösterir. Mitokondrinin sağladığı enerji, karmaşık hücrelerin ve sonunda çok hücreli canlıların ortaya çıkmasına katkıda bulunmuş olabilir.",
+        "Bu birleşmenin tam olarak ne zaman ve nasıl gerçekleştiğine dair ayrıntılar ise hâlâ araştırılıyor."
+      ]
+    }
+  ],
+  "highlights": [
+    "Mitokondri hücrenin enerji dönüşümünden, kloroplast ise fotosentezden sorumludur.",
+    "Endosimbiyoz kuramına göre bu yapılar bir zamanlar bağımsız yaşayan bakterilerdi.",
+    "Mitokondri ve kloroplastların kendi halkasal DNA’ları vardır ve bakteriler gibi bölünerek çoğalırlar.",
+    "Lynn Margulis’in 1967 tarihli makalesi kuramı kanıtlarla bir araya getirerek tartışmanın merkezine taşıdı."
+  ],
+  "glossary": [
+    {
+      "term": "Endosimbiyoz",
+      "definition": "Bir canlının başka bir canlının hücresi içinde kalıcı ortaklık içinde yaşaması."
+    },
+    {
+      "term": "Mitokondri",
+      "definition": "Besinlerdeki enerjiyi hücrenin kullanabileceği biçime dönüştüren organel."
+    },
+    {
+      "term": "Siyanobakteri",
+      "definition": "Fotosentez yapabilen bakteri grubu; kloroplastların akrabası."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-margulis-1967",
+      "supports": "Endosimbiyoz kuramının kapsamlı savunusu"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-dna",
+    "a-mikrobiyota"
+  ],
+  "questions": [
+    {
+      "id": "endosimbiyoz-q1",
+      "question": "Endosimbiyoz kuramına göre mitokondriler aslında nedir?",
+      "options": [
+        "Bir zamanlar bağımsız yaşayan bakteriler.",
+        "Hücre çekirdeğinin parçaları.",
+        "Virüslerin kalıntıları.",
+        "Kristalleşmiş proteinler."
+      ],
+      "explanation": "Kuram, mitokondrilerin başka bir hücre tarafından içeri alınan bakterilerden köken aldığını savunur.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "endosimbiyoz-q2",
+      "question": "Aşağıdakilerden hangisi kuramı destekleyen kanıtlardan biridir?",
+      "options": [
+        "Mitokondrilerin kendi halkasal DNA’sı vardır.",
+        "Mitokondriler yalnızca bitkilerde bulunur.",
+        "Mitokondrilerin hiç ribozomu yoktur.",
+        "Mitokondriler hücre zarı olmadan yaşar."
+      ],
+      "explanation": "Bakterilerinkine benzeyen halkasal DNA, kuramın önemli kanıtlarındandır.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "endosimbiyoz-q3",
+      "question": "Kloroplastlar hangi bakteri grubuyla akrabadır?",
+      "options": [
+        "Siyanobakteriler.",
+        "Bağırsak bakterileri.",
+        "Virüsler.",
+        "Mayalar."
+      ],
+      "explanation": "Genetik karşılaştırmalar kloroplastların fotosentez yapan siyanobakterilerle akraba olduğunu gösterir.",
+      "difficulty": "ileri"
+    }
+  ]
+}

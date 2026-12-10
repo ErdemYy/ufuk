@@ -1,0 +1,108 @@
+{
+  "id": "a-theseus-gemisi",
+  "slug": "theseusun-gemisi",
+  "title": "Theseus’un Gemisi: Değişen Şey Aynı Kalır mı?",
+  "subtitle": "Bütün parçaları değişen bir şey hâlâ aynı şey midir?",
+  "summary": "Tahtaları tek tek değiştirilen bir gemi, kimlik ve değişim üzerine binlerce yıllık bir bilmeceye dönüştü. Bulmacayı ve olası yanıtlarını inceliyoruz.",
+  "categoryId": "felsefe",
+  "tags": [
+    "kimlik",
+    "metafizik",
+    "paradoks",
+    "değişim"
+  ],
+  "difficulty": "orta",
+  "cover": "img-thinker",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Plutarkhos, Atinalıların efsanevi kahraman Theseus’un gemisini yüzyıllarca koruduğunu anlatır: Çürüyen tahtalar söküldükçe yerlerine yenileri konuyordu. Plutarkhos’a göre filozoflar bu gemiyi, büyüyen ve değişen şeylerin aynı kalıp kalmadığı tartışmasında örnek olarak kullanıyordu."
+      ]
+    },
+    {
+      "heading": "Bulmaca keskinleşiyor",
+      "paragraphs": [
+        "Zamanla geminin tüm tahtaları değiştirilmiş olsun. Bu hâlâ Theseus’un gemisi midir? Çoğumuz evet demeye eğilimliyizdir; çünkü değişim yavaş oldu ve gemi hep aynı işlevi sürdürdü.",
+        "17. yüzyılda Thomas Hobbes bulmacaya bir ekleme yaptı: Ya biri çıkarılan eski tahtaları saklayıp onlarla yeniden bir gemi kurarsa? Artık iki gemi vardır ve ikisi de Theseus’un gemisi olma iddiasındadır."
+      ]
+    },
+    {
+      "heading": "Olası yanıtlar",
+      "paragraphs": [
+        "Bazı filozoflar, bir nesnenin kimliğini parçaları arasındaki süreklilikle açıklar; buna göre onarılan gemi asıl gemidir. Bazıları ise malzemeyi öne çıkarır ve eski tahtalarla kurulan gemiyi asıl sayar. Bir başka görüşe göre “aynı gemi” sorusunun tek doğru yanıtı yoktur; yanıt, hangi amaçla sorduğumuza bağlıdır.",
+        "Bu tartışma yalnızca gemilerle ilgili değildir. Vücudumuzdaki hücrelerin önemli bir kısmı yıllar içinde yenilenir. Bir kişinin zaman içinde nasıl aynı kişi kaldığı sorusu, felsefede kişisel kimlik başlığı altında tartışılır."
+      ]
+    }
+  ],
+  "highlights": [
+    "Theseus’un gemisi bulmacası Plutarkhos’un aktarımıyla bilinir.",
+    "Thomas Hobbes, eski tahtalarla ikinci bir gemi kurulması fikriyle bulmacayı keskinleştirdi.",
+    "Kimi görüşler süreklilikte, kimileri malzemede ısrar eder; bazıları tek bir doğru yanıt olmadığını savunur.",
+    "Aynı soru, değişen bir bedende kişisel kimliğin nasıl sürdüğü tartışmasına da uzanır."
+  ],
+  "glossary": [
+    {
+      "term": "Paradoks",
+      "definition": "Makul görünen öncüllerden kabul edilmesi zor bir sonuca varan akıl yürütme."
+    },
+    {
+      "term": "Kişisel kimlik",
+      "definition": "Bir kişinin zaman içinde aynı kişi olarak kalmasını neyin sağladığı sorusu."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-plutarch-theseus",
+      "supports": "Geminin korunması ve filozofların tartışması"
+    },
+    {
+      "sourceId": "src-sep-identity-time",
+      "supports": "Zaman içinde kimlik tartışması ve yaklaşımlar"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-sokrates"
+  ],
+  "questions": [
+    {
+      "id": "theseus-gemisi-q1",
+      "question": "Theseus’un gemisi bulmacası hangi soruyu sorar?",
+      "options": [
+        "Parçaları değişen bir şeyin aynı kalıp kalmadığını.",
+        "Gemilerin nasıl yüzdüğünü.",
+        "Theseus’un kim olduğunu.",
+        "Tahtanın ne kadar dayandığını."
+      ],
+      "explanation": "Bulmaca, değişim karşısında kimliğin korunup korunmadığını sorgular.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "theseus-gemisi-q2",
+      "question": "Bulmacaya eski tahtalarla kurulan ikinci gemi fikrini kim ekledi?",
+      "options": [
+        "Thomas Hobbes",
+        "Platon",
+        "Plutarkhos",
+        "Aristoteles"
+      ],
+      "explanation": "Hobbes, saklanan eski tahtalarla yeni bir gemi kurulmasını önererek bulmacayı keskinleştirdi.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "theseus-gemisi-q3",
+      "question": "Aynı soru felsefenin hangi tartışmasıyla ilişkilidir?",
+      "options": [
+        "Kişisel kimlik.",
+        "Bilimsel yöntem.",
+        "Estetik beğeni.",
+        "Mantık kapıları."
+      ],
+      "explanation": "Bir kişinin zaman içinde nasıl aynı kişi kaldığı, aynı türden bir kimlik sorusudur.",
+      "difficulty": "orta"
+    }
+  ]
+}

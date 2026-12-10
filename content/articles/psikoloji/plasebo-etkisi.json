@@ -1,0 +1,105 @@
+{
+  "id": "a-plasebo",
+  "slug": "plasebo-etkisi",
+  "title": "Plasebo Etkisi: Beklentinin Gücü ve Sınırları",
+  "subtitle": "Etken maddesi olmayan bir hap neden işe yarıyor gibi görünür?",
+  "summary": "Plasebo etkisi tıbbın en ilginç olgularından biri. Ne olduğunu, neyi değiştirebildiğini ve neyi değiştiremediğini anlatıyoruz.",
+  "categoryId": "psikoloji",
+  "tags": [
+    "plasebo",
+    "beklenti",
+    "tıp",
+    "klinik araştırma"
+  ],
+  "difficulty": "orta",
+  "cover": "img-thinker",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Plasebo, etken maddesi olmayan bir tedavidir; örneğin şekerden yapılmış bir hap. Buna rağmen plasebo alan bazı kişiler kendilerini daha iyi hisseder. Tedavi bağlamının, beklentilerin ve hekimle kurulan ilişkinin yarattığı bu etkiye plasebo etkisi denir."
+      ]
+    },
+    {
+      "heading": "Ne değişir, ne değişmez?",
+      "paragraphs": [
+        "Plasebo etkileri en çok ağrı, bulantı ve yorgunluk gibi kişinin kendi bildirdiği belirtilerde görülür. 2015’teki bir değerlendirmede vurgulandığı gibi, plasebolar belirtilerin algılanmasını değiştirebilir; ancak tümörleri küçültmez ya da enfeksiyonları iyileştirmez.",
+        "Bu yüzden “hepsi kafada bitiyor” demek yanlıştır. Beklenti gerçek ve ölçülebilir etkiler yaratabilir, ama hastalığın kendisini her zaman değiştirmez."
+      ]
+    },
+    {
+      "heading": "Araştırmalarda neden önemli?",
+      "paragraphs": [
+        "Yeni bir ilacın gerçekten işe yarayıp yaramadığını anlamak için katılımcılar rastgele iki gruba ayrılır: Bir grup ilacı, diğeri görünüşte aynı plaseboyu alır. Çoğu zaman ne katılımcılar ne de araştırmacılar kimin hangisini aldığını bilir; buna çift kör tasarım denir.",
+        "İlacın etkisi plasebonun etkisinden anlamlı biçimde fazlaysa, ilacın beklentinin ötesinde bir yarar sağladığı sonucuna varılır. Plaseboyla karşılaştırma, modern tıbbın kanıta dayalı olmasının temel taşlarındandır."
+      ]
+    }
+  ],
+  "highlights": [
+    "Plasebo, etken maddesi olmayan bir tedavidir.",
+    "Plasebo etkileri en çok ağrı ve bulantı gibi kişinin bildirdiği belirtilerde görülür.",
+    "Plasebolar belirtilerin algısını değiştirebilir, ama tümörleri küçültmez ya da enfeksiyonları iyileştirmez.",
+    "Çift kör, plasebo kontrollü çalışmalar ilaçların gerçek etkisini anlamanın temel yoludur."
+  ],
+  "glossary": [
+    {
+      "term": "Plasebo",
+      "definition": "Etken maddesi olmayan, gerçek tedaviye benzetilmiş uygulama."
+    },
+    {
+      "term": "Çift kör",
+      "definition": "Ne katılımcıların ne de araştırmacıların kimin hangi tedaviyi aldığını bilmediği deney tasarımı."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-kaptchuk-miller-2015",
+      "supports": "Plasebo etkilerinin kapsamı ve sınırları"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-science-of-happiness",
+    "a-bilimsel-yontem"
+  ],
+  "questions": [
+    {
+      "id": "plasebo-q1",
+      "question": "Plasebo nedir?",
+      "options": [
+        "Etken maddesi olmayan bir tedavi.",
+        "Çok güçlü bir ağrı kesici.",
+        "Bir aşı türü.",
+        "Bir ameliyat yöntemi."
+      ],
+      "explanation": "Plasebo, gerçek tedaviye benzetilmiş ama etken madde içermeyen bir uygulamadır.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "plasebo-q2",
+      "question": "Plasebo etkileri en çok hangi alanda görülür?",
+      "options": [
+        "Ağrı ve bulantı gibi bildirilen belirtilerde.",
+        "Kırık kemiklerin kaynamasında.",
+        "Tümörlerin küçülmesinde.",
+        "Bakteriyel enfeksiyonların iyileşmesinde."
+      ],
+      "explanation": "Plasebolar belirtilerin algısını değiştirir; hastalığın kendisini genellikle değiştirmez.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "plasebo-q3",
+      "question": "Çift kör tasarımda kim hangi tedaviyi bilmez?",
+      "options": [
+        "Hem katılımcılar hem araştırmacılar.",
+        "Yalnızca katılımcılar.",
+        "Yalnızca hekimler.",
+        "Hiç kimse kör değildir."
+      ],
+      "explanation": "Çift kör tasarımda iki taraf da grupları bilmez; bu, beklenti kaynaklı yanlılığı azaltır.",
+      "difficulty": "ileri"
+    }
+  ]
+}

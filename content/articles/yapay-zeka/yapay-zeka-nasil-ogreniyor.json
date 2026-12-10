@@ -1,0 +1,172 @@
+{
+  "id": "a-how-ai-learns",
+  "slug": "yapay-zeka-nasil-ogreniyor",
+  "title": "Yapay Zekâ Gerçekten Nasıl Öğreniyor?",
+  "subtitle": "Örneklerden öğrenen sistemlerin temel mantığı, gücü ve sınırları",
+  "summary": "Bir yapay zekâ modeli kurallarla değil, örneklerle eğitilir. Peki “öğrenmek” bir makine için tam olarak ne anlama geliyor?",
+  "categoryId": "yapay-zeka",
+  "tags": [
+    "makine öğrenmesi",
+    "sinir ağları",
+    "geri yayılım",
+    "dil modelleri"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-robot",
+  "publishedAt": "2026-12-03",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 2,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Geleneksel yazılımda bir programcı bilgisayara ne yapacağını adım adım söyler. Makine öğrenmesinde ise model, çok sayıda örnek üzerinden veriler arasındaki örüntüleri kendisi bulur. Örneğin binlerce kedi ve köpek fotoğrafı gören bir model, ikisini ayırt etmeye yarayan özellikleri kendi iç temsillerinde biçimlendirir."
+      ]
+    },
+    {
+      "heading": "Üç temel öğrenme biçimi",
+      "paragraphs": [
+        "Denetimli öğrenmede model, doğru cevapları önceden etiketlenmiş örneklerle eğitilir; örneğin her e-postanın “istenmeyen” olup olmadığı belirtilmiştir. Denetimsiz öğrenmede etiket yoktur; model verideki benzerlikleri ve grupları kendisi bulmaya çalışır. Pekiştirmeli öğrenmede ise bir sistem, deneme yanılma yoluyla davranır ve aldığı ödül ya da cezaya göre stratejisini geliştirir. Satranç ve Go oynayan programlar bu yaklaşımın bilinen örnekleridir.",
+        "Pratikte bu yöntemler sıklıkla birlikte kullanılır. Büyük dil modellerinin eğitimi de etiketsiz metinle başlayan, ardından örneklerle ve insan geri bildirimiyle süren çok aşamalı bir süreçtir."
+      ]
+    },
+    {
+      "heading": "Yapay sinir ağları",
+      "paragraphs": [
+        "Günümüz yapay zekâsının büyük bölümü yapay sinir ağlarına dayanır. Bu ağlar, katmanlar hâlinde dizilmiş basit hesaplama birimlerinden oluşur. Birimler arasındaki her bağlantının bir “ağırlığı” vardır. Biyolojik beyinden esinlenmiş olsalar da yapay sinir ağları beynin birebir kopyası değildir."
+      ]
+    },
+    {
+      "heading": "Hata yaparak öğrenmek",
+      "paragraphs": [
+        "Eğitim sırasında model bir tahmin yapar ve bu tahminin doğru cevaptan ne kadar uzak olduğu bir “kayıp fonksiyonu” ile ölçülür. Ardından geri yayılım (backpropagation) adı verilen yöntemle her ağırlığın bu hataya katkısı hesaplanır ve ağırlıklar hatayı azaltacak yönde çok küçük miktarlarda güncellenir. Bu süreç milyonlarca kez tekrarlanır."
+      ]
+    },
+    {
+      "heading": "Ezberlemek ve genellemek",
+      "paragraphs": [
+        "İyi bir model, eğitimde gördüğü örnekleri ezberlemekle kalmamalı, hiç görmediği yeni örneklerde de doğru tahmin yapabilmelidir. Buna genelleme denir. Bir model eğitim verisine fazla uyum sağlarsa, yani “aşırı öğrenirse”, yeni verilerde başarısı düşer. Bu nedenle araştırmacılar verinin bir bölümünü eğitimde hiç kullanmaz ve modeli bu ayrılmış veriyle sınar.",
+        "Verinin niteliği de en az miktarı kadar önemlidir. Eksik, hatalı ya da belirli grupları yeterince temsil etmeyen veriyle eğitilen bir model, bu kusurları sonuçlarına da taşır. Bu yüzden yapay zekâ geliştirmede veri toplama ve değerlendirme, algoritma tasarımı kadar dikkat gerektiren bir aşamadır."
+      ]
+    },
+    {
+      "heading": "Büyük dil modelleri",
+      "paragraphs": [
+        "Sohbet edebilen dil modelleri, ilk aşamada çok büyük metin koleksiyonları üzerinde bir sonraki kelime parçasını tahmin etmek üzere eğitilir. 2017’de tanıtılan “transformer” mimarisi, modellerin bir cümledeki uzak kelimeler arasındaki ilişkileri verimli biçimde öğrenmesini sağladı. Ardından modeller, insan geri bildirimiyle daha yararlı ve güvenli yanıtlar verecek şekilde ince ayardan geçirilir."
+      ]
+    },
+    {
+      "heading": "Sınırlar ve açık tartışmalar",
+      "paragraphs": [
+        "Bu modeller etkileyici sonuçlar üretse de yanlış bilgiyi kendinden emin bir dille sunabilir. Eğitim verisindeki önyargıları da yansıtabilirler. Bir modelin dili gerçekten “anlayıp anlamadığı” ise araştırmacılar arasında hâlâ tartışılan bir konudur. Bu yüzden yapay zekâ çıktıları, özellikle önemli kararlarda, insan değerlendirmesiyle birlikte kullanılmalıdır."
+      ]
+    }
+  ],
+  "highlights": [
+    "Sinir ağları, tahminlerindeki hatayı küçültecek biçimde milyonlarca hatta milyarlarca sayısal ağırlığı adım adım ayarlayarak öğrenir.",
+    "Makine öğrenmesinde kurallar tek tek yazılmaz; model örneklerden örüntüleri çıkarır.",
+    "Büyük dil modelleri ön eğitimde metindeki bir sonraki kelime parçasını tahmin etmeyi öğrenir.",
+    "Modeller ikna edici ama yanlış yanıtlar üretebilir; önemli kararlarda insan değerlendirmesi gerekir."
+  ],
+  "glossary": [
+    {
+      "term": "Ağırlık",
+      "definition": "Bir sinir ağında bağlantıların gücünü belirleyen ve eğitimle güncellenen sayısal değer."
+    },
+    {
+      "term": "Geri yayılım",
+      "definition": "Hatanın her ağırlığa göre nasıl değiştiğini hesaplayarak güncellemenin yönünü belirleyen yöntem."
+    },
+    {
+      "term": "Aşırı öğrenme",
+      "definition": "Modelin eğitim verisine fazla uyum sağlayıp yeni verilerde başarısının düşmesi."
+    },
+    {
+      "term": "Token",
+      "definition": "Dil modellerinin işlediği kelime ya da kelime parçası birimi."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-rumelhart-1986",
+      "supports": "Geri yayılım yöntemi"
+    },
+    {
+      "sourceId": "src-goodfellow-2016",
+      "supports": "Sinir ağları ve derin öğrenmenin temelleri"
+    },
+    {
+      "sourceId": "src-vaswani-2017",
+      "supports": "Transformer mimarisi"
+    },
+    {
+      "sourceId": "src-ouyang-2022",
+      "supports": "İnsan geri bildirimiyle ince ayar"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-science-of-happiness"
+  ],
+  "questions": [
+    {
+      "id": "how-ai-learns-q1",
+      "question": "Makine öğrenmesini geleneksel programlamadan ayıran temel fark nedir?",
+      "options": [
+        "Model, örneklerden örüntüleri kendisi çıkarır.",
+        "Her kuralı programcı tek tek yazar.",
+        "Hiç veri kullanılmaz.",
+        "Yalnızca görüntülerle çalışır."
+      ],
+      "explanation": "Makine öğrenmesinde kurallar açıkça yazılmaz; model örneklerden örüntüleri öğrenir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "how-ai-learns-q2",
+      "question": "Bir sinir ağında eğitim sırasında asıl değişen nedir?",
+      "options": [
+        "Bağlantıların ağırlıkları.",
+        "Katman sayısı.",
+        "Bilgisayarın işlemcisi.",
+        "Eğitim verisinin kendisi."
+      ],
+      "explanation": "Eğitim, bağlantı ağırlıklarının hatayı azaltacak yönde güncellenmesidir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "how-ai-learns-q3",
+      "question": "Geri yayılım (backpropagation) ne işe yarar?",
+      "options": [
+        "Her ağırlığın hataya katkısını hesaplar.",
+        "Veriyi internetten toplar.",
+        "Modeli daha az enerjiyle çalıştırır.",
+        "Modelin cevaplarını şifreler."
+      ],
+      "explanation": "Geri yayılım, hatanın her ağırlığa göre değişimini hesaplayarak güncellemenin yönünü belirler.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "how-ai-learns-q4",
+      "question": "Büyük dil modelleri ilk eğitim aşamasında ne yapmayı öğrenir?",
+      "options": [
+        "Bir sonraki kelime parçasını tahmin etmeyi.",
+        "Fotoğrafları sınıflandırmayı.",
+        "Robotları hareket ettirmeyi.",
+        "İnternette arama yapmayı."
+      ],
+      "explanation": "Ön eğitimde amaç, metindeki bir sonraki kelime parçasını (token) tahmin etmektir.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "how-ai-learns-q5",
+      "question": "Yapay zekâ çıktıları için hangisi doğrudur?",
+      "options": [
+        "Yanlış bilgiyi kendinden emin biçimde sunabilir.",
+        "Her zaman doğrudur.",
+        "Eğitim verisinden hiç etkilenmez.",
+        "İnsan değerlendirmesine gerek yoktur."
+      ],
+      "explanation": "Modeller ikna edici ama yanlış yanıtlar üretebilir; önemli kararlarda insan değerlendirmesi gerekir.",
+      "difficulty": "orta"
+    }
+  ]
+}

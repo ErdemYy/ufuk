@@ -1,0 +1,109 @@
+{
+  "id": "a-kapadokya",
+  "slug": "kapadokya-peribacalari",
+  "title": "Kapadokya’nın Peribacaları Nasıl Oluştu?",
+  "subtitle": "Volkanlar, rüzgâr ve yağmurun milyonlarca yıllık ortak eseri",
+  "summary": "Kapadokya’nın şapkalı kayaları bir masal dekoru gibi görünür; ama arkalarında volkanik patlamalarla başlayan uzun bir jeolojik hikâye vardır.",
+  "categoryId": "cografya",
+  "tags": [
+    "kapadokya",
+    "jeoloji",
+    "erozyon",
+    "volkan"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-cappadocia",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Nevşehir, Kayseri ve Aksaray arasında uzanan Kapadokya, dünyanın en tanınmış doğal manzaralarından birine ev sahipliği yapar. Vadilerde yükselen konik kayalar halk arasında “peribacası” olarak anılır. Bölge, kaya oyma kiliseleri ve yerleşimleriyle birlikte 1985’ten bu yana UNESCO Dünya Mirası Listesi’ndedir."
+      ]
+    },
+    {
+      "heading": "Her şey volkanlarla başladı",
+      "paragraphs": [
+        "Milyonlarca yıl önce Erciyes, Hasandağı ve çevredeki başka volkanlar defalarca patladı. Patlamalarla çıkan kül ve süngertaşı parçaları kalın katmanlar hâlinde birikerek görece yumuşak bir kaya olan tüfü oluşturdu. Bazı katmanların üzerini ise daha sert lav ya da bazalt tabakaları örttü."
+      ]
+    },
+    {
+      "heading": "Su ve rüzgârın heykeltıraşlığı",
+      "paragraphs": [
+        "Yağmur, eriyen kar, akarsular ve rüzgâr bu katmanları aşındırmaya başladı. Yumuşak tüf hızla aşınırken üstteki sert kaya parçaları alttaki tüfü bir şemsiye gibi korudu. Böylece tepesinde sert bir “şapka” taşıyan sütunlar ortaya çıktı.",
+        "Aşınma bugün de sürüyor. Şapkası düşen bir peribacası korunmasız kalır ve zamanla daha hızlı aşınır. Yani manzara durağan değil, yavaşça değişen bir süreçtir."
+      ]
+    },
+    {
+      "heading": "İnsanın eklediği katman",
+      "paragraphs": [
+        "Tüfün kolay oyulabilmesi, insanların yüzyıllar boyunca kayalara ev, ambar, kilise ve hatta yeraltı şehirleri oymasını mümkün kıldı. Göreme’deki kaya kiliselerinin duvar resimleri, bölgenin doğal ve kültürel mirasının iç içe geçtiğini gösterir."
+      ]
+    }
+  ],
+  "highlights": [
+    "Peribacaları, volkanik külden oluşan yumuşak tüf katmanlarının aşınmasıyla oluştu.",
+    "Üstteki sert kaya parçaları, alttaki tüfü koruyarak şapkalı sütunları ortaya çıkardı.",
+    "Aşınma hâlâ sürüyor; manzara yavaşça değişmeye devam ediyor.",
+    "Göreme ve Kapadokya kaya alanları 1985’ten bu yana UNESCO Dünya Mirası Listesi’ndedir."
+  ],
+  "glossary": [
+    {
+      "term": "Tüf",
+      "definition": "Volkanik kül ve parçaların birikip sıkışmasıyla oluşan görece yumuşak kaya."
+    },
+    {
+      "term": "Erozyon",
+      "definition": "Su, rüzgâr ve buz gibi etkenlerle kayaların aşınıp taşınması."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-unesco-goreme",
+      "supports": "Bölgenin jeolojisi, kaya yerleşimleri ve Dünya Mirası statüsü"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-levha-tektonigi"
+  ],
+  "questions": [
+    {
+      "id": "kapadokya-q1",
+      "question": "Peribacalarının gövdesini oluşturan yumuşak kaya nedir?",
+      "options": [
+        "Tüf.",
+        "Mermer.",
+        "Granit.",
+        "Kireçtaşı."
+      ],
+      "explanation": "Volkanik küllerin birikmesiyle oluşan tüf kolay aşınır ve oyulur.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "kapadokya-q2",
+      "question": "Peribacalarının tepesindeki “şapka” neden önemlidir?",
+      "options": [
+        "Alttaki yumuşak kayayı aşınmaya karşı korur.",
+        "Peribacasını ısıtır.",
+        "Yağmuru çeker.",
+        "Kayayı daha hafif yapar."
+      ],
+      "explanation": "Sert kaya parçası alttaki tüfü şemsiye gibi korur.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "kapadokya-q3",
+      "question": "Kapadokya hangi yıldan beri UNESCO Dünya Mirası Listesi’ndedir?",
+      "options": [
+        "1985",
+        "1923",
+        "2005",
+        "1960"
+      ],
+      "explanation": "Göreme Milli Parkı ve Kapadokya kaya alanları 1985’te listeye alındı.",
+      "difficulty": "orta"
+    }
+  ]
+}

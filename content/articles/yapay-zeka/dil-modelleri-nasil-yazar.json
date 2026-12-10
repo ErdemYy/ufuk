@@ -1,0 +1,109 @@
+{
+  "id": "a-transformer",
+  "slug": "dil-modelleri-nasil-yazar",
+  "title": "Dil Modelleri Nasıl Yazar?",
+  "subtitle": "Bir sonraki kelimeyi tahmin etmekten sohbet eden sistemlere",
+  "summary": "Büyük dil modelleri metni parça parça tahmin ederek üretir. Dikkat mekanizmasını, eğitim sürecini ve bu sistemlerin sınırlarını sade bir dille anlatıyoruz.",
+  "categoryId": "yapay-zeka",
+  "tags": [
+    "dil modeli",
+    "transformer",
+    "dikkat",
+    "yapay zeka"
+  ],
+  "difficulty": "orta",
+  "cover": "img-robot",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Büyük dil modelleri, temel olarak bir metnin devamında hangi parçanın gelmesinin olası olduğunu tahmin eden sistemlerdir. Metin önce “token” adı verilen küçük parçalara bölünür; model her adımda bir sonraki tokenin olasılıklarını hesaplar, birini seçer ve süreci tekrarlar."
+      ]
+    },
+    {
+      "heading": "Dikkat mekanizması",
+      "paragraphs": [
+        "2017’de yayımlanan “Attention Is All You Need” başlıklı makale, transformer adı verilen bir mimari önerdi. Bu mimarinin merkezinde dikkat mekanizması vardır: Model bir kelimeyi işlerken cümledeki diğer kelimelerin her birine ne kadar “dikkat” edeceğini öğrenir. Böylece “o” zamirinin hangi isme gönderme yaptığı gibi bağlantıları yakalayabilir.",
+        "Transformerlar metni sırayla değil paralel olarak işleyebildiği için çok büyük veri kümeleriyle eğitilmeye uygundur. Bugünkü dil modellerinin büyük çoğunluğu bu mimariye dayanır."
+      ]
+    },
+    {
+      "heading": "Güçlü ama yanılabilir",
+      "paragraphs": [
+        "Modeller önce çok büyük metin derlemleri üzerinde eğitilir, ardından insan geri bildirimi gibi yöntemlerle daha yararlı ve güvenli yanıtlar vermeye yönlendirilir.",
+        "Yine de dil modelleri akıcı ama yanlış bilgiler üretebilir; buna sıklıkla “halüsinasyon” denir. Bu nedenle önemli konularda yanıtları güvenilir kaynaklarla doğrulamak gerekir. Ufuk’taki makalelerin yapay zekâ yardımıyla taslak olarak hazırlandığını ve kaynaklarla desteklendiğini belirtmemizin nedeni de budur."
+      ]
+    }
+  ],
+  "highlights": [
+    "Dil modelleri metni bir sonraki parçayı tahmin ederek üretir.",
+    "2017’de önerilen transformer mimarisi dikkat mekanizmasına dayanır.",
+    "Dikkat, modelin bir kelimeyi işlerken diğer kelimelerle ilişkisini tartmasını sağlar.",
+    "Dil modelleri akıcı ama yanlış bilgi üretebilir; önemli bilgiler kaynaklarla doğrulanmalıdır."
+  ],
+  "glossary": [
+    {
+      "term": "Token",
+      "definition": "Dil modelinin işlediği, kelime ya da kelime parçası büyüklüğündeki metin birimi."
+    },
+    {
+      "term": "Transformer",
+      "definition": "Dikkat mekanizmasına dayanan sinir ağı mimarisi."
+    },
+    {
+      "term": "Halüsinasyon",
+      "definition": "Bir modelin akıcı ama gerçeğe dayanmayan içerik üretmesi."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-vaswani-2017",
+      "supports": "Transformer mimarisi ve dikkat mekanizması"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-how-ai-learns",
+    "a-turing-testi"
+  ],
+  "questions": [
+    {
+      "id": "transformer-q1",
+      "question": "Dil modelleri metni temelde nasıl üretir?",
+      "options": [
+        "Bir sonraki parçayı tahmin ederek.",
+        "Hazır cümleleri kopyalayarak.",
+        "Her kelimeyi sözlükten rastgele seçerek.",
+        "İnsanların yazmasını bekleyerek."
+      ],
+      "explanation": "Model her adımda bir sonraki tokenin olasılıklarını hesaplar.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "transformer-q2",
+      "question": "Transformer mimarisinin merkezindeki mekanizma nedir?",
+      "options": [
+        "Dikkat.",
+        "Unutma.",
+        "Renk ayrıştırma.",
+        "Ses tanıma."
+      ],
+      "explanation": "2017 tarihli makale dikkat mekanizmasına dayanan transformerı önerdi.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "transformer-q3",
+      "question": "Dil modellerinde “halüsinasyon” ne demektir?",
+      "options": [
+        "Akıcı ama gerçeğe dayanmayan içerik üretmek.",
+        "Modelin çalışmayı durdurması.",
+        "Görüntü üretmek.",
+        "Çok yavaş yanıt vermek."
+      ],
+      "explanation": "Modeller ikna edici görünen yanlış bilgiler üretebilir; doğrulama bu yüzden önemlidir.",
+      "difficulty": "orta"
+    }
+  ]
+}

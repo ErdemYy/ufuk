@@ -1,33 +1,40 @@
 # Proje durumu
 
-> Bu dosya her fazın sonunda güncellenir.
+> Bu dosya her iş paketinin sonunda güncellenir.
 
 **Son güncelleme:** 2026-12-10
-**Aktif faz:** Phase 01 — Premium Visual Foundation
-**Durum:** Phase 01 — **ACCEPTED / CLOSED** (kullanıcı görsel onayı 2026-12-10). Final geliştirme (v1.0.0) başladı.
+**Sürüm:** 1.0.0
+**Durum:** UFUK v1.0.0 — RELEASED — READY FOR FINAL DEVICE ACCEPTANCE
 
-## Tamamlananlar
+## İş paketleri
 
-- Vite + React 19 + TypeScript strict + Tailwind 4 + Motion + React Router altyapısı.
-- Referanstaki dört ekran (Keşfet, Makale, Koleksiyonum, Kısa Quiz) + Profil, Kategori, Arama sonuçları, Quiz sonucu, 404.
-- Tasarım tokenları, yerel açık lisanslı fontlar, özel SVG ikon seti.
-- Marka: sembol, wordmark, logo, favicon (SVG + 32 px), Apple Touch 180, PWA 192/512, maskable 192/512.
-- 6 makale, 3 quiz (15 soru), gerçek kaynaklar, metinden hesaplanan okuma süreleri.
-- 6 lisanslı görsel (NASA kamu malı, CC0, CC BY 2.0), lisans kaydı.
-- PWA manifest (service worker yok).
-- Testler: Vitest 9/9, Playwright mobil 16/16, kanıt üretimi 5/5.
-- 16 kanıt ekran görüntüsü: `docs/reports/evidence/phase-01/`.
-- Graphify kod grafiği: `graphify-out/`.
-- Yerel Git deposu (`main`), commit yok (Git kimliği tanımlı değil).
+| Paket | Durum | Not |
+|---|---|---|
+| A — İçerik motoru | ✅ | JSON içerik, Zod şeması, `content:validate`, ağ kaynak denetimi (CI dışında) |
+| B — Keşif ve okuma | ✅ | Günün keşfi, bildirim merkezi, 12 kategori, filtre/sıralama, Türkçe arama, okuma konumu/ayarları, paylaşım kartı |
+| C — Kişisel kitaplık | ✅ | Kaydedilenler, okuma listesi, koleksiyonlar, notlar, okuma geçmişi |
+| D — Test ve öğrenme | ✅ | Makale/kategori/günlük/karışık/tekrar modları, simge+metin geri bildirim, sonuç ekranı |
+| E — Profil, veri, güvenlik | ✅ | Profil fotoğrafı hattı, `.ufukbackup` (isteğe bağlı AES-GCM), güvenli geri yükleme, iki adımlı silme |
+| F — PWA | ✅ | Sürümlü service worker, çevrimdışı kabuk ve içerik, güncelleme istemi (test/not/geri yükleme sırasında uygulanmaz) |
+| G — QA | ✅ (cihaz testi hariç) | 38 birim, 18 e2e, 14 ekran boyutunda taşma testi, 28 kanıt görüntüsü |
+| H — Yayın | ✅ | Cloudflare Workers (`ufuk-app`), GitHub deposu, CI, v1.0.0 etiketi ve sürüm notu |
+
+## Sayılar (ölçülmüş)
+
+- İçerik: **48 makale, 161 soru, 83 kaynak, 20 lisanslı görsel**, 12 kategoride 4’er makale. Hedef 200 makale / 600 soru idi; **karşılanmadı**.
+- Kaynak denetimi: 67 otomatik doğrulandı, 5 tarayıcıda elle doğrulandı (UNESCO otomatik istemcilere 403 veriyor), 11 URL’siz kitap/antik metin (`offline-only`).
+- Testler: Vitest 38/38; Playwright mobil 18/18; kanıt üretimi 3/3.
+- Üretim derlemesi: precache 105 dosya (~2,0 MB); en büyük JS parçası React (gzip ~78 KB).
+- `npm audit --omit=dev`: 0 açık.
 
 ## Doğrulanmamış / yapılmamış
 
-- Fiziksel iPhone, iPad veya Android cihaz testi **yapılmadı** (yalnızca Chromium emülasyonu).
-- Ana ekran ikonlarının gerçek cihazdaki görünümü **doğrulanmadı**.
-- Safari/WebKit ve Firefox'ta test yapılmadı.
-- Referansa sayısal benzerlik ölçümü yapılmadı (yalnızca yan yana görsel karşılaştırma).
-- Commit yapılmadı; remote yok; yayın yok.
+- Fiziksel iPhone, iPad ve Android cihaz testi **yapılmadı** → `docs/DEVICE_CHECKLIST.md` (PENDING USER VALIDATION).
+- WebKit ve Firefox ile otomatik test **çalıştırılmadı**; yalnızca Chromium.
+- Lighthouse / Core Web Vitals ölçümü **yapılmadı**.
+- Makaleler yapay zekâ yardımıyla taslak olarak yazıldı (`editorialStatus: ai-draft`); bir alan uzmanı tarafından gözden geçirilmedi.
+- Görseller çevrimdışı önbelleğe yalnızca “Çevrimdışı hazırla” ile ya da görüntülendikçe alınır.
 
 ## Sıradaki adım
 
-Kullanıcının Phase 01'i görsel olarak incelemesi ve onaylaması. Onaydan önce Phase 02'ye geçilmez.
+Kullanıcının gerçek cihazlarda `docs/DEVICE_CHECKLIST.md` listesini doğrulaması. İçerik kitaplığını 200 makaleye genişletmek v1.1 için önerilir.

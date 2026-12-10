@@ -1,0 +1,104 @@
+{
+  "id": "a-mikoriza",
+  "slug": "ormanin-altindaki-ag",
+  "title": "Ormanın Altındaki Ağ: Mantarlar ve Ağaçlar",
+  "subtitle": "Ağaçlar gerçekten birbiriyle “konuşuyor” mu?",
+  "summary": "Ağaç kökleriyle mantarlar arasındaki ortaklık ormanların sağlığı için hayati. Ama “ağaçların interneti” anlatısının bazı kısımları kanıtların ötesine geçiyor.",
+  "categoryId": "doga",
+  "tags": [
+    "orman",
+    "mantar",
+    "mikoriza",
+    "ekoloji"
+  ],
+  "difficulty": "orta",
+  "cover": "img-beech-forest",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Kara bitkilerinin büyük çoğunluğu kökleriyle mantarlar arasında mikoriza adı verilen bir ortaklık kurar. Mantarın ince iplikleri toprakta köklerin ulaşamayacağı yerlere uzanarak su ve fosfor gibi besinleri toplar; bitki de karşılığında fotosentezle ürettiği şekerlerin bir kısmını mantara verir."
+      ]
+    },
+    {
+      "heading": "Ağaçların interneti mi?",
+      "paragraphs": [
+        "Bir mantar birden fazla ağacın köklerine aynı anda bağlanabilir. Bu bağlantılardan oluşan yapılara ortak mikoriza ağları denir. 1990’lardan itibaren yapılan bazı deneyler, karbonun bu ağlar aracılığıyla ağaçlar arasında taşınabileceğine işaret etti.",
+        "Zamanla bu bulgular popüler kitaplarda ve belgesellerde “ana ağaçların yavrularını beslediği” ya da “ağaçların birbirini uyardığı” bir orman interneti anlatısına dönüştü."
+      ]
+    },
+    {
+      "heading": "Kanıtlar ne diyor?",
+      "paragraphs": [
+        "2023’te yayımlanan bir derleme, bu konudaki saha çalışmalarını yeniden inceledi. Yazarlar, ağların ormanlarda ne kadar yaygın olduğu, kaynakların ağaçlar arasında anlamlı miktarlarda taşınıp taşınmadığı ve fidanlara gerçekten yarar sağlayıp sağlamadığı konusundaki kanıtların sınırlı ya da çelişkili olduğunu belirtti. Ayrıca bazı çalışmaların sonuçlarının, atıflarda olduğundan daha güçlü aktarıldığını gösterdiler.",
+        "Bu, mikorizanın önemsiz olduğu anlamına gelmez; mantar-kök ortaklığı ormanlar için gerçekten hayatidir. Ancak ağaçlar arasındaki “iş birliği” anlatısı, bilimsel tartışmanın henüz sonuçlanmadığı bir alandır."
+      ]
+    }
+  ],
+  "highlights": [
+    "Kara bitkilerinin çoğu kökleriyle mantarlar arasında mikoriza ortaklığı kurar.",
+    "Mantar besin ve su toplar; bitki karşılığında fotosentezle ürettiği şekerleri paylaşır.",
+    "Ortak mikoriza ağlarının ağaçlar arasında önemli kaynak paylaşımı yaptığına dair kanıtlar sınırlı ve tartışmalıdır.",
+    "Popüler “ağaçların interneti” anlatısı, bilimsel bulguların ötesine geçebilir."
+  ],
+  "glossary": [
+    {
+      "term": "Mikoriza",
+      "definition": "Bitki kökleriyle mantarlar arasındaki karşılıklı yarara dayalı ortaklık."
+    },
+    {
+      "term": "Ortak mikoriza ağı",
+      "definition": "Bir mantarın birden fazla bitkinin köküne bağlanmasıyla oluşan yeraltı bağlantıları."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-karst-2023",
+      "supports": "Ortak mikoriza ağlarına ilişkin kanıtların eleştirel değerlendirmesi"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-tozlasma"
+  ],
+  "questions": [
+    {
+      "id": "mikoriza-q1",
+      "question": "Mikoriza ortaklığında bitki mantara ne verir?",
+      "options": [
+        "Fotosentezle ürettiği şekerlerin bir kısmını.",
+        "Toprağı.",
+        "Tohumlarını.",
+        "Yapraklarını."
+      ],
+      "explanation": "Bitki, mantarın besin ve su sağlamasına karşılık şeker paylaşır.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "mikoriza-q2",
+      "question": "2023 tarihli derleme hangi sonuca vardı?",
+      "options": [
+        "Ağaçlar arası kaynak paylaşımına dair kanıtlar sınırlı ve çelişkilidir.",
+        "Ağaçların konuştuğu kesin olarak kanıtlandı.",
+        "Mikoriza hiç bulunmaz.",
+        "Mantarlar ağaçlara her zaman zarar verir."
+      ],
+      "explanation": "Yazarlar, popüler iddiaların saha kanıtlarının ötesine geçtiğini gösterdi.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "mikoriza-q3",
+      "question": "Hangisi doğrudur?",
+      "options": [
+        "Mikoriza ortaklığı ormanlar için önemlidir, ama “iş birliği” anlatısı tartışmalıdır.",
+        "Mikoriza yalnızca çöllerde görülür.",
+        "Mantarlar fotosentez yapar.",
+        "Bitkilerin hiçbiri mantarla ortaklık kurmaz."
+      ],
+      "explanation": "Ortaklığın önemi açık; ağ üzerinden iş birliği iddiaları ise henüz sonuçlanmamış bir tartışmadır.",
+      "difficulty": "orta"
+    }
+  ]
+}

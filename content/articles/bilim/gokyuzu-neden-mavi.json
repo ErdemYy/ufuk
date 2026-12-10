@@ -1,0 +1,105 @@
+{
+  "id": "a-gokyuzu-mavi",
+  "slug": "gokyuzu-neden-mavi",
+  "title": "Gökyüzü Neden Mavi?",
+  "subtitle": "Güneş ışığı, hava molekülleri ve gün batımının kızıllığı",
+  "summary": "Her gün gördüğümüz mavi gökyüzü, ışığın hava molekülleriyle etkileşiminin sonucudur. Aynı olayın gün batımını neden kızıla boyadığını da anlatıyoruz.",
+  "categoryId": "bilim",
+  "tags": [
+    "ışık",
+    "atmosfer",
+    "saçılma",
+    "renk"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-prism",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Güneş’ten gelen beyaz ışık, gökkuşağının bütün renklerini içerir. Bu renkler farklı dalga boylarına sahiptir: Mor ve mavi ışığın dalga boyu kısa, kırmızı ışığınki uzundur. Işık atmosfere girdiğinde azot ve oksijen molekülleriyle karşılaşır ve bir kısmı her yöne saçılır."
+      ]
+    },
+    {
+      "heading": "Kısa dalga daha çok saçılır",
+      "paragraphs": [
+        "Moleküller gibi ışığın dalga boyundan çok daha küçük parçacıklar, kısa dalga boylu ışığı uzun dalga boylu ışıktan çok daha güçlü biçimde saçar. Bu olaya, onu açıklayan 19. yüzyıl fizikçisi Lord Rayleigh’in adıyla Rayleigh saçılması denir.",
+        "Mavi ışık gökyüzünün her yanına saçıldığı için hangi yöne bakarsak bakalım o yönden gözümüze mavi ışık gelir. Mor ışık daha da çok saçılır; ancak Güneş ışığında daha az bulunur, bir kısmı üst atmosferde soğurulur ve gözlerimiz mora daha az duyarlıdır. Sonuçta gökyüzünü mavi görürüz."
+      ]
+    },
+    {
+      "heading": "Gün batımı neden kızıl?",
+      "paragraphs": [
+        "Güneş ufka yakınken ışığı gözümüze ulaşmak için atmosferde çok daha uzun bir yol kat eder. Bu yolculuk boyunca mavi ışığın büyük kısmı başka yönlere saçılır ve geriye çoğunlukla turuncu ve kırmızı tonlar kalır.",
+        "Havadaki toz ve küçük parçacıklar da gün batımı renklerini etkileyebilir. Bulutlar ise çok daha büyük su damlacıklarından oluştuğu için bütün renkleri benzer biçimde saçar ve bu yüzden beyaz ya da gri görünür."
+      ]
+    }
+  ],
+  "highlights": [
+    "Gökyüzünün mavi görünmesinin nedeni, kısa dalga boylu ışığın hava molekülleri tarafından daha çok saçılmasıdır.",
+    "Bu olaya Rayleigh saçılması denir.",
+    "Gün batımında ışık atmosferde daha uzun yol aldığı için mavi ışık saçılır, kırmızı tonlar kalır.",
+    "Bulutlar bütün renkleri benzer biçimde saçtığı için beyaz görünür."
+  ],
+  "glossary": [
+    {
+      "term": "Dalga boyu",
+      "definition": "Bir dalganın art arda gelen iki tepesi arasındaki uzaklık."
+    },
+    {
+      "term": "Rayleigh saçılması",
+      "definition": "Işığın dalga boyundan çok küçük parçacıklarca, kısa dalgaları daha güçlü saçacak biçimde saçılması."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-nasa-blue-sky",
+      "supports": "Gökyüzünün mavi rengi ve gün batımı"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-newton-renk",
+    "a-earth-habitability"
+  ],
+  "questions": [
+    {
+      "id": "gokyuzu-mavi-q1",
+      "question": "Hangi renk ışık hava molekülleri tarafından daha çok saçılır?",
+      "options": [
+        "Mavi.",
+        "Kırmızı.",
+        "Turuncu.",
+        "Sarı."
+      ],
+      "explanation": "Kısa dalga boylu mavi ışık, uzun dalga boylu kırmızı ışıktan daha çok saçılır.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "gokyuzu-mavi-q2",
+      "question": "Gün batımında gökyüzü neden kızıla döner?",
+      "options": [
+        "Işık atmosferde daha uzun yol aldığı için mavi ışığın çoğu saçılır.",
+        "Güneş’in rengi akşam değişir.",
+        "Okyanuslar kırmızı ışığı yansıtır.",
+        "Bulutlar mavi ışığı üretir."
+      ],
+      "explanation": "Uzun yolculukta mavi ışık başka yönlere saçılır, kırmızı ve turuncu kalır.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "gokyuzu-mavi-q3",
+      "question": "Bulutlar neden beyaz görünür?",
+      "options": [
+        "Büyük damlacıklar bütün renkleri benzer biçimde saçar.",
+        "İçlerinde boya vardır.",
+        "Yalnızca beyaz ışığı yansıtan gaz içerirler.",
+        "Güneş’ten daha sıcaktırlar."
+      ],
+      "explanation": "Su damlacıkları ışığın dalga boyundan büyük olduğu için renkleri ayırt etmeden saçar.",
+      "difficulty": "orta"
+    }
+  ]
+}

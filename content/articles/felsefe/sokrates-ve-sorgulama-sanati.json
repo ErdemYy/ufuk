@@ -1,0 +1,127 @@
+{
+  "id": "a-sokrates",
+  "slug": "sokrates-ve-sorgulama-sanati",
+  "title": "Sokrates ve Sorgulama Sanatı",
+  "subtitle": "Hiç yazmayan bir filozof felsefeyi nasıl değiştirdi?",
+  "summary": "Sokrates tek satır yazmadı, ama sorduğu sorular iki bin beş yüz yıldır tartışılıyor. Sokratik yöntemin ne olduğunu ve neden hâlâ değerli olduğunu anlatıyoruz.",
+  "categoryId": "felsefe",
+  "tags": [
+    "sokrates",
+    "antik yunan",
+    "diyalog",
+    "etik"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-athens-school",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Sokrates, MÖ 5. yüzyılda Atina’da yaşadı. Kitap yazmadı; onu öğrencisi Platon’un diyaloglarından, Ksenophon’un anlatılarından ve Aristophanes’in komedilerinden tanıyoruz. Bu kaynaklar birbirinden farklı portreler çizdiği için “gerçek” Sokrates’in ne düşündüğü bugün de tartışma konusudur."
+      ]
+    },
+    {
+      "heading": "Soru sorarak düşünmek",
+      "paragraphs": [
+        "Platon’un aktardığı Sokrates, pazar yerinde insanlara cesaret, adalet ya da erdem gibi kavramların ne olduğunu sorar. Karşısındaki kişi bir tanım önerir; Sokrates yeni sorularla bu tanımın bir çelişkiye yol açtığını gösterir. Konuşma çoğu zaman kesin bir yanıtla değil, kişinin bilmediğini fark etmesiyle sona erer.",
+        "Bu yönteme elenkhos, yani sorgulayarak çürütme denir. Amacı karşı tarafı küçük düşürmek değil, sağlam görünen inançları sınamaktır."
+      ]
+    },
+    {
+      "heading": "“Bildiğim tek şey…”",
+      "paragraphs": [
+        "Sokrates’e sık sık “Bildiğim tek şey, hiçbir şey bilmediğimdir” sözü atfedilir. Platon’un Savunma’sındaki ifade daha ölçülüdür: Sokrates, bilmediği şeyi bildiğini sanmadığı için başkalarından biraz daha bilge olabileceğini söyler. Bu farkındalık, öğrenmenin başlangıç noktası olarak görülür."
+      ]
+    },
+    {
+      "heading": "Bir yargılanma ve miras",
+      "paragraphs": [
+        "MÖ 399’da Sokrates, gençleri yoldan çıkarmak ve kentin tanrılarını tanımamakla suçlanarak yargılandı ve ölüme mahkûm edildi. Savunma’da, “sorgulanmamış bir hayatın yaşanmaya değmeyeceğini” söyler.",
+        "Bugün eğitimde kullanılan Sokratik sorgulama, öğrencilere doğrudan yanıt vermek yerine onları sorularla kendi düşüncelerini incelemeye yönlendirir. Hukuk fakültelerinden terapi odalarına kadar pek çok yerde bu yaklaşımın izleri görülür."
+      ]
+    }
+  ],
+  "highlights": [
+    "Sokrates hiçbir eser yazmadı; onu en çok Platon’un diyaloglarından tanıyoruz.",
+    "Sokratik yöntem, sorularla bir tanımdaki çelişkileri ortaya çıkarmaya dayanır.",
+    "Sokrates MÖ 399’da Atina’da yargılanıp ölüme mahkûm edildi.",
+    "Savunma’ya göre sorgulanmamış bir hayat yaşanmaya değmez."
+  ],
+  "glossary": [
+    {
+      "term": "Elenkhos",
+      "definition": "Sorular yoluyla bir görüşteki tutarsızlıkları ortaya çıkarma yöntemi."
+    },
+    {
+      "term": "Diyalog",
+      "definition": "Felsefi düşüncelerin karşılıklı konuşma biçiminde aktarıldığı yazı türü."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-sep-socrates",
+      "supports": "Sokrates’in hayatı, kaynaklar ve yöntem"
+    },
+    {
+      "sourceId": "src-plato-apology",
+      "supports": "Yargılanma ve “sorgulanmamış hayat” ifadesi"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-ancient-greece",
+    "a-platon-magara"
+  ],
+  "questions": [
+    {
+      "id": "sokrates-q1",
+      "question": "Sokrates’i bugün en çok hangi kaynaktan tanıyoruz?",
+      "options": [
+        "Platon’un diyaloglarından.",
+        "Kendi yazdığı kitaplardan.",
+        "Roma imparatorlarının mektuplarından.",
+        "Ortaçağ ansiklopedilerinden."
+      ],
+      "explanation": "Sokrates yazı bırakmadı; görüşleri büyük ölçüde öğrencisi Platon’un diyaloglarıyla aktarıldı.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "sokrates-q2",
+      "question": "Sokratik yöntemin temel aracı nedir?",
+      "options": [
+        "Sorular sormak.",
+        "Uzun dersler vermek.",
+        "Deney yapmak.",
+        "Kitap ezberletmek."
+      ],
+      "explanation": "Sokrates sorular yoluyla tanımların tutarlılığını sınar.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "sokrates-q3",
+      "question": "Sokrates hangi yıl yargılandı?",
+      "options": [
+        "MÖ 399",
+        "MÖ 776",
+        "MS 476",
+        "MS 1453"
+      ],
+      "explanation": "Sokrates MÖ 399’da Atina’da yargılanıp ölüme mahkûm edildi.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "sokrates-q4",
+      "question": "Savunma’daki ünlü ifadeye göre hangi hayat yaşanmaya değmez?",
+      "options": [
+        "Sorgulanmamış bir hayat.",
+        "Yoksulluk içindeki bir hayat.",
+        "Şehir dışındaki bir hayat.",
+        "Ünsüz bir hayat."
+      ],
+      "explanation": "Sokrates, kendini ve inançlarını incelemeyen bir hayatın değersiz olduğunu savunur.",
+      "difficulty": "orta"
+    }
+  ]
+}

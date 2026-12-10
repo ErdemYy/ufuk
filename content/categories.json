@@ -1,0 +1,14 @@
+[
+  { "id": "bilim", "name": "Bilim", "icon": "atom", "description": "Maddeden enerjiye, doğayı anlamaya çalışan temel sorular.", "coverImage": "img-prism", "homeOrder": 1 },
+  { "id": "yapay-zeka", "name": "Yapay Zekâ", "icon": "chip", "description": "Öğrenen makinelerin nasıl çalıştığı, güçlü yanları ve sınırları.", "coverImage": "img-robot", "homeOrder": 2 },
+  { "id": "psikoloji", "name": "Psikoloji", "icon": "brain", "description": "Zihin, davranış, öğrenme ve iyi oluş üzerine araştırmalar.", "coverImage": "img-statue", "homeOrder": 3 },
+  { "id": "tarih", "name": "Tarih", "icon": "columns", "description": "Bugünü biçimlendiren uygarlıklar, olaylar ve fikirler.", "coverImage": "img-parthenon", "homeOrder": 4 },
+  { "id": "uzay", "name": "Uzay", "icon": "planet", "description": "Gezegenler, yıldızlar, galaksiler ve evrenin büyük ölçekli yapısı.", "coverImage": "img-pillars" },
+  { "id": "teknoloji", "name": "Teknoloji", "icon": "circuit", "description": "Bilgisayarların, ağların ve dijital sistemlerin işleyişi.", "coverImage": "img-circuit" },
+  { "id": "biyoloji", "name": "Biyoloji", "icon": "dna", "description": "Hücreden ekosisteme, yaşamın yapı taşları ve işleyişi.", "coverImage": "img-dna" },
+  { "id": "felsefe", "name": "Felsefe", "icon": "scroll", "description": "Bilgi, varlık, ahlak ve akıl üzerine yüzyıllardır süren sorular.", "coverImage": "img-athens-school" },
+  { "id": "cografya", "name": "Coğrafya", "icon": "globe", "description": "Yeryüzünün şekilleri, iklimler ve insanın mekânla ilişkisi.", "coverImage": "img-cappadocia" },
+  { "id": "sanat", "name": "Sanat", "icon": "palette", "description": "Resimden mimariye, insanın görme ve yaratma biçimleri.", "coverImage": "img-milkmaid" },
+  { "id": "matematik", "name": "Matematik", "icon": "sigma", "description": "Sayılar, biçimler ve örüntülerin evrensel dili.", "coverImage": "img-nautilus" },
+  { "id": "doga", "name": "Doğa", "icon": "leaf", "description": "Ormanlar, okyanuslar, iklim ve canlıların ortak yaşamı.", "coverImage": "img-beech-forest" }
+]

@@ -1,14 +1,20 @@
 import { motion } from 'motion/react'
 import { Link } from 'react-router'
-import type { Article } from '../types/content'
+import type { ReactNode } from 'react'
+import type { CatalogEntry } from '../content/types'
+import { getImage } from '../content/catalog'
 import { CategoryChip } from './CategoryChip'
 import { Photo } from './Photo'
 import { BookmarkIcon, ClockIcon } from './icons'
 
 interface Props {
-  article: Article
-  saved: boolean
-  onToggleSave: () => void
+  article: CatalogEntry
+  saved?: boolean
+  onToggleSave?: () => void
+  /** Kaydet düğmesi yerine gösterilecek özel eylem (ör. listeden çıkar) */
+  action?: ReactNode
+  /** Süre satırının yanında gösterilecek kısa durum (ör. “Okunuyor”) */
+  meta?: ReactNode
   /** Liste animasyonu için (koleksiyondan çıkarma) */
   layout?: boolean
 }
@@ -17,7 +23,7 @@ interface Props {
  * Referanstaki “Koleksiyonum” kartı: solda yuvarlatılmış kare fotoğraf,
  * sağda kategori etiketi, serif başlık, saat + süre ve sağ üstte bronz kayıt ikonu.
  */
-export function ArticleListCard({ article, saved, onToggleSave, layout = false }: Props) {
+export function ArticleListCard({ article, saved = false, onToggleSave, action, meta, layout = false }: Props) {
   return (
     <motion.article
       layout={layout}
@@ -28,10 +34,10 @@ export function ArticleListCard({ article, saved, onToggleSave, layout = false }
       className="relative flex min-h-[130px] items-stretch gap-[17px] rounded-[17px] border border-line-soft bg-surface p-[9px] pr-[46px] shadow-card"
     >
       <div className="h-[106px] w-[106px] shrink-0 self-center overflow-hidden rounded-[13px] bg-sand md:h-[116px] md:w-[116px]">
-        <Photo image={article.thumbImage} />
+        <Photo image={getImage(article.cover, 'thumb', article.coverAlt)} decorative />
       </div>
       <div className="flex min-w-0 flex-1 flex-col justify-center py-[5px]">
-        <CategoryChip category={article.category} size="sm" className="self-start" />
+        <CategoryChip category={article.categoryId} size="sm" className="self-start" />
         <h3 className="mt-[8px] text-[18.5px] leading-[1.2] font-[600] tracking-[-0.005em] text-ink">
           <Link
             to={`/makale/${article.slug}`}
@@ -46,8 +52,10 @@ export function ArticleListCard({ article, saved, onToggleSave, layout = false }
             <span className="ufuk-sr-only">Okuma süresi: </span>
             {article.readingMinutes} dk
           </span>
+          {meta ? <span className="ml-1 truncate text-bronze-text">· {meta}</span> : null}
         </p>
       </div>
+      {action ?? (onToggleSave ? (
       <button
         type="button"
         onClick={onToggleSave}
@@ -59,6 +67,7 @@ export function ArticleListCard({ article, saved, onToggleSave, layout = false }
           <BookmarkIcon filled={saved} size={21} strokeWidth={1.6} />
         </motion.span>
       </button>
+      ) : null)}
     </motion.article>
   )
 }

@@ -1,5 +1,5 @@
 import type { ImgHTMLAttributes } from 'react'
-import type { ResponsiveImage } from '../types/content'
+import type { ResponsiveImage } from '../content/types'
 
 interface Props extends Omit<ImgHTMLAttributes<HTMLImageElement>, 'src' | 'srcSet' | 'alt'> {
   image: ResponsiveImage

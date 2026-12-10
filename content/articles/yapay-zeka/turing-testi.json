@@ -1,0 +1,105 @@
+{
+  "id": "a-turing-testi",
+  "slug": "turing-testi",
+  "title": "Turing Testi: Makineler Düşünebilir mi?",
+  "subtitle": "1950’de sorulan bir soru bugün neden yeniden gündemde?",
+  "summary": "Alan Turing, “makineler düşünebilir mi?” sorusunu ölçülebilir bir oyuna dönüştürdü. Taklit oyununu, eleştirilerini ve bugünkü anlamını anlatıyoruz.",
+  "categoryId": "yapay-zeka",
+  "tags": [
+    "turing",
+    "yapay zeka tarihi",
+    "dil modelleri",
+    "zekâ"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-robot",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "1950’de İngiliz matematikçi Alan Turing, Mind dergisinde yayımlanan makalesine “Makineler düşünebilir mi?” sorusuyla başladı. Ancak “düşünmek” kelimesini tanımlamak çok zor olduğu için soruyu daha somut bir sınavla değiştirmeyi önerdi: taklit oyunu."
+      ]
+    },
+    {
+      "heading": "Taklit oyunu",
+      "paragraphs": [
+        "Oyunda bir sorgulayıcı, göremediği iki tarafla yalnızca yazışarak konuşur: biri insan, diğeri makine. Sorgulayıcı, hangisinin makine olduğunu güvenilir biçimde ayırt edemiyorsa makine sınavı geçmiş sayılabilir. Bu düzenek bugün Turing testi olarak bilinir.",
+        "Turing makalesinde olası itirazları da tek tek ele aldı; örneğin makinelerin yalnızca kendilerine söyleneni yapabileceği itirazına, öğrenen makineler fikriyle yanıt verdi."
+      ]
+    },
+    {
+      "heading": "Eleştiriler ve bugün",
+      "paragraphs": [
+        "Testin en ünlü eleştirilerinden biri, filozof John Searle’ün 1980’de ortaya attığı Çince Odası düşünce deneyidir: Kuralları izleyerek doğru yanıtlar üretmek, anlamak için yeterli midir? Başka eleştirmenler ise testin insanı kandırmayı ölçtüğünü, zekâyı değil, savunur.",
+        "Bugünkü büyük dil modelleri kısa yazışmalarda insan gibi görünebiliyor. Bu durum, Turing’in sorusunun hâlâ canlı olduğunu, ama tek bir testin zekâ hakkında son sözü söyleyemeyeceğini gösteriyor."
+      ]
+    }
+  ],
+  "highlights": [
+    "Turing 1950’de “makineler düşünebilir mi?” sorusunu taklit oyunuyla somutlaştırdı.",
+    "Testte sorgulayıcı yalnızca yazışarak insanı makineden ayırt etmeye çalışır.",
+    "Searle’ün Çince Odası, kural izlemenin anlamaya eşit olup olmadığını sorgular.",
+    "Dil modelleri testin önemini yeniden gündeme getirdi, ama tek bir test zekâyı tanımlamaya yetmez."
+  ],
+  "glossary": [
+    {
+      "term": "Taklit oyunu",
+      "definition": "Turing’in, makinenin yazışmada insandan ayırt edilip edilemeyeceğini sınayan önerisi."
+    },
+    {
+      "term": "Çince Odası",
+      "definition": "Kurallarla doğru yanıt üretmenin anlamak için yeterli olup olmadığını sorgulayan düşünce deneyi."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-turing-1950",
+      "supports": "Taklit oyunu ve itirazlara yanıtlar"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-how-ai-learns",
+    "a-transformer"
+  ],
+  "questions": [
+    {
+      "id": "turing-testi-q1",
+      "question": "Turing testinde sorgulayıcı taraflarla nasıl iletişim kurar?",
+      "options": [
+        "Yalnızca yazışarak.",
+        "Yüz yüze görüşerek.",
+        "Telefonla konuşarak.",
+        "Resim çizerek."
+      ],
+      "explanation": "Taraflar görünmez; iletişim yalnızca yazılı mesajlarla olur.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "turing-testi-q2",
+      "question": "Turing’in makalesi hangi yıl yayımlandı?",
+      "options": [
+        "1950",
+        "1936",
+        "1969",
+        "1997"
+      ],
+      "explanation": "“Computing Machinery and Intelligence” 1950’de Mind dergisinde yayımlandı.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "turing-testi-q3",
+      "question": "Çince Odası düşünce deneyi neyi sorgular?",
+      "options": [
+        "Kural izleyerek doğru yanıt üretmenin anlamak için yeterli olup olmadığını.",
+        "Çince öğrenmenin zorluğunu.",
+        "Bilgisayarların hızını.",
+        "İnternetin güvenliğini."
+      ],
+      "explanation": "Searle, sembolleri kurallarla işlemenin anlamaya eşit olmadığını savunur.",
+      "difficulty": "orta"
+    }
+  ]
+}

@@ -6,7 +6,7 @@ Başka bir geliştirme aracına (ör. Antigravity) geçildiğinde okuma sırası
 
 ## 1. Amaç
 
-Ufuk, "Öğren, keşfet, derinleş." sloganıyla kısa, kaynaklı okumalar ve hızlı testler sunan Türkçe bir öğrenme uygulamasıdır. Şu anki aşama: **Phase 01 — Premium Visual Foundation** (yalnızca ön yüz prototipi).
+Ufuk, "Öğren, keşfet, derinleş." sloganıyla kısa, kaynaklı okumalar ve hızlı testler sunan Türkçe bir öğrenme uygulamasıdır. Şu anki durum: **v1.0.0 yayınlandı** (Cloudflare Workers + GitHub); gerçek cihaz kabulü bekleniyor (`docs/DEVICE_CHECKLIST.md`). Arka uç yoktur; tüm kişisel veriler cihazda tutulur.
 
 ## 2. Referans kuralları
 

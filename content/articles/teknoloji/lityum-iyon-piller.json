@@ -1,0 +1,130 @@
+{
+  "id": "a-lityum-iyon-piller",
+  "slug": "lityum-iyon-piller",
+  "title": "Lityum İyon Piller Nasıl Çalışır?",
+  "subtitle": "Telefonundan elektrikli otomobile, şarj edilebilir dünyanın kalbi",
+  "summary": "Lityum iyon piller hafif, yeniden şarj edilebilir ve güçlü oldukları için taşınabilir dünyayı mümkün kıldı. Nasıl çalıştıklarını ve neden zamanla yıprandıklarını anlatıyoruz.",
+  "categoryId": "teknoloji",
+  "tags": [
+    "pil",
+    "lityum",
+    "enerji depolama",
+    "elektrikli araç"
+  ],
+  "difficulty": "orta",
+  "cover": "img-circuit",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Bir pil, kimyasal enerjiyi elektrik enerjisine dönüştüren bir düzenektir. Şarj edilebilir pillerde bu süreç tersine de işler: Prize taktığında elektrik enerjisi yeniden kimyasal enerji olarak depolanır. Lityum iyon piller, bu işi aynı ağırlıktaki pek çok eski teknolojiden daha fazla enerjiyle yapabildikleri için yaygınlaştı."
+      ]
+    },
+    {
+      "heading": "İyonların gidiş gelişi",
+      "paragraphs": [
+        "Bir lityum iyon hücresinde iki elektrot bulunur: genellikle grafitten yapılan bir anot ve lityum içeren bir metal oksitten yapılan bir katot. Aralarında iyonların geçebildiği bir elektrolit ve iki tarafı birbirine değmekten koruyan ince bir ayırıcı vardır.",
+        "Pil boşalırken lityum iyonları anottan katoda doğru elektrolit içinden geçer; elektronlar ise dış devreden, yani telefonunun içinden dolaşarak aynı yöne gider. Şarj sırasında dışarıdan verilen enerji bu hareketi tersine çevirir ve iyonları yeniden anoda taşır."
+      ]
+    },
+    {
+      "heading": "Nobel ödüllü bir geliştirme süreci",
+      "paragraphs": [
+        "2019 Nobel Kimya Ödülü, lityum iyon pillerin geliştirilmesindeki katkıları nedeniyle John B. Goodenough, M. Stanley Whittingham ve Akira Yoshino’ya verildi. Whittingham 1970’lerde ilk işlevsel lityum pil fikrini geliştirdi; Goodenough metal oksit katotla gerilimi önemli ölçüde artırdı; Yoshino ise saf lityum metal yerine karbon temelli bir anot kullanarak ilk ticari olarak uygulanabilir tasarımı 1985’te ortaya koydu."
+      ]
+    },
+    {
+      "heading": "Neden zamanla yıpranır?",
+      "paragraphs": [
+        "Her şarj ve deşarj döngüsünde elektrotlarda küçük kimyasal ve yapısal değişimler olur; bir kısım lityum artık hareket edemez hâle gelir. Bu yüzden pilin tutabildiği enerji yıllar içinde azalır. Yüksek sıcaklık ve pili sürekli tamamen dolu ya da tamamen boş tutmak bu yıpranmayı hızlandırabilir.",
+        "Lityum iyon piller hasar gördüğünde ya da aşırı ısındığında yangın riski taşıyabilir. Bu nedenle cihazlar, hücreleri izleyen ve güvenli sınırlar içinde tutan pil yönetim sistemleriyle donatılır. Araştırmacılar da daha güvenli katı elektrolitler ve daha az kritik hammadde kullanan kimyalar üzerinde çalışıyor."
+      ]
+    }
+  ],
+  "highlights": [
+    "Lityum iyon piller, iyonların iki elektrot arasında gidip gelmesiyle enerji depolar ve verir.",
+    "Boşalma sırasında iyonlar elektrolitten, elektronlar ise dış devreden geçer.",
+    "2019 Nobel Kimya Ödülü, lityum iyon pilin geliştirilmesindeki katkılar için Goodenough, Whittingham ve Yoshino’ya verildi.",
+    "Her şarj döngüsündeki küçük kimyasal değişimler, pilin kapasitesini zamanla azaltır."
+  ],
+  "glossary": [
+    {
+      "term": "Anot",
+      "definition": "Pil boşalırken elektronların dış devreye çıktığı elektrot."
+    },
+    {
+      "term": "Katot",
+      "definition": "Pil boşalırken elektronların dış devreden geri döndüğü elektrot."
+    },
+    {
+      "term": "Elektrolit",
+      "definition": "İyonların iki elektrot arasında hareket etmesini sağlayan ortam."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-nobel-chemistry-2019",
+      "supports": "2019 Nobel Kimya Ödülü"
+    },
+    {
+      "sourceId": "src-nobel-chemistry-2019-popular",
+      "supports": "Lityum iyon pilin çalışma ilkesi ve geliştirilme süreci"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-transistor"
+  ],
+  "questions": [
+    {
+      "id": "lityum-iyon-piller-q1",
+      "question": "Pil boşalırken lityum iyonları nereye hareket eder?",
+      "options": [
+        "Anottan katoda.",
+        "Katottan anoda.",
+        "Dış devreden prize.",
+        "Hiç hareket etmez."
+      ],
+      "explanation": "Boşalma sırasında iyonlar elektrolit içinden anottan katoda geçer; şarjda bu yön tersine döner.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "lityum-iyon-piller-q2",
+      "question": "2019 Nobel Kimya Ödülü hangi teknolojiyle ilgiliydi?",
+      "options": [
+        "Lityum iyon piller.",
+        "Güneş panelleri.",
+        "Transistörler.",
+        "Fiber optik kablolar."
+      ],
+      "explanation": "Ödül, lityum iyon pillerin geliştirilmesindeki katkılar için verildi.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "lityum-iyon-piller-q3",
+      "question": "Pil kapasitesinin zamanla azalmasının temel nedeni nedir?",
+      "options": [
+        "Her döngüde elektrotlarda biriken küçük kimyasal ve yapısal değişimler.",
+        "Pilin içindeki elektronların tükenmesi.",
+        "Ekran parlaklığının artması.",
+        "Pilin manyetik alanının zayıflaması."
+      ],
+      "explanation": "Döngüler boyunca bir kısım lityum hareket edemez hâle gelir ve elektrot yapısı bozulur; bu kapasiteyi azaltır.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "lityum-iyon-piller-q4",
+      "question": "Ayırıcının görevi nedir?",
+      "options": [
+        "Elektrotların birbirine değmesini engellemek.",
+        "Pili soğutmak.",
+        "Elektronları depolamak.",
+        "Şarj aletini tanımak."
+      ],
+      "explanation": "İnce ayırıcı, iyon geçişine izin verirken iki elektrotun doğrudan temasını ve kısa devreyi önler.",
+      "difficulty": "ileri"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "a-crispr",
+  "slug": "crispr-gen-duzenleme",
+  "title": "CRISPR: Genleri Düzenleyen Moleküler Makas",
+  "subtitle": "Bakterilerin bağışıklık sisteminden laboratuvarın en güçlü aracına",
+  "summary": "CRISPR-Cas9, DNA’yı belirli bir noktadan kesmeyi mümkün kılan bir yöntem. Nasıl keşfedildiğini, ne işe yaradığını ve hangi soruları beraberinde getirdiğini anlatıyoruz.",
+  "categoryId": "biyoloji",
+  "tags": [
+    "crispr",
+    "gen düzenleme",
+    "biyoteknoloji",
+    "etik"
+  ],
+  "difficulty": "orta",
+  "cover": "img-dna",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Bakteriler de virüslere karşı savaşır. Bazı bakteriler, kendilerine saldıran virüslerin DNA’sından küçük parçaları kendi genomlarında saklar. Aynı virüs yeniden geldiğinde bu “hafıza” sayesinde onu tanır ve Cas adlı proteinlerle virüsün DNA’sını keser. Bu savunma sisteminin adı CRISPR’dır."
+      ]
+    },
+    {
+      "heading": "Doğadan laboratuvara",
+      "paragraphs": [
+        "2012’de Jennifer Doudna ve Emmanuelle Charpentier’in de aralarında bulunduğu ekip, Cas9 proteininin bir rehber RNA ile yönlendirilerek DNA’yı istenen noktadan kesebileceğini gösterdi. Rehber RNA’nın dizisini değiştirmek, makasın hedefini değiştirmek için yeterliydi.",
+        "Bu buluş, gen düzenlemeyi eski yöntemlere göre çok daha hızlı, ucuz ve kolay hâle getirdi. Doudna ve Charpentier 2020 Nobel Kimya Ödülü’ne layık görüldü."
+      ]
+    },
+    {
+      "heading": "Kesildikten sonra ne olur?",
+      "paragraphs": [
+        "Cas9 DNA’yı kestikten sonra hücre bu kırığı onarmaya çalışır. Onarım sırasında oluşan küçük hatalar genellikle o geni işlevsiz bırakır; araştırmacılar bir genin ne işe yaradığını anlamak için bunu kullanır. Hücreye bir onarım kalıbı da verilirse, istenen yeni bir dizi kesilen yere yerleştirilebilir.",
+        "Yöntem tarımda, temel biyoloji araştırmalarında ve bazı kalıtsal hastalıkların tedavisinde kullanılıyor. Örneğin orak hücreli anemi gibi kan hastalıkları için CRISPR temelli bir tedavi, 2023’te bazı ülkelerde onay aldı."
+      ]
+    },
+    {
+      "heading": "Sınırlar ve etik",
+      "paragraphs": [
+        "CRISPR kusursuz değildir; bazen hedef dışı bölgeleri de kesebilir. Araştırmacılar bu hataları azaltan daha hassas sürümler geliştiriyor.",
+        "En büyük tartışma, kalıtsal değişikliklerle ilgili. Embriyolarda yapılan düzenlemeler sonraki kuşaklara aktarılabilir. Bilim toplulukları bu tür uygulamaların güvenlik ve etik açılardan henüz kabul edilebilir olmadığını vurguluyor."
+      ]
+    }
+  ],
+  "highlights": [
+    "CRISPR, bakterilerde virüslere karşı gelişmiş bir bağışıklık sisteminden uyarlandı.",
+    "Cas9, rehber RNA ile yönlendirilerek DNA’yı belirli bir noktadan kesebilir.",
+    "Doudna ve Charpentier, bu yöntemin geliştirilmesindeki katkıları için 2020 Nobel Kimya Ödülü’nü aldı.",
+    "Kalıtsal, yani sonraki kuşaklara geçebilecek düzenlemeler ciddi etik tartışmalara konu oluyor."
+  ],
+  "glossary": [
+    {
+      "term": "Rehber RNA",
+      "definition": "Cas9’u DNA’daki hedef diziye yönlendiren kısa RNA molekülü."
+    },
+    {
+      "term": "Cas9",
+      "definition": "DNA’yı belirli bir noktadan kesen bakteriyel protein."
+    },
+    {
+      "term": "Hedef dışı etki",
+      "definition": "Düzenleme aracının amaçlanmayan bir DNA bölgesini değiştirmesi."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-jinek-2012",
+      "supports": "Cas9’un rehber RNA ile programlanabilir DNA kesimi"
+    },
+    {
+      "sourceId": "src-nobel-chemistry-2020",
+      "supports": "2020 Nobel Kimya Ödülü"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-dna"
+  ],
+  "questions": [
+    {
+      "id": "crispr-q1",
+      "question": "CRISPR doğada ilk olarak hangi işlevle ortaya çıktı?",
+      "options": [
+        "Bakterilerin virüslere karşı savunması.",
+        "Bitkilerde fotosentez.",
+        "İnsanlarda hafıza oluşumu.",
+        "Mantarlarda üreme."
+      ],
+      "explanation": "CRISPR, bakterilerin virüs DNA’sını tanıyıp kesmesini sağlayan bir bağışıklık sistemidir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "crispr-q2",
+      "question": "Cas9’un hangi noktayı keseceğini ne belirler?",
+      "options": [
+        "Rehber RNA’nın dizisi.",
+        "Hücrenin sıcaklığı.",
+        "Proteinin rengi.",
+        "DNA’nın uzunluğu."
+      ],
+      "explanation": "Rehber RNA hedef diziyle eşleşir ve Cas9’u o noktaya götürür.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "crispr-q3",
+      "question": "2020 Nobel Kimya Ödülü kimlere verildi?",
+      "options": [
+        "Jennifer Doudna ve Emmanuelle Charpentier.",
+        "Watson ve Crick.",
+        "Marie Curie ve Pierre Curie.",
+        "Goodenough ve Yoshino."
+      ],
+      "explanation": "Ödül, CRISPR-Cas9 gen düzenleme yönteminin geliştirilmesi için verildi.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "crispr-q4",
+      "question": "Embriyolarda yapılan gen düzenlemeleri neden özellikle tartışmalıdır?",
+      "options": [
+        "Değişiklikler sonraki kuşaklara aktarılabilir.",
+        "Embriyolar DNA taşımaz.",
+        "Yöntem yalnızca bitkilerde çalışır.",
+        "Hiç hedef dışı etki görülmez."
+      ],
+      "explanation": "Kalıtsal düzenlemeler gelecek kuşakları da etkileyeceği için güvenlik ve etik soruları büyüktür.",
+      "difficulty": "orta"
+    }
+  ]
+}

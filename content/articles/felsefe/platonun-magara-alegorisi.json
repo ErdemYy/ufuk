@@ -1,0 +1,126 @@
+{
+  "id": "a-platon-magara",
+  "slug": "platonun-magara-alegorisi",
+  "title": "Platon’un Mağara Alegorisi",
+  "subtitle": "Gördüğümüz şeyler gerçeğin yalnızca gölgeleri olabilir mi?",
+  "summary": "Duvara yansıyan gölgeleri gerçek sanan mahkûmların hikâyesi, bilgi ve eğitim üzerine yazılmış en etkili metinlerden biri. Alegoriyi adım adım çözümlüyoruz.",
+  "categoryId": "felsefe",
+  "tags": [
+    "platon",
+    "alegori",
+    "bilgi",
+    "eğitim"
+  ],
+  "difficulty": "orta",
+  "cover": "img-athens-school",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Platon’un Devlet adlı eserinin yedinci kitabında Sokrates bir sahne betimler: Doğduklarından beri bir mağarada zincirli yaşayan insanlar yalnızca karşılarındaki duvarı görebilir. Arkalarında yanan bir ateşin önünden geçirilen nesnelerin gölgeleri duvara düşer. Mahkûmlar bu gölgeleri tek gerçeklik sanır."
+      ]
+    },
+    {
+      "heading": "Mağaradan çıkış",
+      "paragraphs": [
+        "Mahkûmlardan biri serbest bırakılıp ateşe doğru çevrildiğinde gözleri kamaşır; gölgelerin aslında nesnelerin yansıması olduğunu anlamakta zorlanır. Mağaranın dışına çıkarıldığında önce yalnızca yansımaları, sonra nesnelerin kendisini ve en sonunda Güneş’i görebilir.",
+        "Bu yolculuk acı verici ve yavaştır. Platon, gerçeğe ulaşmanın bir anda değil, alışma ve emek isteyen aşamalarla gerçekleştiğini vurgular."
+      ]
+    },
+    {
+      "heading": "Geri dönmek",
+      "paragraphs": [
+        "Dışarıyı gören kişi mağaraya dönüp diğerlerine anlatmak istediğinde karanlıkta yeniden gözleri görmez olur ve gülünç duruma düşer. Diğerleri dışarı çıkmanın gözlere zarar verdiğine karar verip onu dinlemeyebilir. Pek çok yorumcu bu bölümde Sokrates’in yargılanmasına bir gönderme görür."
+      ]
+    },
+    {
+      "heading": "Ne anlatıyor?",
+      "paragraphs": [
+        "Platon’a göre duyularla algıladığımız değişken dünya, değişmeyen “idelerin” yalnızca gölgesidir; Güneş ise iyi idesini simgeler. Ancak alegori, Platon’un metafiziğini kabul etmeyenler için de anlamlıdır: Alışkanlıklarımızın ve bize gösterilenin ötesine bakmanın zorluğunu anlatır.",
+        "Platon’a göre eğitim, boş bir kaba bilgi doldurmak değil, ruhu doğru yöne çevirmektir. Bu fikir, bugün öğrenmenin bir dönüşüm süreci olduğu yönündeki tartışmalarda hâlâ karşımıza çıkar."
+      ]
+    }
+  ],
+  "highlights": [
+    "Mağara alegorisi Platon’un Devlet eserinin yedinci kitabında yer alır.",
+    "Mahkûmlar duvardaki gölgeleri tek gerçeklik sanır.",
+    "Gerçeğe ulaşmak, gözlerin ışığa yavaş yavaş alışması gibi aşamalı bir süreçtir.",
+    "Platon’a göre eğitim, bilgi doldurmak değil ruhu doğru yöne çevirmektir."
+  ],
+  "glossary": [
+    {
+      "term": "Alegori",
+      "definition": "Soyut bir düşünceyi somut bir hikâye aracılığıyla anlatma yolu."
+    },
+    {
+      "term": "İdeler",
+      "definition": "Platon’a göre duyularla değil akılla kavranan, değişmeyen gerçek varlıklar."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-plato-republic",
+      "supports": "Mağara alegorisinin metni"
+    },
+    {
+      "sourceId": "src-sep-plato",
+      "supports": "Platon’un idealar kuramı ve eğitim anlayışı"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-sokrates"
+  ],
+  "questions": [
+    {
+      "id": "platon-magara-q1",
+      "question": "Mağaradaki mahkûmlar neyi gerçek sanır?",
+      "options": [
+        "Duvardaki gölgeleri.",
+        "Ateşi.",
+        "Güneş’i.",
+        "Birbirlerinin seslerini."
+      ],
+      "explanation": "Mahkûmlar yalnızca duvara düşen gölgeleri gördükleri için onları gerçeklik sanır.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "platon-magara-q2",
+      "question": "Alegori Platon’un hangi eserinde yer alır?",
+      "options": [
+        "Devlet",
+        "Şölen",
+        "Savunma",
+        "Yasalar"
+      ],
+      "explanation": "Mağara alegorisi Devlet’in yedinci kitabındadır.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "platon-magara-q3",
+      "question": "Alegoride Güneş neyi simgeler?",
+      "options": [
+        "İyi idesini.",
+        "Atina’nın yöneticisini.",
+        "Ateşin gölgesini.",
+        "Mahkûmların korkusunu."
+      ],
+      "explanation": "Platon’un yorumunda Güneş, bilinebilir her şeyin kaynağı olan iyi idesini temsil eder.",
+      "difficulty": "ileri"
+    },
+    {
+      "id": "platon-magara-q4",
+      "question": "Platon’a göre eğitim nedir?",
+      "options": [
+        "Ruhu doğru yöne çevirmek.",
+        "Ezber bilgiyi artırmak.",
+        "Yalnızca meslek öğretmek.",
+        "Gölgeleri daha iyi tanımak."
+      ],
+      "explanation": "Platon eğitimi, bakışı gölgelerden gerçeğe çeviren bir dönüşüm olarak görür.",
+      "difficulty": "orta"
+    }
+  ]
+}

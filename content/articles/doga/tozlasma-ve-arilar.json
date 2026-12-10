@@ -1,0 +1,108 @@
+{
+  "id": "a-tozlasma",
+  "slug": "tozlasma-ve-arilar",
+  "title": "Tozlaşma: Arıların ve Daha Fazlasının Görünmez Emeği",
+  "subtitle": "Sofralarımızdaki pek çok ürün küçük ziyaretçilere bağlı",
+  "summary": "Çiçekten çiçeğe uçan arılar yalnızca bal yapmaz; pek çok bitkinin üremesini sağlar. Tozlaşmanın nasıl işlediğini ve tozlayıcıların neden önemli olduğunu anlatıyoruz.",
+  "categoryId": "doga",
+  "tags": [
+    "tozlaşma",
+    "arı",
+    "biyoçeşitlilik",
+    "tarım"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-beech-forest",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Çiçekli bitkilerin tohum ve meyve üretebilmesi için polenin, yani çiçek tozunun, çiçeğin erkek organından dişi organına taşınması gerekir. Buna tozlaşma denir. Bazı bitkiler rüzgârla tozlaşır; çok sayıda bitki ise polen taşıyan hayvanlara, yani tozlayıcılara ihtiyaç duyar."
+      ]
+    },
+    {
+      "heading": "Yalnızca bal arısı değil",
+      "paragraphs": [
+        "Tozlayıcılar arasında bal arıları en tanınmış olanlardır, ama tek değildir. Binlerce yaban arısı türü, bombus arıları, kelebekler, güveler, sinekler, böcekler, bazı kuşlar ve yarasalar da tozlaşmaya katkıda bulunur. Bazı bitkiler yalnızca belirli tozlayıcılarla tozlaşabilir.",
+        "2007’de yayımlanan kapsamlı bir çalışma, dünyada önemli gıda bitkilerinin büyük bir kısmının verim için hayvan tozlaşmasından en azından kısmen yararlandığını gösterdi. Buğday ve pirinç gibi temel tahıllar ise büyük ölçüde rüzgârla ya da kendi kendine tozlaşır."
+      ]
+    },
+    {
+      "heading": "Tehditler",
+      "paragraphs": [
+        "2016’da yayımlanan uluslararası IPBES değerlendirmesi, yaşam alanı kaybını, yoğun tarım uygulamalarını, bazı tarım ilaçlarını, hastalıkları, istilacı türleri ve iklim değişikliğini tozlayıcılar için başlıca tehditler arasında saydı. Bazı bölgelerde yabani tozlayıcı türlerinin sayısında ve çeşitliliğinde azalma gözleniyor.",
+        "Çiçekli şeritler bırakmak, yaban arıları için yuva alanlarını korumak ve ilaç kullanımını azaltmak, tozlayıcıları desteklemenin yolları arasında gösteriliyor."
+      ]
+    }
+  ],
+  "highlights": [
+    "Tozlaşma, polenin çiçeğin erkek organından dişi organına taşınmasıdır.",
+    "Tozlayıcılar arasında yaban arıları, kelebekler, sinekler, kuşlar ve yarasalar da vardır.",
+    "Önemli gıda bitkilerinin büyük bir kısmı verim için hayvan tozlaşmasından yararlanır.",
+    "Yaşam alanı kaybı, tarım ilaçları ve iklim değişikliği tozlayıcıları tehdit eden etkenler arasındadır."
+  ],
+  "glossary": [
+    {
+      "term": "Polen",
+      "definition": "Çiçekli bitkilerin erkek üreme hücrelerini taşıyan toz."
+    },
+    {
+      "term": "Tozlayıcı",
+      "definition": "Polenin bir çiçekten diğerine taşınmasını sağlayan hayvan."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-klein-2007",
+      "supports": "Gıda bitkilerinin hayvan tozlaşmasına bağımlılığı"
+    },
+    {
+      "sourceId": "src-ipbes-pollinators-2016",
+      "supports": "Tozlayıcılar üzerindeki tehditler"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-mikoriza"
+  ],
+  "questions": [
+    {
+      "id": "tozlasma-q1",
+      "question": "Tozlaşma nedir?",
+      "options": [
+        "Polenin çiçeğin erkek organından dişi organına taşınması.",
+        "Bitkinin yapraklarını dökmesi.",
+        "Kökün su emmesi.",
+        "Tohumun toprağa gömülmesi."
+      ],
+      "explanation": "Tozlaşma, tohum ve meyve oluşumunun ön koşuludur.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "tozlasma-q2",
+      "question": "Aşağıdakilerden hangisi büyük ölçüde rüzgârla tozlaşır?",
+      "options": [
+        "Buğday.",
+        "Elma.",
+        "Kiraz.",
+        "Kabak."
+      ],
+      "explanation": "Buğday ve pirinç gibi temel tahıllar büyük ölçüde rüzgârla ya da kendi kendine tozlaşır.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "tozlasma-q3",
+      "question": "Hangisi tozlayıcılar için bir tehdit olarak sayılır?",
+      "options": [
+        "Yaşam alanı kaybı.",
+        "Çiçekli şeritler.",
+        "Yuva alanlarının korunması.",
+        "Biyoçeşitlilik."
+      ],
+      "explanation": "IPBES değerlendirmesi yaşam alanı kaybını başlıca tehditlerden biri olarak gösterir.",
+      "difficulty": "baslangic"
+    }
+  ]
+}

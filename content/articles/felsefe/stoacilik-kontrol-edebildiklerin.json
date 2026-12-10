@@ -1,0 +1,126 @@
+{
+  "id": "a-stoacilik",
+  "slug": "stoacilik-kontrol-edebildiklerin",
+  "title": "Stoacılık: Kontrol Edebildiklerin ve Edemediklerin",
+  "subtitle": "Antik bir felsefe neden bugün yeniden popüler?",
+  "summary": "Stoacılar, mutluluğun dış koşullardan değil, onlara nasıl yaklaştığımızdan kaynaklandığını savundu. Bu düşüncenin özünü ve yaygın yanlış anlamaları ele alıyoruz.",
+  "categoryId": "felsefe",
+  "tags": [
+    "stoacılık",
+    "epiktetos",
+    "marcus aurelius",
+    "erdem"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-thinker",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Stoacılık, MÖ 300 dolaylarında Atina’da Kıbrıslı Zenon tarafından kuruldu. Adını, Zenon’un ders verdiği boyalı sütunlu revaktan, yani “Stoa Poikile”den alır. Okul yüzyıllar boyunca Yunan ve Roma dünyasında etkili oldu; köle olarak doğmuş Epiktetos da Roma imparatoru Marcus Aurelius da onun izleyicileri arasındaydı."
+      ]
+    },
+    {
+      "heading": "Kontrolün ikiliği",
+      "paragraphs": [
+        "Epiktetos’un öğrencisi Arrianos tarafından derlenen El Kitabı, şu ayrımla açılır: Bazı şeyler bizim elimizdedir, bazıları değildir. Yargılarımız, isteklerimiz ve eylemlerimiz bize bağlıdır; bedenimiz, malımız, ünümüz ve başkalarının davranışları ise tam olarak bize bağlı değildir.",
+        "Stoacılara göre huzursuzluğun büyük kısmı, elimizde olmayan şeyleri denetlemeye çalışmaktan doğar. Dikkati kendi yargılarımıza ve eylemlerimize yöneltmek, daha sakin ve özgür bir yaşamın anahtarıdır."
+      ]
+    },
+    {
+      "heading": "Erdem tek iyidir",
+      "paragraphs": [
+        "Stoacılar için gerçek anlamda iyi olan tek şey erdemdir: bilgelik, adalet, cesaret ve ölçülülük. Sağlık ya da zenginlik tercih edilebilir şeylerdir, ama kişiyi iyi ya da kötü yapmazlar. Önemli olan, sahip olduklarımızı nasıl kullandığımızdır."
+      ]
+    },
+    {
+      "heading": "Duygusuzluk değil",
+      "paragraphs": [
+        "Bugün “stoacı” kelimesi bazen duygularını hiç göstermeyen insanları tanımlamak için kullanılır. Oysa Stoacılar duyguları yok saymayı değil, yanlış yargılardan doğan aşırı tutkulardan arınmayı amaçlıyordu. Topluma karşı görev ve tüm insanları kapsayan bir dünya yurttaşlığı fikri de öğretinin önemli parçalarıydı.",
+        "Bilişsel davranışçı terapinin öncülerinden bazıları, olayların değil olaylar hakkındaki yargılarımızın bizi rahatsız ettiği düşüncesinde Epiktetos’tan ilham aldıklarını belirtmiştir."
+      ]
+    }
+  ],
+  "highlights": [
+    "Stoacılık MÖ 300 dolaylarında Atina’da Kıbrıslı Zenon tarafından kuruldu.",
+    "Epiktetos’a göre yargılarımız ve eylemlerimiz bizim elimizdedir; dış koşullar ise tam olarak değildir.",
+    "Stoacılar için gerçek anlamda iyi olan tek şey erdemdir.",
+    "Stoacılık duygusuzluk değil, yanlış yargılardan doğan aşırı tutkulardan arınma hedefidir."
+  ],
+  "glossary": [
+    {
+      "term": "Erdem",
+      "definition": "Stoacılıkta bilgelik, adalet, cesaret ve ölçülülükten oluşan karakter mükemmelliği."
+    },
+    {
+      "term": "Dünya yurttaşlığı",
+      "definition": "Tüm insanların ortak bir akıl topluluğunun üyesi olduğu düşüncesi."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-sep-stoicism",
+      "supports": "Stoacılığın tarihi ve temel kavramları"
+    },
+    {
+      "sourceId": "src-epictetus-enchiridion",
+      "supports": "Kontrolün ikiliği ayrımı"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-sokrates"
+  ],
+  "questions": [
+    {
+      "id": "stoacilik-q1",
+      "question": "Stoacılığın kurucusu kimdir?",
+      "options": [
+        "Kıbrıslı Zenon",
+        "Epiktetos",
+        "Platon",
+        "Epikuros"
+      ],
+      "explanation": "Okul MÖ 300 dolaylarında Atina’da Kıbrıslı Zenon tarafından kuruldu.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "stoacilik-q2",
+      "question": "Epiktetos’a göre hangisi “bizim elimizdedir”?",
+      "options": [
+        "Yargılarımız.",
+        "Ünümüz.",
+        "Başkalarının davranışları.",
+        "Havanın durumu."
+      ],
+      "explanation": "El Kitabı’na göre yargılarımız, isteklerimiz ve eylemlerimiz bize bağlıdır.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "stoacilik-q3",
+      "question": "Stoacılara göre gerçek anlamda iyi olan tek şey nedir?",
+      "options": [
+        "Erdem.",
+        "Zenginlik.",
+        "Şöhret.",
+        "Sağlık."
+      ],
+      "explanation": "Sağlık ve zenginlik tercih edilebilir, ama tek gerçek iyi erdemdir.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "stoacilik-q4",
+      "question": "“Stoacı” kelimesinin gündelik kullanımıyla ilgili hangisi doğrudur?",
+      "options": [
+        "Felsefi Stoacılık duygusuzluğu değil, aşırı tutkulardan arınmayı amaçlar.",
+        "Stoacılar her duyguyu bastırmayı öğütlerdi.",
+        "Stoacılık yalnızca askerlere özgüydü.",
+        "Stoacılar topluma karşı görev fikrini reddetti."
+      ],
+      "explanation": "Gündelik kullanım yanıltıcıdır; Stoacılar yanlış yargılardan doğan tutkulara karşıydı.",
+      "difficulty": "ileri"
+    }
+  ]
+}

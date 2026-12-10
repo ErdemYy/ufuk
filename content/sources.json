@@ -1,0 +1,973 @@
+[
+ {
+  "id": "src-riess-1998",
+  "title": "Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant",
+  "publisher": "The Astronomical Journal, 116, 1009",
+  "url": "https://doi.org/10.1086/300499",
+  "author": "Riess, A. G. ve diğerleri",
+  "publishedAt": "1998",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Accelerating Universe"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-perlmutter-1999",
+  "title": "Measurements of Ω and Λ from 42 High-Redshift Supernovae",
+  "publisher": "The Astrophysical Journal, 517, 565",
+  "url": "https://doi.org/10.1086/307221",
+  "author": "Perlmutter, S. ve diğerleri",
+  "publishedAt": "1999",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "High-Redshift Supernovae"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-planck-2018-vi",
+  "title": "Planck 2018 results. VI. Cosmological parameters",
+  "publisher": "Astronomy & Astrophysics, 641, A6",
+  "url": "https://doi.org/10.1051/0004-6361/201833910",
+  "author": "Planck Collaboration",
+  "publishedAt": "2020",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "2018 results"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-nobel-physics-2011",
+  "title": "The Nobel Prize in Physics 2011",
+  "publisher": "NobelPrize.org",
+  "url": "https://www.nobelprize.org/prizes/physics/2011/summary/",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "2011",
+   "Perlmutter"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-eht-2019-i",
+  "title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole",
+  "publisher": "The Astrophysical Journal Letters, 875, L1",
+  "url": "https://doi.org/10.3847/2041-8213/ab0ec7",
+  "author": "The Event Horizon Telescope Collaboration",
+  "publishedAt": "2019",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "M87",
+   "Shadow"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-ligo-2016",
+  "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+  "publisher": "Physical Review Letters, 116, 061102",
+  "url": "https://doi.org/10.1103/PhysRevLett.116.061102",
+  "author": "Abbott, B. P. ve diğerleri (LIGO Scientific Collaboration ve Virgo Collaboration)",
+  "publishedAt": "2016",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Gravitational Waves"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-nobel-physics-2020",
+  "title": "The Nobel Prize in Physics 2020",
+  "publisher": "NobelPrize.org",
+  "url": "https://www.nobelprize.org/prizes/physics/2020/summary/",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "2020",
+   "black hole"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-kasting-1993",
+  "title": "Habitable Zones around Main Sequence Stars",
+  "publisher": "Icarus, 101(1), 108–128",
+  "url": "https://doi.org/10.1006/icar.1993.1010",
+  "author": "Kasting, J. F., Whitmire, D. P. ve Reynolds, R. T.",
+  "publishedAt": "1993",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Habitable Zones"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-laskar-1993",
+  "title": "Stabilization of the Earth’s obliquity by the Moon",
+  "publisher": "Nature, 361, 615–617",
+  "url": "https://doi.org/10.1038/361615a0",
+  "author": "Laskar, J., Joutel, F. ve Robutel, P.",
+  "publishedAt": "1993",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "obliquity"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-nasa-earth",
+  "title": "Earth — NASA Science",
+  "publisher": "NASA",
+  "url": "https://science.nasa.gov/earth/",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Earth"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-brickman-1978",
+  "title": "Lottery winners and accident victims: Is happiness relative?",
+  "publisher": "Journal of Personality and Social Psychology, 36(8), 917–927",
+  "url": "https://doi.org/10.1037/0022-3514.36.8.917",
+  "author": "Brickman, P., Coates, D. ve Janoff-Bulman, R.",
+  "publishedAt": "1978",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Lottery winners"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-emmons-2003",
+  "title": "Counting blessings versus burdens: An experimental investigation of gratitude and subjective well-being in daily life",
+  "publisher": "Journal of Personality and Social Psychology, 84(2), 377–389",
+  "url": "https://doi.org/10.1037/0022-3514.84.2.377",
+  "author": "Emmons, R. A. ve McCullough, M. E.",
+  "publishedAt": "2003",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Counting blessings"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-killingsworth-2023",
+  "title": "Income and emotional well-being: A conflict resolved",
+  "publisher": "Proceedings of the National Academy of Sciences, 120(10)",
+  "url": "https://doi.org/10.1073/pnas.2208661120",
+  "author": "Killingsworth, M. A., Kahneman, D. ve Mellers, B.",
+  "publishedAt": "2023",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Income and emotional well-being"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-waldinger-2023",
+  "title": "The Good Life: Lessons from the World’s Longest Scientific Study of Happiness",
+  "publisher": "Simon & Schuster",
+  "author": "Waldinger, R. ve Schulz, M.",
+  "publishedAt": "2023",
+  "accessedAt": "2026-12-10",
+  "kind": "book"
+ },
+ {
+  "id": "src-rumelhart-1986",
+  "title": "Learning representations by back-propagating errors",
+  "publisher": "Nature, 323, 533–536",
+  "url": "https://doi.org/10.1038/323533a0",
+  "author": "Rumelhart, D. E., Hinton, G. E. ve Williams, R. J.",
+  "publishedAt": "1986",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "back-propagating"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-vaswani-2017",
+  "title": "Attention Is All You Need",
+  "publisher": "arXiv:1706.03762 (NeurIPS 2017)",
+  "url": "https://arxiv.org/abs/1706.03762",
+  "author": "Vaswani, A. ve diğerleri",
+  "publishedAt": "2017",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Attention Is All You Need"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-goodfellow-2016",
+  "title": "Deep Learning",
+  "publisher": "MIT Press",
+  "url": "https://www.deeplearningbook.org/",
+  "author": "Goodfellow, I., Bengio, Y. ve Courville, A.",
+  "publishedAt": "2016",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Deep Learning"
+  ],
+  "kind": "book"
+ },
+ {
+  "id": "src-ouyang-2022",
+  "title": "Training language models to follow instructions with human feedback",
+  "publisher": "arXiv:2203.02155 (NeurIPS 2022)",
+  "url": "https://arxiv.org/abs/2203.02155",
+  "author": "Ouyang, L. ve diğerleri",
+  "publishedAt": "2022",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "human feedback"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-herodotus-histories",
+  "title": "Tarih (Historiai)",
+  "publisher": "Antik metin",
+  "author": "Herodotos",
+  "accessedAt": "2026-12-10",
+  "kind": "primary-text"
+ },
+ {
+  "id": "src-thucydides",
+  "title": "Peloponnesos Savaşı’nın Tarihi",
+  "publisher": "Antik metin",
+  "author": "Thukydides",
+  "accessedAt": "2026-12-10",
+  "kind": "primary-text"
+ },
+ {
+  "id": "src-aristotle-athpol",
+  "title": "Atinalıların Devleti (Athenaion Politeia)",
+  "publisher": "Antik metin",
+  "author": "Aristoteles (geleneksel atıf)",
+  "accessedAt": "2026-12-10",
+  "kind": "primary-text"
+ },
+ {
+  "id": "src-unesco-acropolis",
+  "title": "Acropolis, Athens",
+  "publisher": "UNESCO World Heritage Centre",
+  "url": "https://whc.unesco.org/en/list/404",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Acropolis"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-bardeen-brattain-1948",
+  "title": "The Transistor, A Semi-Conductor Triode",
+  "publisher": "Physical Review, 74(2), 230–231",
+  "url": "https://doi.org/10.1103/PhysRev.74.230",
+  "author": "Bardeen, J. ve Brattain, W. H.",
+  "publishedAt": "1948",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Transistor"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-nobel-physics-1956",
+  "title": "The Nobel Prize in Physics 1956",
+  "publisher": "NobelPrize.org",
+  "url": "https://www.nobelprize.org/prizes/physics/1956/summary/",
+  "publishedAt": "1956",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "1956"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-moore-1965",
+  "title": "Cramming more components onto integrated circuits",
+  "publisher": "Electronics, 38(8)",
+  "author": "Moore, G. E.",
+  "publishedAt": "1965",
+  "accessedAt": "2026-12-10",
+  "kind": "paper"
+ },
+ {
+  "id": "src-cerf-kahn-1974",
+  "title": "A Protocol for Packet Network Intercommunication",
+  "publisher": "IEEE Transactions on Communications, 22(5), 637–648",
+  "url": "https://doi.org/10.1109/TCOM.1974.1092259",
+  "author": "Cerf, V. G. ve Kahn, R. E.",
+  "publishedAt": "1974",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Packet Network"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-cern-web",
+  "title": "Information Management: A Proposal",
+  "publisher": "CERN (W3C arşivi)",
+  "url": "https://www.w3.org/History/1989/proposal.html",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Berners-Lee"
+  ],
+  "kind": "primary-text",
+  "author": "Berners-Lee, T.",
+  "publishedAt": "1989"
+ },
+ {
+  "id": "src-diffie-hellman-1976",
+  "title": "New Directions in Cryptography",
+  "publisher": "IEEE Transactions on Information Theory, 22(6), 644–654",
+  "url": "https://doi.org/10.1109/TIT.1976.1055638",
+  "author": "Diffie, W. ve Hellman, M. E.",
+  "publishedAt": "1976",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Cryptography"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-rsa-1978",
+  "title": "A method for obtaining digital signatures and public-key cryptosystems",
+  "publisher": "Communications of the ACM, 21(2), 120–126",
+  "url": "https://doi.org/10.1145/359340.359342",
+  "author": "Rivest, R. L., Shamir, A. ve Adleman, L.",
+  "publishedAt": "1978",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "digital signatures"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-nobel-chemistry-2019",
+  "title": "The Nobel Prize in Chemistry 2019",
+  "publisher": "NobelPrize.org",
+  "url": "https://www.nobelprize.org/prizes/chemistry/2019/summary/",
+  "publishedAt": "2019",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "2019"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-nobel-chemistry-2019-popular",
+  "title": "Popular information: They developed the world’s most powerful battery",
+  "publisher": "NobelPrize.org",
+  "url": "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/",
+  "publishedAt": "2019",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "battery"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-watson-crick-1953",
+  "title": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+  "publisher": "Nature, 171, 737–738",
+  "url": "https://doi.org/10.1038/171737a0",
+  "author": "Watson, J. D. ve Crick, F. H. C.",
+  "publishedAt": "1953",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Nucleic Acid"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-nurk-2022",
+  "title": "The complete sequence of a human genome",
+  "publisher": "Science, 376(6588), 44–53",
+  "url": "https://doi.org/10.1126/science.abj6987",
+  "author": "Nurk, S. ve diğerleri",
+  "publishedAt": "2022",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "human genome"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-jinek-2012",
+  "title": "A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity",
+  "publisher": "Science, 337(6096), 816–821",
+  "url": "https://doi.org/10.1126/science.1225829",
+  "author": "Jinek, M. ve diğerleri",
+  "publishedAt": "2012",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Endonuclease"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-nobel-chemistry-2020",
+  "title": "The Nobel Prize in Chemistry 2020",
+  "publisher": "NobelPrize.org",
+  "url": "https://www.nobelprize.org/prizes/chemistry/2020/summary/",
+  "publishedAt": "2020",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "2020"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-sender-2016",
+  "title": "Revised Estimates for the Number of Human and Bacteria Cells in the Body",
+  "publisher": "PLOS Biology, 14(8), e1002533",
+  "url": "https://doi.org/10.1371/journal.pbio.1002533",
+  "author": "Sender, R., Fuchs, S. ve Milo, R.",
+  "publishedAt": "2016",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Bacteria Cells"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-margulis-1967",
+  "title": "On the origin of mitosing cells",
+  "publisher": "Journal of Theoretical Biology, 14(3), 225–274",
+  "url": "https://doi.org/10.1016/0022-5193(67)90079-3",
+  "author": "Sagan (Margulis), L.",
+  "publishedAt": "1967",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "mitosing cells"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-sep-socrates",
+  "title": "Socrates",
+  "publisher": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/socrates/",
+  "author": "Nails, D.",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Socrates"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-plato-apology",
+  "title": "Sokrates’in Savunması (Apologia)",
+  "publisher": "Antik metin",
+  "author": "Platon",
+  "accessedAt": "2026-12-10",
+  "kind": "primary-text"
+ },
+ {
+  "id": "src-sep-plato",
+  "title": "Plato",
+  "publisher": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/plato/",
+  "author": "Kraut, R.",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Plato"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-plato-republic",
+  "title": "Devlet (Politeia), VII. kitap",
+  "publisher": "Antik metin",
+  "author": "Platon",
+  "accessedAt": "2026-12-10",
+  "kind": "primary-text"
+ },
+ {
+  "id": "src-sep-stoicism",
+  "title": "Stoicism",
+  "publisher": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/stoicism/",
+  "author": "Baltzly, D.",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Stoic"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-epictetus-enchiridion",
+  "title": "Enkheiridion (El Kitabı)",
+  "publisher": "Antik metin",
+  "author": "Epiktetos (Arrianos’un derlemesi)",
+  "accessedAt": "2026-12-10",
+  "kind": "primary-text"
+ },
+ {
+  "id": "src-sep-identity-time",
+  "title": "Identity Over Time",
+  "publisher": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/identity-time/",
+  "author": "Gallois, A.",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "identity"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-plutarch-theseus",
+  "title": "Theseus’un Hayatı (Paralel Hayatlar)",
+  "publisher": "Antik metin",
+  "author": "Plutarkhos",
+  "accessedAt": "2026-12-10",
+  "kind": "primary-text"
+ },
+ {
+  "id": "src-unesco-goreme",
+  "title": "Göreme National Park and the Rock Sites of Cappadocia",
+  "publisher": "UNESCO World Heritage Centre",
+  "url": "https://whc.unesco.org/en/list/357",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Cappadocia"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-usgs-dynamic-earth",
+  "title": "This Dynamic Earth: The Story of Plate Tectonics",
+  "publisher": "U.S. Geological Survey",
+  "url": "https://pubs.usgs.gov/gip/dynamic/dynamic.html",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Plate Tectonics"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-wegener-1915",
+  "title": "Die Entstehung der Kontinente und Ozeane",
+  "publisher": "Vieweg, Braunschweig",
+  "author": "Wegener, A.",
+  "publishedAt": "1915",
+  "accessedAt": "2026-12-10",
+  "kind": "book"
+ },
+ {
+  "id": "src-noaa-conveyor",
+  "title": "The Global Conveyor Belt",
+  "publisher": "NOAA National Ocean Service",
+  "url": "https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor2.html",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "conveyor"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-rijks-milkmaid",
+  "title": "The Milkmaid, Johannes Vermeer, c. 1660",
+  "publisher": "Rijksmuseum",
+  "url": "https://www.rijksmuseum.nl/en/collection/SK-A-2344",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Vermeer"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-newton-1672",
+  "title": "A Letter of Mr. Isaac Newton … containing his New Theory about Light and Colors",
+  "publisher": "Philosophical Transactions of the Royal Society, 6, 3075–3087",
+  "url": "https://doi.org/10.1098/rstl.1671.0072",
+  "author": "Newton, I.",
+  "publishedAt": "1672",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Light"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-vatican-school-athens",
+  "title": "Stanza della Segnatura",
+  "publisher": "Musei Vaticani",
+  "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura.html",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Segnatura"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-falbo-2005",
+  "title": "The Golden Ratio: A Contrary Viewpoint",
+  "publisher": "The College Mathematics Journal, 36(2), 123–134",
+  "url": "https://doi.org/10.1080/07468342.2005.11922119",
+  "author": "Falbo, C.",
+  "publishedAt": "2005",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Golden Ratio"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-mactutor-fibonacci",
+  "title": "Leonardo Pisano Fibonacci",
+  "publisher": "MacTutor History of Mathematics, University of St Andrews",
+  "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Fibonacci"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-mactutor-zero",
+  "title": "A history of Zero",
+  "publisher": "MacTutor History of Mathematics, University of St Andrews",
+  "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "zero"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-mactutor-brahmagupta",
+  "title": "Brahmagupta",
+  "publisher": "MacTutor History of Mathematics, University of St Andrews",
+  "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Brahmagupta"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-euclid-elements-ix20",
+  "title": "Elemanlar, IX. kitap, 20. önerme",
+  "publisher": "Antik metin",
+  "author": "Öklid",
+  "accessedAt": "2026-12-10",
+  "kind": "primary-text"
+ },
+ {
+  "id": "src-mactutor-primes",
+  "title": "Prime numbers",
+  "publisher": "MacTutor History of Mathematics, University of St Andrews",
+  "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Prime_numbers/",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "prime"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-karst-2023",
+  "title": "Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests",
+  "publisher": "Nature Ecology & Evolution, 7, 501–511",
+  "url": "https://doi.org/10.1038/s41559-023-01986-1",
+  "author": "Karst, J. ve diğerleri",
+  "publishedAt": "2023",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "mycorrhizal"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-klein-2007",
+  "title": "Importance of pollinators in changing landscapes for world crops",
+  "publisher": "Proceedings of the Royal Society B, 274(1608), 303–313",
+  "url": "https://doi.org/10.1098/rspb.2006.3721",
+  "author": "Klein, A.-M. ve diğerleri",
+  "publishedAt": "2007",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "pollinators"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-ipbes-pollinators-2016",
+  "title": "The assessment report on pollinators, pollination and food production",
+  "publisher": "IPBES",
+  "url": "https://www.ipbes.net/assessment-reports/pollinators",
+  "publishedAt": "2016",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "pollinators"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-iess-2019",
+  "title": "Measurement and implications of Saturn’s gravity field and ring mass",
+  "publisher": "Science, 364(6445), eaat2965",
+  "url": "https://doi.org/10.1126/science.aat2965",
+  "author": "Iess, L. ve diğerleri",
+  "publishedAt": "2019",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "ring mass"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-nasa-saturn",
+  "title": "Saturn",
+  "publisher": "NASA Science",
+  "url": "https://science.nasa.gov/saturn/",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Saturn"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-esahubble-pillars",
+  "title": "Hubble’s sharper view of the Pillars of Creation",
+  "publisher": "ESA/Hubble",
+  "url": "https://esahubble.org/images/heic1501a/",
+  "publishedAt": "2015",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Pillars"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-unesco-gobeklitepe",
+  "title": "Göbekli Tepe",
+  "publisher": "UNESCO World Heritage Centre",
+  "url": "https://whc.unesco.org/en/list/1572",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Göbekli"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-freeth-2006",
+  "title": "Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism",
+  "publisher": "Nature, 444, 587–591",
+  "url": "https://doi.org/10.1038/nature05357",
+  "author": "Freeth, T. ve diğerleri",
+  "publishedAt": "2006",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Antikythera"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-unesco-rome",
+  "title": "Historic Centre of Rome, the Properties of the Holy See in that City Enjoying Extraterritorial Rights and San Paolo Fuori le Mura",
+  "publisher": "UNESCO World Heritage Centre",
+  "url": "https://whc.unesco.org/en/list/91",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Rome"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-nasa-blue-sky",
+  "title": "Why Is the Sky Blue?",
+  "publisher": "NASA Space Place",
+  "url": "https://spaceplace.nasa.gov/blue-sky/",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "blue"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-nobel-medicine-1945",
+  "title": "The Nobel Prize in Physiology or Medicine 1945",
+  "publisher": "NobelPrize.org",
+  "url": "https://www.nobelprize.org/prizes/medicine/1945/summary/",
+  "publishedAt": "1945",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "1945"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-who-amr",
+  "title": "Antimicrobial resistance",
+  "publisher": "World Health Organization",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "resistance"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-sep-popper",
+  "title": "Karl Popper",
+  "publisher": "Stanford Encyclopedia of Philosophy",
+  "url": "https://plato.stanford.edu/entries/popper/",
+  "author": "Thornton, S.",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Popper"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-murre-dros-2015",
+  "title": "Replication and Analysis of Ebbinghaus’ Forgetting Curve",
+  "publisher": "PLOS ONE, 10(7), e0120644",
+  "url": "https://doi.org/10.1371/journal.pone.0120644",
+  "author": "Murre, J. M. J. ve Dros, J.",
+  "publishedAt": "2015",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Forgetting Curve"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-roediger-karpicke-2006",
+  "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+  "publisher": "Psychological Science, 17(3), 249–255",
+  "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+  "author": "Roediger, H. L. ve Karpicke, J. D.",
+  "publishedAt": "2006",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Test-Enhanced Learning"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-kaptchuk-miller-2015",
+  "title": "Placebo Effects in Medicine",
+  "publisher": "The New England Journal of Medicine, 373(1), 8–9",
+  "url": "https://doi.org/10.1056/NEJMp1504023",
+  "author": "Kaptchuk, T. J. ve Miller, F. G.",
+  "publishedAt": "2015",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Placebo"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-tversky-kahneman-1974",
+  "title": "Judgment under Uncertainty: Heuristics and Biases",
+  "publisher": "Science, 185(4157), 1124–1131",
+  "url": "https://doi.org/10.1126/science.185.4157.1124",
+  "author": "Tversky, A. ve Kahneman, D.",
+  "publishedAt": "1974",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Heuristics"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-turing-1950",
+  "title": "Computing Machinery and Intelligence",
+  "publisher": "Mind, 59(236), 433–460",
+  "url": "https://doi.org/10.1093/mind/LIX.236.433",
+  "author": "Turing, A. M.",
+  "publishedAt": "1950",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Computing Machinery"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-jumper-2021",
+  "title": "Highly accurate protein structure prediction with AlphaFold",
+  "publisher": "Nature, 596, 583–589",
+  "url": "https://doi.org/10.1038/s41586-021-03819-2",
+  "author": "Jumper, J. ve diğerleri",
+  "publishedAt": "2021",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "AlphaFold"
+  ],
+  "kind": "paper"
+ },
+ {
+  "id": "src-nobel-chemistry-2024",
+  "title": "The Nobel Prize in Chemistry 2024",
+  "publisher": "NobelPrize.org",
+  "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/",
+  "publishedAt": "2024",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "2024"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-noaa-coral-bleaching",
+  "title": "What is coral bleaching?",
+  "publisher": "NOAA National Ocean Service",
+  "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "bleach"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-esf-leaves",
+  "title": "Why Leaves Change Color",
+  "publisher": "SUNY College of Environmental Science and Forestry",
+  "url": "https://www.esf.edu/ecenter/eis/leaves.php",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "anthocyanin"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-unesco-pamukkale",
+  "title": "Hierapolis-Pamukkale",
+  "publisher": "UNESCO World Heritage Centre",
+  "url": "https://whc.unesco.org/en/list/485",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Pamukkale"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-musee-rodin-thinker",
+  "title": "The Thinker",
+  "publisher": "Musée Rodin",
+  "url": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/thinker",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Thinker"
+  ],
+  "kind": "web"
+ },
+ {
+  "id": "src-mactutor-pi",
+  "title": "Pi through the ages",
+  "publisher": "MacTutor History of Mathematics, University of St Andrews",
+  "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/",
+  "accessedAt": "2026-12-10",
+  "verifyTerms": [
+   "Archimedes"
+  ],
+  "kind": "web"
+ }
+]

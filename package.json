@@ -1,28 +1,41 @@
 {
   "name": "ufuk",
   "private": true,
-  "version": "0.1.0",
-  "description": "Ufuk — Öğren, keşfet, derinleş. Premium dijital bilgi dergisi ve kişisel öğrenme alanı.",
+  "version": "1.0.0",
+  "description": "Ufuk — Öğren, keşfet, derinleş. Gizlilik öncelikli, çevrimdışı çalışan Türkçe bilgi keşfi ve öğrenme uygulaması.",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/content/build.ts",
     "dev": "vite",
+    "prebuild": "node scripts/content/build.ts",
     "build": "tsc -b && vite build",
+    "pretypecheck": "node scripts/content/build.ts",
     "typecheck": "tsc -b",
     "lint": "oxlint",
     "preview": "vite preview",
+    "pretest": "node scripts/content/build.ts",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "evidence": "playwright test --project=evidence",
+    "content:build": "node scripts/content/build.ts",
+    "content:validate": "node scripts/content/build.ts --check",
+    "content:check-sources": "node scripts/content/check-sources.ts",
     "icons": "node scripts/generate-icons.mjs",
-    "images": "node scripts/optimize-images.mjs"
+    "images": "node scripts/optimize-images.mjs",
+    "images:library": "node scripts/optimize-library-images.mjs",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.1",
     "@fontsource-variable/source-serif-4": "^5.3.2",
+    "dexie": "^4.4.7",
+    "dexie-react-hooks": "^4.4.0",
+    "fflate": "^0.8.4",
     "motion": "^15.0.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router": "^8.5.4"
+    "react-router": "^8.5.4",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",
@@ -33,12 +46,16 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "fake-indexeddb": "^6.2.9",
     "jsdom": "^31.0.1",
     "oxlint": "^1.97.0",
     "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5",
     "typescript": "~7.0.2",
     "vite": "^8.4.2",
-    "vitest": "^5.1.2"
-  }
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2",
+    "workbox-window": "^7.4.1"
+  },
+  "license": "MIT"
 }

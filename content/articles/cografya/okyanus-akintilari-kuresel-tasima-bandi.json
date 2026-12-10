@@ -1,0 +1,104 @@
+{
+  "id": "a-okyanus-akintilari",
+  "slug": "okyanus-akintilari-kuresel-tasima-bandi",
+  "title": "Okyanus Akıntıları: Gezegenin Taşıma Bandı",
+  "subtitle": "Tuz ve sıcaklık farkı okyanusları nasıl dolaştırır?",
+  "summary": "Okyanuslar yalnızca dalgalanmaz, gezegen ölçeğinde dolaşır. Rüzgârla ve yoğunluk farkıyla oluşan akıntıların iklim üzerindeki etkisini anlatıyoruz.",
+  "categoryId": "cografya",
+  "tags": [
+    "okyanus",
+    "akıntı",
+    "iklim",
+    "gulf stream"
+  ],
+  "difficulty": "orta",
+  "cover": "img-earth",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Okyanus suyu sürekli hareket eder. Yüzeydeki akıntıların büyük kısmını rüzgârlar sürükler; Dünya’nın dönüşü bu akıntıları saparak büyük döngüler hâline getirir. Daha derinde ise başka bir itici güç vardır: suyun yoğunluğu."
+      ]
+    },
+    {
+      "heading": "Soğuk ve tuzlu su batar",
+      "paragraphs": [
+        "Su soğudukça ve tuzlulaştıkça yoğunlaşır. Kuzey Atlantik’te yüzey suyu soğuyup deniz buzu oluşurken geride daha tuzlu su kalır. Bu yoğun su derinlere batar ve okyanus tabanı boyunca yavaşça güneye doğru akar. Sıcaklık ve tuzluluğun yönettiği bu dolaşıma termohalin dolaşım denir.",
+        "Bütün bu akıntılar birbirine bağlanarak bazen “küresel taşıma bandı” diye anılan büyük bir sistem oluşturur. Bir su kütlesinin bu döngüyü tamamlamasının yaklaşık bin yıl sürebileceği tahmin edilir."
+      ]
+    },
+    {
+      "heading": "İklim üzerindeki etkisi",
+      "paragraphs": [
+        "Akıntılar ısıyı ekvatordan kutuplara doğru taşır. Gulf Stream ve onun Kuzey Atlantik’teki devamı, ılık suyu kuzeye taşıyarak çevre bölgelerin iklimini etkiler.",
+        "Bilim insanları, eriyen buzullardan gelen tatlı suyun Kuzey Atlantik’teki batmayı zayıflatıp zayıflatamayacağını yakından izliyor. Bu dolaşımın ne kadar ve ne hızla değişebileceği konusunda araştırmalar sürüyor."
+      ]
+    }
+  ],
+  "highlights": [
+    "Yüzey akıntılarının büyük kısmı rüzgârla oluşur.",
+    "Soğuk ve tuzlu su yoğunlaşıp batarak derin okyanus dolaşımını besler.",
+    "Küresel taşıma bandında bir su kütlesinin döngüyü tamamlaması yaklaşık bin yıl sürebilir.",
+    "Akıntılar ısıyı ekvatordan kutuplara taşıyarak bölgesel iklimleri etkiler."
+  ],
+  "glossary": [
+    {
+      "term": "Termohalin dolaşım",
+      "definition": "Sıcaklık ve tuzluluk farklarından doğan yoğunluk farkıyla yürüyen okyanus dolaşımı."
+    },
+    {
+      "term": "Yoğunluk",
+      "definition": "Birim hacimdeki kütle; soğuk ve tuzlu su daha yoğundur."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-noaa-conveyor",
+      "supports": "Küresel taşıma bandı ve termohalin dolaşım"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-earth-habitability"
+  ],
+  "questions": [
+    {
+      "id": "okyanus-akintilari-q1",
+      "question": "Yüzey akıntılarının ana itici gücü nedir?",
+      "options": [
+        "Rüzgârlar.",
+        "Ay’ın rengi.",
+        "Deniz canlıları.",
+        "Gemi trafiği."
+      ],
+      "explanation": "Yüzeydeki akıntıların büyük kısmı rüzgârların sürüklemesiyle oluşur.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "okyanus-akintilari-q2",
+      "question": "Hangi su daha kolay batar?",
+      "options": [
+        "Soğuk ve tuzlu su.",
+        "Sıcak ve tatlı su.",
+        "Sıcak ve tuzlu su.",
+        "Bütün sular eşit batar."
+      ],
+      "explanation": "Soğuk ve tuzlu su daha yoğundur ve batma eğilimindedir.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "okyanus-akintilari-q3",
+      "question": "Küresel taşıma bandında bir döngü yaklaşık ne kadar sürebilir?",
+      "options": [
+        "Yaklaşık bin yıl.",
+        "Bir hafta.",
+        "Bir yıl.",
+        "Bir milyon yıl."
+      ],
+      "explanation": "Derin okyanus dolaşımı çok yavaştır; döngünün yaklaşık bin yıl sürebileceği tahmin edilir.",
+      "difficulty": "ileri"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "a-dna",
+  "slug": "dna-yasamin-talimat-kitabi",
+  "title": "DNA: Yaşamın Talimat Kitabı",
+  "subtitle": "Dört harfli bir alfabe nasıl bir canlıyı tarif eder?",
+  "summary": "Her hücremizde yaklaşık iki metrelik DNA bulunur. Çift sarmalın keşfini, genlerin nasıl okunduğunu ve genom projelerinin bize ne öğrettiğini anlatıyoruz.",
+  "categoryId": "biyoloji",
+  "tags": [
+    "dna",
+    "genetik",
+    "gen",
+    "genom"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-dna",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "DNA, canlıların kalıtsal bilgisini taşıyan uzun bir moleküldür. Bu bilgi dört “harften” oluşan bir dizide saklanır: adenin (A), timin (T), guanin (G) ve sitozin (C). Bu harflerin sırası, hücrenin hangi proteinleri ne zaman üreteceğine dair talimatları içerir."
+      ]
+    },
+    {
+      "heading": "Çift sarmalın keşfi",
+      "paragraphs": [
+        "1953’te James Watson ve Francis Crick, DNA’nın birbirine sarılmış iki zincirden oluşan bir çift sarmal olduğunu öne süren modeli yayımladı. Bu modelin kurulmasında Rosalind Franklin ve Maurice Wilkins’in X ışını kırınımı verileri, özellikle Franklin’in ekibinden gelen görüntüler kritik rol oynadı.",
+        "Modelin en güçlü yanı, kopyalanmayı açıklamasıydı: A her zaman T ile, G her zaman C ile eşleşir. İki zincir ayrıldığında her biri, eksik yarısını yeniden kurmak için bir kalıp görevi görür."
+      ]
+    },
+    {
+      "heading": "Genden proteine",
+      "paragraphs": [
+        "Bir gen, genellikle bir proteinin tarifini taşıyan DNA bölümüdür. Hücre önce bu bölümün geçici bir kopyasını RNA olarak çıkarır; buna transkripsiyon denir. Ardından ribozomlar RNA’yı üçer harflik gruplar hâlinde okuyarak amino asitleri doğru sırayla birleştirir ve proteini üretir.",
+        "Bununla birlikte DNA’nın yalnızca küçük bir kısmı doğrudan protein tarif eder. Geri kalan bölgelerin bir kısmı genlerin ne zaman ve ne kadar açılacağını düzenler; bir kısmının işlevi ise hâlâ araştırılıyor."
+      ]
+    },
+    {
+      "heading": "Genomu okumak",
+      "paragraphs": [
+        "2003’te tamamlandığı duyurulan İnsan Genom Projesi, insan genomunun büyük bölümünü dizilemişti; ancak tekrarlı ve zor bölgelerde boşluklar kalmıştı. 2022’de yayımlanan çalışmayla bu boşluklar kapatılarak bir insan genomunun uçtan uca tam dizisi ortaya kondu.",
+        "Bugün genom dizileme, hastalıkların kökenini anlamaktan türlerin evrimini incelemeye kadar pek çok alanda kullanılıyor. Yine de bir kişinin genomu kaderini belirlemez; genler çevre ve yaşam koşullarıyla birlikte etkili olur."
+      ]
+    }
+  ],
+  "highlights": [
+    "DNA, kalıtsal bilgiyi A, T, G ve C harflerinden oluşan bir dizide saklar.",
+    "Çift sarmal modeli 1953’te yayımlandı; Rosalind Franklin’in kırınım verileri modelin kurulmasında belirleyiciydi.",
+    "Hücre bir geni önce RNA’ya kopyalar, ardından ribozomlar bu kopyadan protein üretir.",
+    "Bir insan genomunun uçtan uca tam dizisi 2022’de yayımlandı."
+  ],
+  "glossary": [
+    {
+      "term": "Gen",
+      "definition": "Çoğunlukla bir proteinin tarifini taşıyan DNA bölümü."
+    },
+    {
+      "term": "Transkripsiyon",
+      "definition": "Bir DNA bölümünün RNA olarak kopyalanması."
+    },
+    {
+      "term": "Genom",
+      "definition": "Bir canlının tüm kalıtsal bilgisinin bütünü."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-watson-crick-1953",
+      "supports": "Çift sarmal modeli"
+    },
+    {
+      "sourceId": "src-nurk-2022",
+      "supports": "İnsan genomunun tam dizisi"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-crispr"
+  ],
+  "questions": [
+    {
+      "id": "dna-q1",
+      "question": "DNA’da adenin (A) hangi bazla eşleşir?",
+      "options": [
+        "Timin (T)",
+        "Guanin (G)",
+        "Sitozin (C)",
+        "Urasil (U)"
+      ],
+      "explanation": "DNA’da A her zaman T ile, G her zaman C ile eşleşir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "dna-q2",
+      "question": "Çift sarmal modelinin kurulmasında kimin X ışını kırınım verileri kritik rol oynadı?",
+      "options": [
+        "Rosalind Franklin",
+        "Gregor Mendel",
+        "Charles Darwin",
+        "Louis Pasteur"
+      ],
+      "explanation": "Franklin’in ekibinden gelen kırınım görüntüleri, sarmal yapının anlaşılmasında belirleyiciydi.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "dna-q3",
+      "question": "Transkripsiyon nedir?",
+      "options": [
+        "Bir DNA bölümünün RNA olarak kopyalanması.",
+        "Proteinin sindirilmesi.",
+        "Hücrenin ikiye bölünmesi.",
+        "DNA’nın yok edilmesi."
+      ],
+      "explanation": "Transkripsiyonda gen, ribozomların okuyacağı RNA kopyasına dönüştürülür.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "dna-q4",
+      "question": "Bir insan genomunun uçtan uca tam dizisi hangi yıl yayımlandı?",
+      "options": [
+        "2022",
+        "1953",
+        "1990",
+        "2003"
+      ],
+      "explanation": "2003’te büyük bölüm tamamlanmıştı; kalan boşluklar 2022’de yayımlanan çalışmayla kapatıldı.",
+      "difficulty": "ileri"
+    }
+  ]
+}

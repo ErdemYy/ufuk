@@ -1,0 +1,107 @@
+{
+  "id": "a-unutma-egrisi",
+  "slug": "unutma-egrisi-ve-test-etkisi",
+  "title": "Unutma Eğrisi ve Test Etkisi",
+  "subtitle": "Öğrendiklerimizi kalıcı kılmanın bilimsel yolları",
+  "summary": "Yeni öğrendiklerimizin önemli bir kısmını hızla unutuyoruz. Ebbinghaus’un unutma eğrisini ve kendini sınamanın öğrenmeyi neden güçlendirdiğini anlatıyoruz.",
+  "categoryId": "psikoloji",
+  "tags": [
+    "hafıza",
+    "öğrenme",
+    "unutma",
+    "tekrar"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-statue",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "1880’lerde Alman psikolog Hermann Ebbinghaus kendisi üzerinde sıra dışı bir deney yaptı. Anlamsız hece listelerini ezberledi ve farklı sürelerin ardından onları yeniden öğrenmenin ne kadar kolaylaştığını ölçtü. Sonuçlar, unutmanın öğrenmeden hemen sonra hızlı, sonra giderek yavaşlayan bir eğri izlediğini gösterdi."
+      ]
+    },
+    {
+      "heading": "Eğri hâlâ geçerli mi?",
+      "paragraphs": [
+        "2015’te yayımlanan bir çalışma, Ebbinghaus’un deneyini aynı yöntemlerle yeniden yaptı ve benzer bir unutma eğrisi elde etti. Bu, yüz yılı aşkın bir bulgunun tekrarlanabildiğini gösteriyor. Elbette anlamlı ve ilgi çekici bilgiler, anlamsız hecelere göre daha kolay hatırlanır."
+      ]
+    },
+    {
+      "heading": "Kendini sınamak",
+      "paragraphs": [
+        "Bir metni tekrar tekrar okumak, onu iyi bildiğimiz hissini verir. Oysa araştırmalar, bilgiyi hafızadan geri çağırmaya çalışmanın daha kalıcı öğrenme sağladığını gösteriyor. 2006’daki bir deneyde, bir metni okuduktan sonra kendini test eden öğrenciler, metni yeniden okuyanlara göre bir hafta sonra daha fazlasını hatırladı.",
+        "Bu olguya test etkisi ya da geri çağırma pratiği denir. Tekrarları zamana yaymak, yani aralıklı tekrar, de kalıcılığı artırır. Ufuk’taki kısa testler bu fikirden ilham alır: Amacı not vermek değil, hatırlamayı güçlendirmektir."
+      ]
+    }
+  ],
+  "highlights": [
+    "Unutma, öğrenmeden hemen sonra hızlı, sonra giderek yavaşlayan bir eğri izler.",
+    "Ebbinghaus’un unutma eğrisi 2015’te yapılan bir tekrarlama çalışmasıyla yeniden doğrulandı.",
+    "Bilgiyi hafızadan geri çağırmaya çalışmak, yeniden okumaktan daha kalıcı öğrenme sağlar.",
+    "Tekrarları zamana yaymak da hatırlamayı güçlendirir."
+  ],
+  "glossary": [
+    {
+      "term": "Test etkisi",
+      "definition": "Bilgiyi hafızadan geri çağırmanın uzun dönemli hatırlamayı güçlendirmesi."
+    },
+    {
+      "term": "Aralıklı tekrar",
+      "definition": "Çalışmayı tek seferde değil, zamana yayılmış oturumlarla yapma yöntemi."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-murre-dros-2015",
+      "supports": "Unutma eğrisinin tekrarlanması"
+    },
+    {
+      "sourceId": "src-roediger-karpicke-2006",
+      "supports": "Test etkisi deneyi"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-science-of-happiness"
+  ],
+  "questions": [
+    {
+      "id": "unutma-egrisi-q1",
+      "question": "Ebbinghaus’un unutma eğrisi neyi gösterir?",
+      "options": [
+        "Unutmanın önce hızlı, sonra yavaşlayarak ilerlediğini.",
+        "Hiç unutmadığımızı.",
+        "Unutmanın her gün aynı hızda olduğunu.",
+        "Yalnızca çocukların unuttuğunu."
+      ],
+      "explanation": "Unutma öğrenmeden hemen sonra hızlıdır ve zamanla yavaşlar.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "unutma-egrisi-q2",
+      "question": "Hangisi daha kalıcı öğrenme sağlar?",
+      "options": [
+        "Kendini test etmek.",
+        "Metni yalnızca yeniden okumak.",
+        "Metnin altını çizmek.",
+        "Metni hiç açmamak."
+      ],
+      "explanation": "Geri çağırma pratiği, yeniden okumaya göre uzun dönemde daha iyi hatırlama sağlar.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "unutma-egrisi-q3",
+      "question": "Aralıklı tekrar nedir?",
+      "options": [
+        "Çalışmayı zamana yaymak.",
+        "Bir kerede saatlerce çalışmak.",
+        "Yalnızca sınav sabahı çalışmak.",
+        "Hiç tekrar yapmamak."
+      ],
+      "explanation": "Tekrarları zamana yaymak hatırlamayı güçlendirir.",
+      "difficulty": "baslangic"
+    }
+  ]
+}

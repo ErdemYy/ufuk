@@ -1,0 +1,105 @@
+{
+  "id": "a-mercan-agarmasi",
+  "slug": "mercan-agarmasi",
+  "title": "Mercanlar Neden Ağarıyor?",
+  "subtitle": "Okyanusların renkli ormanlarında sessiz bir alarm",
+  "summary": "Mercan resifleri okyanus tabanının küçük bir bölümünü kaplar ama çok sayıda türe ev sahipliği yapar. Ağarmanın ne olduğunu ve neden endişe yarattığını anlatıyoruz.",
+  "categoryId": "doga",
+  "tags": [
+    "mercan",
+    "okyanus",
+    "iklim",
+    "ekosistem"
+  ],
+  "difficulty": "orta",
+  "cover": "img-earth",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "Mercanlar bitki ya da taş değil, küçük hayvanlardır. Resif oluşturan mercanların dokularında zooxanthella adı verilen mikroskobik algler yaşar. Algler fotosentezle ürettikleri besinin önemli bir kısmını mercanla paylaşır ve mercana rengini de büyük ölçüde onlar verir."
+      ]
+    },
+    {
+      "heading": "Ağarma nedir?",
+      "paragraphs": [
+        "Su sıcaklığı uzun süre normalin üzerine çıktığında mercanlar strese girer ve dokularındaki algleri dışarı atar. Algler gidince mercanın beyaz iskeleti saydam dokunun altından görünür; mercan bembeyaz olur. Bu olaya mercan ağarması denir.",
+        "Ağaran bir mercan hemen ölmez. Koşullar kısa sürede düzelirse algler geri dönebilir ve mercan toparlanabilir. Ancak stres uzun sürerse mercan açlıktan ve hastalıklardan ölebilir."
+      ]
+    },
+    {
+      "heading": "Neden önemli?",
+      "paragraphs": [
+        "Mercan resifleri balıklar ve pek çok başka canlı için barınak ve beslenme alanıdır; kıyıları dalgalara karşı korur ve milyonlarca insanın geçimine katkıda bulunur.",
+        "Okyanus sıcaklıklarının artmasıyla birlikte geniş ölçekli ağarma olayları daha sık görülmeye başladı. Kirlilik ve aşırı avcılık gibi yerel baskıları azaltmak resiflerin dayanıklılığını artırabilir; ancak uzun vadeli koruma, ısınmanın sınırlandırılmasına bağlıdır."
+      ]
+    }
+  ],
+  "highlights": [
+    "Mercanlar, dokularında fotosentez yapan algler barındıran hayvanlardır.",
+    "Su sıcaklığı uzun süre yüksek kaldığında mercanlar algleri dışarı atar ve ağarır.",
+    "Ağaran mercan hemen ölmez; koşullar düzelirse toparlanabilir.",
+    "Okyanus sıcaklıkları arttıkça geniş ölçekli ağarma olayları daha sık görülüyor."
+  ],
+  "glossary": [
+    {
+      "term": "Zooxanthella",
+      "definition": "Mercan dokularında yaşayan ve fotosentez yapan mikroskobik algler."
+    },
+    {
+      "term": "Resif",
+      "definition": "Mercanların kireçli iskeletlerinin birikmesiyle oluşan sualtı yapısı."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-noaa-coral-bleaching",
+      "supports": "Mercan ağarmasının nedenleri ve sonuçları"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-okyanus-akintilari",
+    "a-tozlasma"
+  ],
+  "questions": [
+    {
+      "id": "mercan-agarmasi-q1",
+      "question": "Mercanlar nedir?",
+      "options": [
+        "Hayvanlar.",
+        "Bitkiler.",
+        "Kayalar.",
+        "Mantarlar."
+      ],
+      "explanation": "Mercanlar, dokularında algler barındıran küçük deniz hayvanlarıdır.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "mercan-agarmasi-q2",
+      "question": "Mercan ağarmasının en yaygın nedeni nedir?",
+      "options": [
+        "Uzun süre normalin üzerinde seyreden su sıcaklığı.",
+        "Ay tutulması.",
+        "Fazla balık.",
+        "Gemilerin ışıkları."
+      ],
+      "explanation": "Isı stresi, mercanların alglerini dışarı atmasına yol açar.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "mercan-agarmasi-q3",
+      "question": "Ağaran bir mercan için hangisi doğrudur?",
+      "options": [
+        "Koşullar düzelirse toparlanabilir.",
+        "Anında ölür.",
+        "Taşa dönüşür.",
+        "Daha hızlı büyür."
+      ],
+      "explanation": "Stres kısa sürerse algler geri dönebilir.",
+      "difficulty": "orta"
+    }
+  ]
+}

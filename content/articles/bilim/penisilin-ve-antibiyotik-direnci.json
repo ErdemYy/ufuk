@@ -1,0 +1,108 @@
+{
+  "id": "a-penisilin",
+  "slug": "penisilin-ve-antibiyotik-direnci",
+  "title": "Penisilin ve Antibiyotik Direnci",
+  "subtitle": "Bir küf mantarından modern tıbbın temel taşına",
+  "summary": "Penisilinin keşfi milyonlarca hayat kurtardı. Bu hikâyeyi ve bugün antibiyotiklerin etkisini tehdit eden direnç sorununu birlikte ele alıyoruz.",
+  "categoryId": "bilim",
+  "tags": [
+    "antibiyotik",
+    "penisilin",
+    "bakteri",
+    "sağlık"
+  ],
+  "difficulty": "baslangic",
+  "cover": "img-dna",
+  "publishedAt": "2026-12-08",
+  "lastReviewedAt": "2026-12-10",
+  "contentVersion": 1,
+  "editorialStatus": "ai-draft",
+  "sections": [
+    {
+      "paragraphs": [
+        "1928’de Alexander Fleming, laboratuvarında bakteri ürettiği bir kabın bir küf mantarıyla kirlendiğini fark etti. Küfün çevresinde bakteriler üreyemiyordu. Fleming, Penicillium cinsinden bu küfün bakterileri öldüren bir madde ürettiğini gösterdi ve maddeye penisilin adını verdi."
+      ]
+    },
+    {
+      "heading": "Keşiften ilaca",
+      "paragraphs": [
+        "Fleming penisilini saf ve yeterli miktarda elde etmekte zorlandı. 1930’ların sonunda Oxford’da Howard Florey ve Ernst Chain’in ekibi penisilini saflaştırmanın ve tedavide kullanmanın yollarını geliştirdi. İkinci Dünya Savaşı sırasında büyük ölçekli üretim başladı. Fleming, Florey ve Chain 1945 Nobel Tıp Ödülü’nü paylaştı."
+      ]
+    },
+    {
+      "heading": "Direnç sorunu",
+      "paragraphs": [
+        "Bakteriler hızla çoğalır ve rastgele mutasyonlar geçirir. Bir antibiyotik kullanıldığında, ona dayanıklı olan bakteriler hayatta kalıp çoğalabilir. Zamanla bu dirençli bakteriler yaygınlaşır. Fleming daha Nobel konuşmasında, yetersiz dozda kullanımın direnç gelişmesine yol açabileceği uyarısında bulunmuştu.",
+        "Dünya Sağlık Örgütü, antimikrobiyal direnci küresel halk sağlığı için en büyük tehditlerden biri olarak tanımlıyor. Antibiyotikleri yalnızca gerektiğinde ve hekimin önerdiği biçimde kullanmak, viral enfeksiyonlarda antibiyotik kullanmamak ve hijyen, bu tehdidi azaltmanın temel yolları arasında yer alıyor."
+      ]
+    }
+  ],
+  "highlights": [
+    "Fleming 1928’de Penicillium küfünün bakterileri öldüren bir madde ürettiğini fark etti.",
+    "Florey ve Chain’in ekibi penisilini saflaştırıp tedavide kullanılabilir hâle getirdi.",
+    "Antibiyotik kullanımı, dirençli bakterilerin seçilip yaygınlaşmasına yol açabilir.",
+    "Antibiyotikler virüslere karşı etkili değildir; yalnızca gerektiğinde kullanılmalıdır."
+  ],
+  "glossary": [
+    {
+      "term": "Antibiyotik",
+      "definition": "Bakterileri öldüren ya da çoğalmalarını durduran ilaç."
+    },
+    {
+      "term": "Antimikrobiyal direnç",
+      "definition": "Mikroorganizmaların, onlara karşı kullanılan ilaçların etkisinden kurtulabilmesi."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "src-nobel-medicine-1945",
+      "supports": "Penisilinin keşfi ve 1945 Nobel Tıp Ödülü"
+    },
+    {
+      "sourceId": "src-who-amr",
+      "supports": "Antimikrobiyal direncin küresel boyutu"
+    }
+  ],
+  "relatedArticleIds": [
+    "a-mikrobiyota",
+    "a-dna"
+  ],
+  "questions": [
+    {
+      "id": "penisilin-q1",
+      "question": "Penisilin hangi canlıdan elde edildi?",
+      "options": [
+        "Bir küf mantarından.",
+        "Bir bitki kökünden.",
+        "Bir deniz yosunundan.",
+        "Bir böcekten."
+      ],
+      "explanation": "Penisilin, Penicillium cinsinden bir küf tarafından üretilir.",
+      "difficulty": "baslangic"
+    },
+    {
+      "id": "penisilin-q2",
+      "question": "Antibiyotik direnci nasıl yaygınlaşır?",
+      "options": [
+        "Dayanıklı bakteriler hayatta kalıp çoğalır.",
+        "Antibiyotikler zamanla bozulup zehre dönüşür.",
+        "İnsanlar antibiyotiğe alerji geliştirir.",
+        "Virüsler bakterileri korur."
+      ],
+      "explanation": "Antibiyotik kullanımı dirençli bakterileri seçer; bunlar çoğalarak yaygınlaşır.",
+      "difficulty": "orta"
+    },
+    {
+      "id": "penisilin-q3",
+      "question": "Antibiyotikler hangi enfeksiyonlarda işe yaramaz?",
+      "options": [
+        "Viral enfeksiyonlarda.",
+        "Bakteriyel enfeksiyonlarda.",
+        "Yara enfeksiyonlarında.",
+        "Bakteriyel zatürrede."
+      ],
+      "explanation": "Antibiyotikler bakterilere etki eder; nezle ve grip gibi viral hastalıklarda etkisizdir.",
+      "difficulty": "baslangic"
+    }
+  ]
+}
