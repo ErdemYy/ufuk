@@ -1,0 +1,48 @@
+# Bağımlılıklar ve derleme çıktıları
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Test çıktıları
+test-results/
+playwright-report/
+blob-report/
+coverage/
+
+# Ortam ve gizli bilgiler
+.env
+.env.*
+!.env.example
+
+# Yüksek çözünürlüklü kaynak görseller (lisans bilgisi assets-src/commons-metadata.json içinde)
+assets-src/originals/
+
+# Graphify çıktısı (yerel mutlak yollar içerir; yerelde yeniden üretilir)
+graphify-out/
+
+# Editör / sistem
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Tarayıcı profilleri ve yerel gizli yapılandırmalar
+.playwright/
+playwright/.cache/
+playwright/.auth/
+.chrome-profile*/
+.claude/settings.local.json
+*.local
+
+# Onaylı referans tasarım: yalnızca yerelde tutulur (yeniden dağıtım hakkı doğrulanmadı)
+References/
+
+# QA kanıtları yerel kalır (referans kırpıntıları içerir); ürün görselleri docs/showcase/ altındadır
+docs/reports/evidence/
+
+# Cloudflare / yedek / kişisel veri
+.wrangler/
+.dev.vars
+*.ufukbackup

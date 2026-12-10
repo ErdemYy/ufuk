@@ -1,0 +1,71 @@
+/*
+ * Ufuk — tasarım tokenları
+ * Değerler References/ klasöründeki onaylı referans görselden örneklenmiştir
+ * (bkz. docs/DESIGN_SYSTEM.md). Bileşenlerde ham renk yazmayın; buradaki
+ * semantik değişkenleri ya da Tailwind'e eşlenen karşılıklarını kullanın.
+ */
+:root {
+  /* — Yüzeyler — */
+  --ufuk-canvas: #fbf5f0; /* ana arka plan (porselen) */
+  --ufuk-canvas-deep: #f7eee6; /* geniş ekran dış alanı */
+  --ufuk-surface: #fcf6f1; /* liste kartları, sıralama çubuğu */
+  --ufuk-surface-raised-from: #faf2eb; /* kategori kartı üst */
+  --ufuk-surface-raised-to: #f5e9de; /* kategori kartı alt */
+  --ufuk-sand: #f6e8da; /* kategori etiketi, profil butonu */
+  --ufuk-highlight: #f5e8dc; /* Öne Çıkan kutusu */
+  --ufuk-selected: #f2e3d5; /* seçili quiz cevabı */
+  --ufuk-track: #f3e6d9; /* ilerleme çubuğu zemini */
+  --ufuk-nav: #fcf7f3; /* alt navigasyon */
+  --ufuk-cream: #f6e6d2; /* fotoğraf üstü dairesel ok butonu */
+
+  /* — Kenarlıklar — */
+  --ufuk-border: #ebdccf;
+  --ufuk-border-soft: #f0e5db;
+  --ufuk-border-strong: #b8977a; /* seçili cevap */
+
+  /* — Vurgu (bronz) — */
+  --ufuk-accent: #b58859; /* ilerleme dolgusu, aktif nokta */
+  --ufuk-bronze: #a8794b; /* ince çizgi ikonlar */
+  --ufuk-bronze-text: #8f663e; /* bronz metin (AA kontrast) */
+  --ufuk-bronze-deep: #82603f;
+  --ufuk-button-from: #9a785a;
+  --ufuk-button-to: #7e5d3d;
+  --ufuk-on-bronze: #fff8f0;
+
+  /* — Metin — */
+  --ufuk-ink: #2e241e; /* başlıklar */
+  --ufuk-ink-body: #4a3e37; /* gövde (makale) */
+  --ufuk-ink-soft: #6b5d54; /* özet, yardımcı */
+  --ufuk-ink-muted: #7a6c62; /* meta, placeholder */
+  --ufuk-on-photo: #fffaf4;
+
+  /* — Gölgeler (yumuşak, sıcak) — */
+  --ufuk-shadow-card: 0 1px 2px rgb(110 80 50 / 0.05), 0 6px 18px -8px rgb(110 80 50 / 0.12);
+  --ufuk-shadow-photo: 0 10px 28px -14px rgb(40 25 15 / 0.45);
+  --ufuk-shadow-nav: 0 -1px 0 rgb(120 90 60 / 0.06), 0 -10px 30px -18px rgb(110 80 50 / 0.18);
+  --ufuk-shadow-button: 0 8px 18px -10px rgb(90 60 30 / 0.55);
+
+  /* — Geometri — */
+  --ufuk-radius-xs: 8px;
+  --ufuk-radius-sm: 12px;
+  --ufuk-radius-md: 16px;
+  --ufuk-radius-lg: 20px;
+  --ufuk-radius-xl: 26px;
+  --ufuk-radius-pill: 999px;
+
+  /* — Yerleşim — */
+  --ufuk-gutter: 22px; /* metin içerik kenar boşluğu */
+  --ufuk-gutter-card: 15px; /* fotoğraf kartı kenar boşluğu */
+  --ufuk-nav-height: 64px;
+  --ufuk-reading-width: 680px;
+  --ufuk-safe-top: env(safe-area-inset-top, 0px);
+  --ufuk-safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  /* — Tipografi — */
+  --ufuk-font-serif: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --ufuk-font-sans: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* — Hareket — */
+  --ufuk-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ufuk-duration: 220ms;
+}

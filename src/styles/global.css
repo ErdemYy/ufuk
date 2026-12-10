@@ -1,0 +1,181 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/source-serif-4/opsz.css';
+@import '@fontsource-variable/inter/opsz.css';
+@import './tokens.css';
+
+/* Tailwind teması semantik tokenlara bağlanır: bg-canvas, text-ink, border-line ... */
+@theme {
+  --color-canvas: var(--ufuk-canvas);
+  --color-canvas-deep: var(--ufuk-canvas-deep);
+  --color-surface: var(--ufuk-surface);
+  --color-sand: var(--ufuk-sand);
+  --color-highlight: var(--ufuk-highlight);
+  --color-selected: var(--ufuk-selected);
+  --color-track: var(--ufuk-track);
+  --color-nav: var(--ufuk-nav);
+  --color-cream: var(--ufuk-cream);
+  --color-line: var(--ufuk-border);
+  --color-line-soft: var(--ufuk-border-soft);
+  --color-line-strong: var(--ufuk-border-strong);
+  --color-accent: var(--ufuk-accent);
+  --color-bronze: var(--ufuk-bronze);
+  --color-bronze-text: var(--ufuk-bronze-text);
+  --color-bronze-deep: var(--ufuk-bronze-deep);
+  --color-ink: var(--ufuk-ink);
+  --color-ink-body: var(--ufuk-ink-body);
+  --color-ink-soft: var(--ufuk-ink-soft);
+  --color-ink-muted: var(--ufuk-ink-muted);
+  --color-on-photo: var(--ufuk-on-photo);
+  --color-on-bronze: var(--ufuk-on-bronze);
+
+  --font-serif: var(--ufuk-font-serif);
+  --font-sans: var(--ufuk-font-sans);
+
+  --radius-xs: var(--ufuk-radius-xs);
+  --radius-sm: var(--ufuk-radius-sm);
+  --radius-md: var(--ufuk-radius-md);
+  --radius-lg: var(--ufuk-radius-lg);
+  --radius-xl: var(--ufuk-radius-xl);
+
+  --shadow-card: var(--ufuk-shadow-card);
+  --shadow-photo: var(--ufuk-shadow-photo);
+  --shadow-nav: var(--ufuk-shadow-nav);
+  --shadow-button: var(--ufuk-shadow-button);
+
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    background: var(--ufuk-canvas);
+    color: var(--ufuk-ink);
+    font-family: var(--ufuk-font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--ufuk-canvas);
+    overscroll-behavior-y: none;
+  }
+
+  #root {
+    min-height: 100dvh;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--ufuk-font-serif);
+    color: var(--ufuk-ink);
+    font-optical-sizing: auto;
+    text-wrap: balance;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ufuk-bronze);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--ufuk-selected);
+  }
+}
+
+@layer components {
+  .ufuk-serif {
+    font-family: var(--ufuk-font-serif);
+    font-optical-sizing: auto;
+  }
+
+  /* Kategori kartları ve vurgu yüzeyleri için çok hafif dikey geçiş */
+  .ufuk-raised {
+    background: linear-gradient(
+      170deg,
+      var(--ufuk-surface-raised-from) 0%,
+      var(--ufuk-surface-raised-to) 100%
+    );
+  }
+
+  .ufuk-button-primary {
+    background: linear-gradient(90deg, var(--ufuk-button-from) 0%, var(--ufuk-button-to) 100%);
+    color: var(--ufuk-on-bronze);
+    box-shadow: var(--ufuk-shadow-button);
+  }
+
+  .ufuk-pressable {
+    transition:
+      transform 160ms var(--ufuk-ease),
+      background-color 160ms var(--ufuk-ease),
+      border-color 160ms var(--ufuk-ease),
+      opacity 160ms var(--ufuk-ease);
+  }
+  .ufuk-pressable:active {
+    transform: scale(0.97);
+  }
+
+  .ufuk-no-scrollbar {
+    scrollbar-width: none;
+  }
+  .ufuk-no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .ufuk-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  /* Makale okuma tipografisi */
+  .ufuk-prose {
+    font-family: var(--ufuk-font-sans);
+    color: var(--ufuk-ink-body);
+    font-size: 16.5px;
+    line-height: 1.72;
+  }
+  .ufuk-prose p + p {
+    margin-top: 1.05em;
+  }
+  .ufuk-prose h2 {
+    font-size: 23px;
+    line-height: 1.25;
+    font-weight: 600;
+    margin-top: 1.9em;
+    margin-bottom: 0.6em;
+    letter-spacing: -0.005em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .ufuk-pressable:active {
+    transform: none;
+  }
+}

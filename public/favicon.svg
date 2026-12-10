@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><linearGradient id="fb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B58859"/><stop offset="1" stop-color="#83613F"/></linearGradient></defs>
+  <rect width="64" height="64" rx="14" fill="url(#fb)"/>
+  <g transform="translate(4.57 12.34) scale(0.4571)"><defs>
+    <linearGradient id="f-sun" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D3AB7C"/>
+      <stop offset="0.55" stop-color="#A8794B"/>
+      <stop offset="1" stop-color="#D3AB7C"/>
+    </linearGradient>
+    <linearGradient id="f-land" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A6440"/>
+      <stop offset="0.5" stop-color="#A8794B"/>
+      <stop offset="1" stop-color="#8A6440"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 41 A24 18.7 0 0 1 84 41" stroke="#FFF3E4" stroke-width="9"/>
+    <path d="M10 51 C 30 40.5, 50 41, 68 52" stroke="#FBE9D3" stroke-width="9"/>
+    <path d="M52 47.5 C 68 38, 92 38.5, 110 45.5" stroke="#FBE9D3" stroke-width="8.28"/>
+  </g></g>
+</svg>

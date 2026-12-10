@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 14 112 42" role="img" aria-label="Ufuk">
+  <title>Ufuk</title>
+  <defs>
+    <linearGradient id="s-sun" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D3AB7C"/>
+      <stop offset="0.55" stop-color="#A8794B"/>
+      <stop offset="1" stop-color="#D3AB7C"/>
+    </linearGradient>
+    <linearGradient id="s-land" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A6440"/>
+      <stop offset="0.5" stop-color="#A8794B"/>
+      <stop offset="1" stop-color="#8A6440"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 41 A24 18.7 0 0 1 84 41" stroke="url(#s-sun)" stroke-width="3.0"/>
+    <path d="M10 51 C 30 40.5, 50 41, 68 52" stroke="url(#s-land)" stroke-width="3.0"/>
+    <path d="M52 47.5 C 68 38, 92 38.5, 110 45.5" stroke="url(#s-land)" stroke-width="2.76"/>
+  </g>
+</svg>
